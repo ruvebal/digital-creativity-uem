@@ -1,0 +1,220 @@
+/* Desigual cohort — blurred YT film behind cards; Commons stills on IA/technical slides */
+.desigual-cohort-deck {
+	--dq-card-bg: color-mix(in srgb, #0b1220 78%, transparent);
+	--dq-ink: #f7f2e8;
+	--dq-accent: #f0a06a;
+	--dq-card-on-image: color-mix(in srgb, #0b1220 82%, transparent);
+	background: #050816;
+}
+
+/*
+ * Reveal scroll mode paints .scroll-page with the theme navy and sits above
+ * a body-level video backdrop (z-index 0) — that was the “no background” bug.
+ */
+.desigual-cohort-deck .reveal,
+.desigual-cohort-deck .reveal .slides,
+.desigual-cohort-deck .scroll-page,
+.desigual-cohort-deck .scroll-page-sticky,
+.desigual-cohort-deck .scroll-page-content,
+.desigual-cohort-deck .scroll-snap-point {
+	background: transparent !important;
+	background-color: transparent !important;
+}
+
+.desigual-cohort-deck .reveal .slides section {
+	background: transparent !important;
+	border: none;
+	box-shadow: none;
+}
+
+.desigual-cohort-deck .slide-background {
+	background-color: transparent !important;
+}
+
+.desigual-cohort-deck .slide-background-content {
+	background-color: transparent !important;
+}
+
+.desigual-cohort-deck .track-back {
+	z-index: 4;
+}
+
+.desigual-cohort-deck .dq-yt-backdrop {
+	position: fixed;
+	inset: 0;
+	z-index: 0;
+	overflow: hidden;
+	pointer-events: none;
+	background: #050816;
+}
+
+.desigual-cohort-deck .dq-yt-backdrop__poster,
+.desigual-cohort-deck .dq-yt-backdrop__frame {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	width: 177.78vh; /* 16:9 cover */
+	height: 100vh;
+	min-width: 100vw;
+	min-height: 56.25vw;
+	transform: translate(-50%, -50%) scale(1.12);
+	filter: blur(10px) saturate(1.1) brightness(0.92);
+}
+
+.desigual-cohort-deck .dq-yt-backdrop__poster {
+	background-size: cover;
+	background-position: center;
+	opacity: 1;
+}
+
+.desigual-cohort-deck .dq-yt-backdrop__frame {
+	border: 0;
+	opacity: 0.85;
+}
+
+.desigual-cohort-deck .dq-yt-backdrop--dimmed .dq-yt-backdrop__poster,
+.desigual-cohort-deck .dq-yt-backdrop--dimmed .dq-yt-backdrop__frame {
+	opacity: 0.18;
+}
+
+.desigual-cohort-deck .dq-yt-backdrop__veil {
+	position: absolute;
+	inset: 0;
+	background:
+		linear-gradient(180deg, rgb(5 8 22 / 0.12), rgb(5 8 22 / 0.28)),
+		linear-gradient(90deg, rgb(5 8 22 / 0.1), transparent 45%, rgb(5 8 22 / 0.14));
+}
+
+.desigual-cohort-deck .reveal {
+	position: relative;
+	z-index: 1;
+}
+
+.desigual-cohort-deck .student-media-slide,
+.desigual-cohort-deck .dq-card {
+	max-width: min(42rem, 92vw);
+	margin: 0 auto;
+	padding: clamp(1.25rem, 3vw, 2rem);
+	border-radius: 0.35rem;
+	background: var(--dq-card-bg);
+	color: var(--dq-ink);
+	border: 1px solid color-mix(in srgb, var(--dq-accent) 28%, transparent);
+	box-shadow: 0 1.25rem 3rem rgb(0 0 0 / 0.35);
+	text-align: left;
+}
+
+.desigual-cohort-deck .dq-card--on-image {
+	background: var(--dq-card-on-image);
+	border-color: color-mix(in srgb, var(--dq-accent) 40%, transparent);
+}
+
+.desigual-cohort-deck .dq-card h1,
+.desigual-cohort-deck .dq-card h2,
+.desigual-cohort-deck .student-media-slide h1,
+.desigual-cohort-deck .student-media-slide h2 {
+	color: var(--dq-ink);
+	margin: 0 0 0.65rem;
+	line-height: 1.15;
+	font-weight: 650;
+	letter-spacing: -0.01em;
+}
+
+.desigual-cohort-deck .dq-card .dq-kicker,
+.desigual-cohort-deck .student-media-slide .dq-kicker {
+	display: block;
+	margin-bottom: 0.55rem;
+	font-size: 0.78rem;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+	color: var(--dq-accent);
+}
+
+.desigual-cohort-deck .dq-card p,
+.desigual-cohort-deck .student-media-slide p {
+	margin: 0.45rem 0;
+	font-size: clamp(1rem, 2.2vw, 1.2rem);
+	line-height: 1.45;
+}
+
+.desigual-cohort-deck .dq-card .dq-prompt,
+.desigual-cohort-deck .student-media-slide .dq-prompt {
+	margin-top: 1rem;
+	padding-top: 0.75rem;
+	border-top: 1px solid color-mix(in srgb, var(--dq-accent) 35%, transparent);
+	font-size: 0.98rem;
+	font-style: italic;
+	opacity: 0.92;
+}
+
+.desigual-cohort-deck .dq-card ul {
+	margin: 0.5rem 0 0;
+	padding-left: 1.15rem;
+}
+
+.desigual-cohort-deck .dq-card li {
+	margin: 0.25rem 0;
+	line-height: 1.4;
+}
+
+/*
+ * pass-track pins .slide-caption absolute top-right (image-led decks).
+ * Here captions live inside the reading card — keep them in normal flow.
+ */
+.desigual-cohort-deck .reveal .slides section .slide-caption,
+.desigual-cohort-deck .slide-caption {
+	position: static;
+	top: auto;
+	right: auto;
+	width: auto;
+	max-width: none;
+	margin: 0.85rem 0 0;
+	padding: 0;
+	border: 0;
+	border-radius: 0;
+	background: transparent;
+	backdrop-filter: none;
+	font-size: 0.72rem;
+	line-height: 1.35;
+	letter-spacing: normal;
+	text-align: left;
+	opacity: 0.75;
+	z-index: auto;
+}
+
+/* Commons metaphors as in-slide layers (Reveal scroll mode ignores data-background-image) */
+.desigual-cohort-deck .dq-metaphor-slide {
+	position: relative;
+}
+
+.desigual-cohort-deck .dq-metaphor-slide__img {
+	position: absolute;
+	inset: -8vh -8vw;
+	width: calc(100% + 16vw);
+	height: calc(100% + 16vh);
+	object-fit: cover;
+	filter: blur(2px) brightness(0.55);
+	z-index: 0;
+	pointer-events: none;
+}
+
+.desigual-cohort-deck .dq-metaphor-slide .dq-card {
+	position: relative;
+	z-index: 1;
+}
+
+.desigual-cohort-deck .dq-timecode {
+	position: fixed;
+	right: 1rem;
+	bottom: 1rem;
+	z-index: 3;
+	font-size: 0.72rem;
+	letter-spacing: 0.08em;
+	color: rgb(247 242 232 / 0.55);
+	font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.desigual-cohort-deck .dq-yt-backdrop__frame {
+		filter: blur(22px) grayscale(0.15) brightness(0.45);
+	}
+}

@@ -80,9 +80,17 @@ Al terminar esta sesión puedes:
 
 En el corazón de la campaña está el **núcleo humano del relato**: acción real combinada con animaciones ilustradas de escenas invernales imaginarias. Hashtags de marca: `#PradaHoliday` · `#PradaGifts` · `#Prada`.
 
-**Película de campaña (fuente primaria audiovisual):** [Prada Holiday 2026 · “Drawing Prada: Animated by Hand”](https://www.youtube.com/watch?v=jTiRRC-I1So){:target="_blank" rel="noopener"} (canal Prada). En el deck se usa como **fondo difuminado** a pantalla completa; no sustituye el visionado atento ni autoriza capturas descargadas.
+### Película de campaña (fuente primaria)
 
-{% include youtube.html id="jTiRRC-I1So" title="Prada Holiday 2026 — Drawing Prada: Animated by Hand" %}
+[Prada Holiday 2026 · “Drawing Prada: Animated by Hand”](https://www.youtube.com/watch?v=jTiRRC-I1So){:target="_blank" rel="noopener"} (canal Prada, ~54 s). En el deck se usa como **fondo difuminado**; no sustituye el visionado atento ni autoriza capturas descargadas.
+
+{% include youtube.html id="jTiRRC-I1So" title="Prada Holiday 2026 — Drawing Prada: Animated by Hand (campaña)" %}
+
+### Making-of oficial (proceso)
+
+[Prada Holiday 2026 Campaign · making-of](https://www.youtube.com/watch?v=X3IGnVd0hss){:target="_blank" rel="noopener"} (canal Prada, ~4:52) — John Pomeroy y el equipo de animación a mano. Pieza clave para el hallazgo sobre el **proceso como contenido**.
+
+{% include youtube.html id="X3IGnVd0hss" title="Prada Holiday 2026 Campaign — Drawing Prada: Animated by Hand (making-of oficial)" %}
 
 ## Ideas recurrentes de la cohorte
 
@@ -107,7 +115,7 @@ Casi todos los análisis terminan en la inteligencia artificial aunque la campa�
 
 ### 3 · El proceso creativo se convierte en contenido
 
-Making-of, bocetos, ilustración manual y vídeos de producción pesan tanto como el anuncio acabado. El interés mediático se desplaza del producto a la producción.
+Making-of, bocetos, ilustración manual y vídeos de producción pesan tanto como el anuncio acabado. El interés mediático se desplaza del producto a la producción. Visionad el [making-of oficial](https://www.youtube.com/watch?v=X3IGnVd0hss){:target="_blank" rel="noopener"} (arriba) junto al spot de campaña.
 
 ### 4 · El trabajo humano como signo de lujo
 
@@ -179,7 +187,8 @@ Esta master lecture no cierra el caso: lo **ordena**. Seguid contrastando el dis
 
 ## Créditos de medios
 
-- Película de campaña: Prada, *Holiday 2026 — Drawing Prada: Animated by Hand*, YouTube (canal Prada), id `jTiRRC-I1So`. Uso en clase: visionado / embed oficial; sin descarga de fotogramas para republicar. El deck **no** usa la película como fondo.
+- Película de campaña: Prada, *Holiday 2026 — Drawing Prada: Animated by Hand*, YouTube (canal Prada), id `jTiRRC-I1So` (~54 s). Embed oficial en la lección; fondo difuminado en el deck; sin descarga de fotogramas para republicar.
+- Making-of oficial: Prada, mismo título de campaña / behind-the-scenes, YouTube (canal Prada), id `X3IGnVd0hss` (~4:52). Embed oficial en la lección.
 - Imágenes metafóricas del deck (Commons, dominio público / CC0 / CC BY-SA): mano dibujando (Celineshaw · CC0); salida de fábrica, Watertown NY (Severance Photography · PD); engranaje y telar (Warmglow · CC0); reloj de arena (S Sepp · CC BY-SA 3.0); cámara oscura (Diderot / d’Alembert · PD); mujer tejiendo, Utamaro / MET (CC0).
 
 ## Referencias (orientación)

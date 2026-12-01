@@ -1,0 +1,47 @@
+{
+  "unit_label": "Master Lecture · Desigual · Cohorte 2026",
+  "final_event_theme": "¿Desigual vende productos o posiciones en conflictos culturales?",
+  "lang": "es",
+  "youtube_deck_backdrops": [
+    {
+      "key": "born",
+      "id": "UboRjAfP1Rw",
+      "title": "Born to Disobey",
+      "privacy_embed": "youtube-nocookie",
+      "blurred": true
+    },
+    {
+      "key": "doll",
+      "id": "gLb-wzolnqE",
+      "title": "Not a Doll",
+      "privacy_embed": "youtube-nocookie",
+      "blurred": true
+    }
+  ],
+  "barcelona_b_side": {
+    "official_iframe": false,
+    "note": "Video withdrawn; deck uses Commons metaphor only."
+  },
+  "slides": [
+    { "slide_id": "cover", "heading": "Desigual · Cohorte 2026" },
+    { "slide_id": "intro", "heading": "Más diverso que Prada" },
+    { "slide_id": "map", "heading": "Tres campañas · cuatro voces" },
+    { "slide_id": "c1-lorena", "heading": "Notoriedad ≠ reputación" },
+    { "slide_id": "c1-shift", "heading": "De la colección a Barcelona" },
+    { "slide_id": "c2-nerea", "heading": "Cultural hijacking" },
+    { "slide_id": "c3-noa", "heading": "Antialgoritmo en el algoritmo" },
+    { "slide_id": "c4-doll", "heading": "Quién resignifica" },
+    { "slide_id": "t1", "heading": "Mensajes fuera de control" },
+    { "slide_id": "t2", "heading": "Cultura como medio" },
+    { "slide_id": "t3", "heading": "Comunidad ≠ audiencia" },
+    { "slide_id": "t4", "heading": "Resistencia a la automatización" },
+    { "slide_id": "t5", "heading": "Activismo de marca" },
+    { "slide_id": "berger", "heading": "Cómo se construye la mirada" },
+    { "slide_id": "gill", "heading": "Valores o mercancía" },
+    { "slide_id": "mcrobbie", "heading": "Rebeldía estetizada" },
+    { "slide_id": "entwistle-barnard", "heading": "Vestir la idea · moda como lenguaje" },
+    { "slide_id": "hypothesis", "heading": "Conflictos culturales, no solo producto" },
+    { "slide_id": "lab", "heading": "Una ficha colectiva" },
+    { "slide_id": "outro", "heading": "Lo que la cohorte aporta" }
+  ]
+}

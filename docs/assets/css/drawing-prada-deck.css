@@ -156,11 +156,29 @@
 	line-height: 1.4;
 }
 
+/*
+ * pass-track pins .slide-caption absolute top-right (image-led decks).
+ * Here captions live inside the reading card — keep them in normal flow.
+ */
+.drawing-prada-deck .reveal .slides section .slide-caption,
 .drawing-prada-deck .slide-caption {
-	margin-top: 0.85rem;
+	position: static;
+	top: auto;
+	right: auto;
+	width: auto;
+	max-width: none;
+	margin: 0.85rem 0 0;
+	padding: 0;
+	border: 0;
+	border-radius: 0;
+	background: transparent;
+	backdrop-filter: none;
 	font-size: 0.72rem;
 	line-height: 1.35;
+	letter-spacing: normal;
+	text-align: left;
 	opacity: 0.75;
+	z-index: auto;
 }
 
 /* Commons metaphors as in-slide layers (Reveal scroll mode ignores data-background-image) */

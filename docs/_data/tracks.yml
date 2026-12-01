@@ -317,3 +317,11 @@
       deck_path: 'tracks/en/uem/2627-ml/drawing-prada/'
       deck_permalink: '/master-lectures/drawing-prada/'
       lesson_path: 'lessons/es/master-lectures/drawing-prada-animated-by-hand/'
+    - title: 'Master Lecture · Desigual · Cohorte 2026'
+      slug: 'desigual-cohort'
+      unit_id: ML-DESIGUAL-COHORT-2026
+      special: true
+      lang: es
+      deck_path: 'tracks/en/uem/2627-ml/desigual-cohort/'
+      deck_permalink: '/master-lectures/desigual-cohort/'
+      lesson_path: 'lessons/es/master-lectures/desigual-cohort-campaigns/'
