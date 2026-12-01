@@ -1,0 +1,107 @@
+{
+  "unit_label": "Master Lecture · Desigual · Cohort 2026",
+  "final_event_theme": "Does Desigual sell products or positions in cultural conflicts?",
+  "lang": "en",
+  "youtube_deck_backdrops": [
+    {
+      "key": "born",
+      "id": "UboRjAfP1Rw",
+      "title": "Born to Disobey",
+      "privacy_embed": "youtube-nocookie",
+      "blurred": true
+    },
+    {
+      "key": "doll",
+      "id": "gLb-wzolnqE",
+      "title": "Not a Doll",
+      "privacy_embed": "youtube-nocookie",
+      "blurred": true
+    }
+  ],
+  "barcelona_b_side": {
+    "official_iframe": false,
+    "note": "Video withdrawn; deck uses Commons metaphor only."
+  },
+  "slides": [
+    {
+      "slide_id": "cover",
+      "heading": "Desigual · Cohort 2026"
+    },
+    {
+      "slide_id": "intro",
+      "heading": "More diverse than Prada"
+    },
+    {
+      "slide_id": "map",
+      "heading": "Three campaigns · four voices"
+    },
+    {
+      "slide_id": "c1-lorena",
+      "heading": "Notoriety ≠ reputation"
+    },
+    {
+      "slide_id": "c1-shift",
+      "heading": "From the collection to Barcelona"
+    },
+    {
+      "slide_id": "c2-nerea",
+      "heading": "Cultural hijacking"
+    },
+    {
+      "slide_id": "c3-noa",
+      "heading": "Anti-algorithm within the algorithm"
+    },
+    {
+      "slide_id": "c4-doll",
+      "heading": "Who redefines"
+    },
+    {
+      "slide_id": "t1",
+      "heading": "Messages out of control"
+    },
+    {
+      "slide_id": "t2",
+      "heading": "Culture as medium"
+    },
+    {
+      "slide_id": "t3",
+      "heading": "Community ≠ audience"
+    },
+    {
+      "slide_id": "t4",
+      "heading": "Resistance to automation"
+    },
+    {
+      "slide_id": "t5",
+      "heading": "Brand activism"
+    },
+    {
+      "slide_id": "berger",
+      "heading": "How the gaze is constructed"
+    },
+    {
+      "slide_id": "gill",
+      "heading": "Values or merchandise"
+    },
+    {
+      "slide_id": "mcrobbie",
+      "heading": "Aestheticized rebellion"
+    },
+    {
+      "slide_id": "entwistle-barnard",
+      "heading": "Dressing the idea · fashion as language"
+    },
+    {
+      "slide_id": "hypothesis",
+      "heading": "Cultural conflicts, not just product"
+    },
+    {
+      "slide_id": "lab",
+      "heading": "A collective card"
+    },
+    {
+      "slide_id": "outro",
+      "heading": "What the cohort brings"
+    }
+  ]
+}
