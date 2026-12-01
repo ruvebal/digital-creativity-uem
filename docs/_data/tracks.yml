@@ -309,3 +309,11 @@
       deck_path: 'tracks/en/uem/2627-ml/volume-depth-digital/'
       deck_permalink: '/master-lectures/volume-depth-digital/'
       lesson_path: 'lessons/en/master-lectures/volume-depth-digital/'
+    - title: 'Master Lecture · Drawing Prada: Animated by Hand'
+      slug: 'drawing-prada'
+      unit_id: ML-DP-HOLIDAY-2026
+      special: true
+      lang: es
+      deck_path: 'tracks/en/uem/2627-ml/drawing-prada/'
+      deck_permalink: '/master-lectures/drawing-prada/'
+      lesson_path: 'lessons/es/master-lectures/drawing-prada-animated-by-hand/'

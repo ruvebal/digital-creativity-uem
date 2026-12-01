@@ -15,6 +15,7 @@ description: 'Master lectures transversales de análisis para Creación Digital 
 | --- | --- | --- |
 | **Morfología de la imagen** | [Lesson (EN)]({{ '/lessons/en/master-lectures/image-morphology/' | relative_url }}) | [Deck]({{ '/master-lectures/image-morphology/' | relative_url }}) |
 | **Análisis de imagen de moda** | [Lección]({{ '/lessons/es/nuevos-medios-moda/special-analisis-imagen-moda/' | relative_url }}) | [Deck]({{ '/master-lectures/fashion-image-analysis/' | relative_url }}) |
+| **Drawing Prada: Animated by Hand** | [Lección]({{ '/lessons/es/master-lectures/drawing-prada-animated-by-hand/' | relative_url }}) | [Deck]({{ '/master-lectures/drawing-prada/' | relative_url }}) |
 | **Danza, cine y moda** (ciclo) | [Índice]({{ '/lessons/es/master-lectures/danza-cine-moda/' | relative_url }}) | — |
 | ↳ 1/3 · ¿Qué hace una prenda cuando el cuerpo se mueve? | [Lección]({{ '/lessons/es/master-lectures/danza-cine-moda-cuerpo-tela/' | relative_url }}) | [Deck]({{ '/master-lectures/dance-cinema-fashion-body-cloth/' | relative_url }}) |
 | ↳ 2/3 · ¿Quién da forma a un baile: el vestuario o la cámara? | [Lección]({{ '/lessons/es/master-lectures/danza-cine-moda-vestuario-camara/' | relative_url }}) | [Deck]({{ '/master-lectures/dance-cinema-fashion-costume-camera/' | relative_url }}) |

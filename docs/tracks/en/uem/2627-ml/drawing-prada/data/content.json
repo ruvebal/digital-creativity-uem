@@ -1,0 +1,34 @@
+{
+  "unit_label": "Master Lecture · Drawing Prada: Animated by Hand",
+  "final_event_theme": "¿Prada vende productos o una posición cultural frente a la automatización visual?",
+  "lang": "es",
+  "youtube_backdrop": {
+    "id": "jTiRRC-I1So",
+    "title": "Prada Holiday 2026 | Drawing Prada: Animated by Hand",
+    "base_start_seconds": 54,
+    "seek_formula": "t_i = 54 + i * (54 / slide_count)",
+    "privacy_embed": "youtube-nocookie",
+    "blurred": true,
+    "note": "Campaign film embedded as ambient backdrop only; no download of stills. Hand-maintained include decks/drawing-prada.html (not schema_version 2)."
+  },
+  "slides": [
+    { "slide_id": "cover", "heading": "Drawing Prada: Animated by Hand" },
+    { "slide_id": "id", "heading": "La campaña" },
+    { "slide_id": "credits", "heading": "Quién firma el relato" },
+    { "slide_id": "hypothesis", "heading": "Hipótesis colectiva" },
+    { "slide_id": "h1", "heading": "No vende únicamente productos" },
+    { "slide_id": "h2", "heading": "La IA es el personaje ausente" },
+    { "slide_id": "h3", "heading": "El proceso se vuelve contenido" },
+    { "slide_id": "h4", "heading": "El tiempo humano como material de lujo" },
+    { "slide_id": "tension", "heading": "Slow craft / compra rápida" },
+    { "slide_id": "berger", "heading": "¿Qué trabajo humano vemos?" },
+    { "slide_id": "gill", "heading": "Autenticidad como mercancía" },
+    { "slide_id": "mcrobbie", "heading": "Estetización de la creatividad" },
+    { "slide_id": "entwistle", "heading": "Moda y cuerpo" },
+    { "slide_id": "barnard", "heading": "Moda como comunicación" },
+    { "slide_id": "bourdieu-mcluhan", "heading": "Jung · Bourdieu · McLuhan" },
+    { "slide_id": "position", "heading": "¿Productos o posición?" },
+    { "slide_id": "lab", "heading": "Una ficha colectiva" },
+    { "slide_id": "outro", "heading": "Lo que la cohorte aporta" }
+  ]
+}

@@ -1,0 +1,125 @@
+/* Drawing Prada master lecture — blurred full-screen campaign film backdrop */
+.drawing-prada-deck {
+	--dp-card-bg: color-mix(in srgb, #0b1220 78%, transparent);
+	--dp-ink: #f7f2e8;
+	--dp-accent: #e8c56c;
+}
+
+.drawing-prada-deck .dp-yt-backdrop {
+	position: fixed;
+	inset: 0;
+	z-index: 0;
+	overflow: hidden;
+	pointer-events: none;
+	background: #050816;
+}
+
+.drawing-prada-deck .dp-yt-backdrop__frame {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	width: 177.78vh; /* 16:9 cover */
+	height: 100vh;
+	min-width: 100vw;
+	min-height: 56.25vw;
+	transform: translate(-50%, -50%) scale(1.12);
+	border: 0;
+	filter: blur(18px) saturate(0.85) brightness(0.55);
+	opacity: 0.88;
+}
+
+.drawing-prada-deck .dp-yt-backdrop__veil {
+	position: absolute;
+	inset: 0;
+	background:
+		linear-gradient(180deg, rgb(5 8 22 / 0.55), rgb(5 8 22 / 0.72)),
+		linear-gradient(90deg, rgb(5 8 22 / 0.35), transparent 40%, rgb(5 8 22 / 0.4));
+}
+
+.drawing-prada-deck .reveal {
+	position: relative;
+	z-index: 1;
+	background: transparent !important;
+}
+
+.drawing-prada-deck .reveal .slides section {
+	background: transparent !important;
+}
+
+.drawing-prada-deck .student-media-slide,
+.drawing-prada-deck .dp-card {
+	max-width: min(42rem, 92vw);
+	margin: 0 auto;
+	padding: clamp(1.25rem, 3vw, 2rem);
+	border-radius: 0.35rem;
+	background: var(--dp-card-bg);
+	color: var(--dp-ink);
+	border: 1px solid color-mix(in srgb, var(--dp-accent) 28%, transparent);
+	box-shadow: 0 1.25rem 3rem rgb(0 0 0 / 0.35);
+	text-align: left;
+}
+
+.drawing-prada-deck .dp-card h1,
+.drawing-prada-deck .dp-card h2,
+.drawing-prada-deck .student-media-slide h1,
+.drawing-prada-deck .student-media-slide h2 {
+	color: var(--dp-ink);
+	margin: 0 0 0.65rem;
+	line-height: 1.15;
+	font-weight: 650;
+	letter-spacing: -0.01em;
+}
+
+.drawing-prada-deck .dp-card .dp-kicker,
+.drawing-prada-deck .student-media-slide .dp-kicker {
+	display: block;
+	margin-bottom: 0.55rem;
+	font-size: 0.78rem;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+	color: var(--dp-accent);
+}
+
+.drawing-prada-deck .dp-card p,
+.drawing-prada-deck .student-media-slide p {
+	margin: 0.45rem 0;
+	font-size: clamp(1rem, 2.2vw, 1.2rem);
+	line-height: 1.45;
+}
+
+.drawing-prada-deck .dp-card .dp-prompt,
+.drawing-prada-deck .student-media-slide .dp-prompt {
+	margin-top: 1rem;
+	padding-top: 0.75rem;
+	border-top: 1px solid color-mix(in srgb, var(--dp-accent) 35%, transparent);
+	font-size: 0.98rem;
+	font-style: italic;
+	opacity: 0.92;
+}
+
+.drawing-prada-deck .dp-card ul {
+	margin: 0.5rem 0 0;
+	padding-left: 1.15rem;
+}
+
+.drawing-prada-deck .dp-card li {
+	margin: 0.25rem 0;
+	line-height: 1.4;
+}
+
+.drawing-prada-deck .dp-timecode {
+	position: fixed;
+	right: 1rem;
+	bottom: 1rem;
+	z-index: 3;
+	font-size: 0.72rem;
+	letter-spacing: 0.08em;
+	color: rgb(247 242 232 / 0.55);
+	font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.drawing-prada-deck .dp-yt-backdrop__frame {
+		filter: blur(22px) grayscale(0.15) brightness(0.45);
+	}
+}

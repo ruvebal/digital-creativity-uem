@@ -15,6 +15,7 @@ Shared **analysis methods** used across tracks. Not official CONTENIDOS unit IDs
 | --- | --- | --- |
 | **Image morphology** | [Lesson]({{ '/lessons/en/master-lectures/image-morphology/' | relative_url }}) | [Deck]({{ '/master-lectures/image-morphology/' | relative_url }}) |
 | **Fashion image analysis** | [Lesson]({{ '/lessons/en/master-lectures/fashion-image-analysis/' | relative_url }}) | [Deck]({{ '/master-lectures/fashion-image-analysis/' | relative_url }}) |
+| **Drawing Prada: Animated by Hand** | [Lesson (ES first)]({{ '/lessons/es/master-lectures/drawing-prada-animated-by-hand/' | relative_url }}) · EN twin pending | [Deck]({{ '/master-lectures/drawing-prada/' | relative_url }}) |
 | **Volume perception and depth** (series) | Perceive · construct · compute — enrichment after I.5, before I.6 | — |
 | ↳ A · Seeing volume | [Lesson]({{ '/lessons/en/master-lectures/volume-depth-perception/' | relative_url }}) | [Deck]({{ '/master-lectures/volume-depth-perception/' | relative_url }}) |
 | ↳ B · Constructing space | [Lesson]({{ '/lessons/en/master-lectures/volume-depth-construction/' | relative_url }}) | [Deck]({{ '/master-lectures/volume-depth-construction/' | relative_url }}) |
