@@ -1118,6 +1118,34 @@ html.dark,
 	line-height: 1.4;
 	color: var(--muted, #5c534a);
 }
+/* Sparse pair strip — two looks, one breath of air, not a gallery wall */
+.d3-fashion-strip {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1.25rem 1.5rem;
+	margin: 2rem auto 2.75rem;
+	max-width: 40rem;
+}
+.d3-fashion-strip figure {
+	margin: 0;
+}
+.d3-fashion-strip img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+.prose .d3-fashion-strip figcaption {
+	margin-top: 0.45rem;
+	font-size: 0.8rem;
+	line-height: 1.35;
+	color: var(--muted, #5c534a);
+}
+@media (max-width: 640px) {
+	.d3-fashion-strip {
+		grid-template-columns: 1fr;
+		max-width: 22rem;
+	}
+}
 .d3-section-divider {
 	margin: 2.25rem auto 1.75rem;
 	max-width: 42rem;

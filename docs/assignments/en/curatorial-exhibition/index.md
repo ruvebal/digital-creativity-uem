@@ -30,17 +30,28 @@ This exhibition **will not be produced**. That freedom is the point. Think big. 
 
 > **Permission.** Surreal or quiet — both can pass. Maximal fantasy and a single vitrine with three carefully argued pieces can earn the same band. What is graded is claim, selection judgement, media dialogue, visitor experience, citation, process, ethics, and the clarity of the package — **not** budget, venue booking, or “elephant density.”
 
-<figure class="d3-fashion-figure" aria-labelledby="d3-fashion-montreal-caption" markdown="0">
-  <img src="{{ '/assets/images/assignments/d3-fashion-montreal-dress.jpg' | relative_url }}?v=1" width="640" height="957" alt="Museum photograph of a dress on a mannequin, Musée de la mode, Montreal." loading="lazy" decoding="async" />
-  <figcaption id="d3-fashion-montreal-caption">A garment already waits for a room. Your job is the argument around it — not a denser pile of looks. Dress · Musée de la mode, Montreal · Daderot · <a href="https://commons.wikimedia.org/wiki/File:Dress,_details_unknown_-_Mus%C3%A9e_de_la_mode_-_Montreal,_Canada_-_DSC07252.jpg" target="_blank" rel="noopener">Wikimedia Commons</a> · CC0. Example only; do not copy this piece as your claim.</figcaption>
+<div class="d3-fashion-strip" markdown="0">
+<figure aria-labelledby="d3-fashion-montreal-caption">
+  <img src="{{ '/assets/images/assignments/d3-fashion-montreal-dress.jpg' | relative_url }}?v=2" width="640" height="957" alt="Museum photograph of a dress on a mannequin, Musée de la mode, Montreal." loading="lazy" decoding="async" />
+  <figcaption id="d3-fashion-montreal-caption">A garment already waits for a room. Musée de la mode, Montreal · Daderot · <a href="https://commons.wikimedia.org/wiki/File:Dress,_details_unknown_-_Mus%C3%A9e_de_la_mode_-_Montreal,_Canada_-_DSC07252.jpg" target="_blank" rel="noopener">Commons</a> · CC0.</figcaption>
 </figure>
+<figure aria-labelledby="d3-fashion-met-evening-caption">
+  <img src="{{ '/assets/images/assignments/d3-fashion-met-evening-1840.jpg' | relative_url }}?v=1" width="480" height="678" alt="American evening dress, 1840–42, photographed as a museum garment." loading="lazy" decoding="async" />
+  <figcaption id="d3-fashion-met-evening-caption">Silhouette as claim. Evening dress 1840–42 · Met · <a href="https://commons.wikimedia.org/wiki/File:Evening_Dress_1840-42_American.jpg" target="_blank" rel="noopener">Commons</a> · CC0.</figcaption>
+</figure>
+</div>
 
 ### Communicate and inspire
 
 The course final theme is **Communicate and inspire: What is fashion for you?** Your exhibition must *communicate* a point of view and *inspire* the spectator to act as a creative reader — not as a passive consumer of looks. Leave intentional gaps. Invite the receptor to fulfil meaning.
 
+<figure class="d3-fashion-figure" aria-labelledby="d3-fashion-nina-caption" markdown="0">
+  <img src="{{ '/assets/images/assignments/d3-fashion-nina-ricci.jpg' | relative_url }}?v=1" width="416" height="640" alt="1968 Nina Ricci evening dress on display in the V&amp;A fashion gallery." loading="lazy" decoding="async" />
+  <figcaption id="d3-fashion-nina-caption">A look in a gallery is already an edit. Nina Ricci evening dress, 1968 · V&amp;A · Zorba the Geek · <a href="https://commons.wikimedia.org/wiki/File:1968_Nina_Ricci_evening_dress_from_the_V_and_A_fashion_gallery_-_geograph.org.uk_-_1162570.jpg" target="_blank" rel="noopener">Commons</a> · CC BY-SA 2.0. Example only.</figcaption>
+</figure>
+
 <figure class="d3-section-divider" aria-hidden="true" markdown="0">
-  <img src="{{ '/assets/images/assignments/d3-curatorial-divider-seam.svg' | relative_url }}?v=1" width="960" height="48" alt="" loading="lazy" decoding="async" />
+  <img src="{{ '/assets/images/assignments/d3-curatorial-divider-seam.svg' | relative_url }}?v=2" width="960" height="48" alt="" loading="lazy" decoding="async" />
 </figure>
 
 ## What a curatorial proposal is (four layers)
@@ -77,15 +88,26 @@ Apply the course habit of **critical image reading** (Master Lecture method and 
 
 Do not close every meaning. Design **at least two intentional gaps** where the spectator must invent, choose, or remount the reading. That is not vagueness; it is curatorial craft.
 
-<figure class="d3-fashion-figure" aria-labelledby="d3-fashion-drawing-caption" markdown="0">
-  <img src="{{ '/assets/images/assignments/d3-fashion-illustration-saint-igny.jpg' | relative_url }}?v=1" width="650" height="1053" alt="Historical fashion plate drawing by Jean de Saint-Igny showing a standing figure in period dress." loading="lazy" decoding="async" />
-  <figcaption id="d3-fashion-drawing-caption">Drawing is already curation: line, pose, and blank paper decide what the spectator fills. Jean de Saint-Igny · Fashion plate · public domain · <a href="https://commons.wikimedia.org/wiki/File:Jean_de_Saint-Igny_-_Fashion_Plate_-_WGA20660.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>. Illustration of media dialogue — not a piece list for you to clone.</figcaption>
+<div class="d3-fashion-strip" markdown="0">
+<figure aria-labelledby="d3-fashion-drawing-caption">
+  <img src="{{ '/assets/images/assignments/d3-fashion-illustration-saint-igny.jpg' | relative_url }}?v=2" width="650" height="1053" alt="Historical fashion plate drawing by Jean de Saint-Igny." loading="lazy" decoding="async" />
+  <figcaption id="d3-fashion-drawing-caption">Line already curates. Jean de Saint-Igny · PD · <a href="https://commons.wikimedia.org/wiki/File:Jean_de_Saint-Igny_-_Fashion_Plate_-_WGA20660.jpg" target="_blank" rel="noopener">Commons</a>.</figcaption>
+</figure>
+<figure aria-labelledby="d3-fashion-plate-caption">
+  <img src="{{ '/assets/images/assignments/d3-fashion-plate-morning.jpg' | relative_url }}?v=1" width="636" height="1050" alt="Fashion plate of morning dress and full dress by John Bell." loading="lazy" decoding="async" />
+  <figcaption id="d3-fashion-plate-caption">Print as medium. John Bell · morning / full dress · LACMA · PD · <a href="https://commons.wikimedia.org/wiki/File:Fashion_Plate_(Morning_Dress_-_Full_Dress)_LACMA_M.86.266.82.jpg" target="_blank" rel="noopener">Commons</a>.</figcaption>
+</figure>
+</div>
+
+<figure class="d3-fashion-figure" aria-labelledby="d3-fashion-givenchy-caption" markdown="0">
+  <img src="{{ '/assets/images/assignments/d3-fashion-givenchy-illustration.jpg' | relative_url }}?v=1" width="540" height="675" alt="Fashion illustration associated with Givenchy, drawn figure in dress." loading="lazy" decoding="async" />
+  <figcaption id="d3-fashion-givenchy-caption">Illustration vs photograph is already a media dialogue. Givenchy fashion illustration · Trekinasibyllinedream · <a href="https://commons.wikimedia.org/wiki/File:Arend-Basile_Givenchy_Fashion_Illustration.jpg" target="_blank" rel="noopener">Commons</a> · CC0. Not a lookbook to copy.</figcaption>
 </figure>
 
 **Do not confuse the four exhibition layers with Steimberg’s triad.** Theme / garment / media / space are *curatorial materials*. Language / medium / support name how meaning travels. You need both.
 
 <figure class="d3-section-divider" aria-hidden="true" markdown="0">
-  <img src="{{ '/assets/images/assignments/d3-curatorial-divider-rooms.svg' | relative_url }}?v=1" width="960" height="72" alt="" loading="lazy" decoding="async" />
+  <img src="{{ '/assets/images/assignments/d3-curatorial-divider-rooms.svg' | relative_url }}?v=2" width="960" height="72" alt="" loading="lazy" decoding="async" />
 </figure>
 
 ## Your claim must be scholarly *and* personal
@@ -140,9 +162,20 @@ Must include:
 - **Supporting visuals** as needed: garment images, piece proposals, artist/venue drawings, collages, mock-ups, renders, storyboards — free tools and free format. Prefer a few strong images over a dense wallpaper.  
 - **Access & care notes** for the *fiction* (intensity, darkness, scent, participation metaphors) so a reader understands what you are scoring.
 
-<figure class="d3-fashion-figure d3-fashion-figure--wide" aria-labelledby="d3-fashion-momu-caption" markdown="0">
-  <img src="{{ '/assets/images/assignments/d3-fashion-momu-knitwear.jpg' | relative_url }}?v=1" width="960" height="720" alt="Exhibition view inside ModeMuseum Antwerp with garments displayed in a gallery space." loading="lazy" decoding="async" />
-  <figcaption id="d3-fashion-momu-caption">Space is a sentence. Knitwear installation view · ModeMuseum Antwerp · Jvhertum · public domain · <a href="https://commons.wikimedia.org/wiki/File:Modemuseum_Antwerpen.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>. Atmosphere reference for journey thinking — invent your own rooms.</figcaption>
+<div class="d3-fashion-strip" markdown="0">
+<figure aria-labelledby="d3-fashion-momu-caption">
+  <img src="{{ '/assets/images/assignments/d3-fashion-momu-knitwear.jpg' | relative_url }}?v=2" width="960" height="720" alt="Exhibition view inside ModeMuseum Antwerp." loading="lazy" decoding="async" />
+  <figcaption id="d3-fashion-momu-caption">Space is a sentence. ModeMuseum Antwerp · Jvhertum · PD · <a href="https://commons.wikimedia.org/wiki/File:Modemuseum_Antwerpen.jpg" target="_blank" rel="noopener">Commons</a>.</figcaption>
+</figure>
+<figure aria-labelledby="d3-fashion-ftm-caption">
+  <img src="{{ '/assets/images/assignments/d3-fashion-textile-museum.jpg' | relative_url }}?v=1" width="640" height="960" alt="Fashion and Textile Museum building facade." loading="lazy" decoding="async" />
+  <figcaption id="d3-fashion-ftm-caption">Institution as medium. Fashion and Textile Museum · Laika ac · <a href="https://commons.wikimedia.org/wiki/File:Fashion_and_Textile_Museum_(20607613278).jpg" target="_blank" rel="noopener">Commons</a> · CC BY-SA 2.0.</figcaption>
+</figure>
+</div>
+
+<figure class="d3-fashion-figure" aria-labelledby="d3-fashion-met-study-caption" markdown="0">
+  <img src="{{ '/assets/images/assignments/d3-fashion-met-study.jpg' | relative_url }}?v=1" width="640" height="908" alt="Met fashion study drawing of a woman in a white floral dress." loading="lazy" decoding="async" />
+  <figcaption id="d3-fashion-met-study-caption">Study before spectacle. Fashion study · woman in white floral dress · Met · CC0 · <a href="https://commons.wikimedia.org/wiki/File:Fashion_Study-_Woman_in_a_White_Floral_Dress_MET_DP809410.jpg" target="_blank" rel="noopener">Commons</a>. Invent your own rooms and collisions.</figcaption>
 </figure>
 
 Format: designed PDF, slideshow-as-document, navigable site, or another format agreed with the professor. It must stand alone for a **cold reader**. Live staging or public defence of the show is **not** required and is **not** assessed.
@@ -208,18 +241,20 @@ Production scale and realism are **not** graded. Mounting the exhibition is **no
 The photocentric habit of the semester — more renders, more glare, more explanation — is not the only regime available. Leave darkness, silence, and unfinished captions where they serve the question. Then let a cold reader walk the rooms you invented — whether those rooms are a cathedral of mist or a single drawer left ajar.
 
 <figure class="d3-section-divider" aria-hidden="true" markdown="0">
-  <img src="{{ '/assets/images/assignments/d3-curatorial-divider-seam.svg' | relative_url }}?v=1" width="960" height="48" alt="" loading="lazy" decoding="async" />
+  <img src="{{ '/assets/images/assignments/d3-curatorial-divider-seam.svg' | relative_url }}?v=2" width="960" height="48" alt="" loading="lazy" decoding="async" />
 </figure>
 
 ## Optional AI prompts — structure & research only
 
 AI is **allowed** as a secondary helper once *you* have decided the creative core. It is **banned** from inventing the concept, contrast, critical reading, originality, personal voice, or “the unexpected twist” for you. Living the creative process — ideation, doubt, incubation, selection — is the point of the course.
 
-**Hard rule for every prompt below.** Paste your own decisions in the `YOUR_*` fields first. If a field is empty, stop and decide as a human before calling any tool. Ask the model to **refuse** artistic invention and to **orient** structure or research instead.
+**Hard rule for every prompt below.** Each prompt **must** begin with the Read-first line (the published brief). Paste your own decisions in the `YOUR_*` fields first. If a field is empty, stop and decide as a human before calling any tool. Ask the model to **refuse** artistic invention and to **orient** structure or research instead.
 
 ### Prompt A — freeze human decisions (run first)
 
 ```text
+Read first https://ruvebal.github.io/digital-creativity-uem/assignments/en/curatorial-exhibition/
+
 You are a structural assistant for a university curatorial exhibition proposal
 (Digital Creativity · D3 · “What is fashion for you?”). You MUST NOT invent,
 improve, or replace artistic decisions.
@@ -240,6 +275,8 @@ looks, titles, or “more original” concepts.
 ### Prompt B — document outline (after A)
 
 ```text
+Read first https://ruvebal.github.io/digital-creativity-uem/assignments/en/curatorial-exhibition/
+
 Using ONLY the locked decisions from Prompt A, propose a cold-reader outline
 for my curatorial pitch + process addendum. Sections must match a designed
 package: title/premise, curatorial statement, theme development, selection
@@ -254,6 +291,8 @@ one sentence of orientation per section only.
 ### Prompt C — intermediate research orientation (secondary phase)
 
 ```text
+Read first https://ruvebal.github.io/digital-creativity-uem/assignments/en/curatorial-exhibition/
+
 I already chose: YOUR_THEME_KEYWORDS and these piece areas: YOUR_AREAS.
 Orient my next research steps for a fashion exhibition proposal (sources to
 open, questions to ask images, credit hygiene). Suggest search phrasings and
@@ -267,6 +306,8 @@ in my voice. Prefer orientation over content generation.
 ### Prompt D — package polish (late only)
 
 ```text
+Read first https://ruvebal.github.io/digital-creativity-uem/assignments/en/curatorial-exhibition/
+
 Here is my draft structure and my locked decisions (paste again). Help me
 check completeness against: claim, ≥8 pieces across ≥3 areas, two media
 collisions, two spectator gaps, language/medium/support, circulation note,
@@ -295,7 +336,7 @@ Use other AI tools the same way in later phases: research maps, citation formatt
 {% if site.publication.publish_internal_metadata %}
 
 <!-- curriculum-internal:
-D3 curatorial exhibition rewritten 2026-12-01 to match CT D3 standards: document-only (no Atrium/live staging), dream-first hypothetical show, theme What is fashion for you? / Communicate and inspire, spectator-as-creative, media+intra dialogue, triad+circulation, Zotero, process addendum, detailed AI, Munari constraint. Graphics: d3-curatorial-layers-columns.svg · d3-curatorial-visitor-journey.svg · divider-seam/rooms. Sparse unused Commons fashion: montreal-dress (CC0) · saint-igny plate (PD) · momu Antwerp (PD). Optional AI prompts ban artistic decisions; allow structure/research orientation only. Official Case/problem 15%. Student HTML must not name Ahmes/Athanor/DevIAC.
+D3 curatorial exhibition rewritten 2026-12-01 to match CT D3 standards: document-only (no Atrium/live staging), dream-first hypothetical show, theme What is fashion for you? / Communicate and inspire, spectator-as-creative, media+intra dialogue, triad+circulation, Zotero, process addendum, detailed AI, Munari constraint. Archive hero: archive-d3-curatorial-exhibition (dc-i geometry-live, same pattern as /tracks/en/). Graphics: layered plates · divider-seam/rooms (platonic structure→mid-fractal→deconstruct, minimal). Fashion Commons (unused in prior sessions): montreal, met evening 1840, nina ricci V&A, saint-igny, LACMA morning plate, givenchy illustration, momu, fashion textile museum, met floral study. Optional AI prompts all start with Read first published URL; ban artistic decisions. Official Case/problem 15%. Student HTML must not name Ahmes/Athanor/DevIAC.
 SESSION-RHYTHM §D3 amended in parallel (document submission).
 -->
 

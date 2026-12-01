@@ -97,6 +97,13 @@
 			"title": "Bibliografía",
 			"family": "dc-i",
 			"seed": "bibliography-es"
+		},
+		{
+			"url": "/assignments/en/curatorial-exhibition/",
+			"asset": "archive-d3-curatorial-exhibition",
+			"title": "D3 · Curatorial exhibition",
+			"family": "dc-i",
+			"seed": "d3-curatorial-exhibition"
 		}
 	]
 }
