@@ -39,7 +39,7 @@ forged: 2026-12-01
 
 > **Las campañas más exitosas de Desigual ya no se organizan alrededor del producto, sino alrededor de conflictos culturales.**
 
-**Presentación en clase:** [abrir deck]({{ '/master-lectures/desigual-cohort/' | relative_url }}) · [English lesson]({{ '/lessons/en/master-lectures/desigual-cohort-campaigns/' | relative_url }})
+**Presentación en clase:** [abrir deck (ES)]({{ '/master-lectures/desigual-cohort/' | relative_url }}) · [deck (EN)]({{ '/master-lectures/desigual-cohort/en/' | relative_url }}) · [English lesson]({{ '/lessons/en/master-lectures/desigual-cohort-campaigns/' | relative_url }})
 
 Esta es una **Master Lecture** transversal. Parte del **Estado del arte colaborativo enriquecido** de la cohorte 2026 y lo abre a discusión académica. Contrasta con [Drawing Prada]({{ '/lessons/es/master-lectures/drawing-prada-animated-by-hand/' | relative_url }}): allí el consenso giró sobre artesanía e IA; aquí el debate se diversifica.
 

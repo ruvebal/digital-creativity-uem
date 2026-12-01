@@ -39,7 +39,7 @@ forged: 2026-12-01
 
 > **Prada no vende solo productos: vende una posición cultural sobre el trabajo humano en una cultura visual automatizada.**
 
-**Presentación en clase:** [abrir deck]({{ '/master-lectures/drawing-prada/' | relative_url }}) · [English lesson]({{ '/lessons/en/master-lectures/drawing-prada-animated-by-hand/' | relative_url }})
+**Presentación en clase:** [abrir deck (ES)]({{ '/master-lectures/drawing-prada/' | relative_url }}) · [deck (EN)]({{ '/master-lectures/drawing-prada/en/' | relative_url }}) · [English lesson]({{ '/lessons/en/master-lectures/drawing-prada-animated-by-hand/' | relative_url }})
 
 Esta es una **Master Lecture** transversal — no es una fila de CONTENIDOS oficiales. Parte del **Estado del arte colaborativo (v2)** de la cohorte y lo abre a discusión académica.
 

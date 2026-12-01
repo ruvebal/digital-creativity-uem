@@ -12,7 +12,7 @@ status: pilot
 tags: [master-lecture, campaign, Desigual, cohort, identity, algorithms, activism, transversal]
 master_idea: 'The most successful Desigual campaigns are no longer organized around the product, but around cultural conflicts.'
 practice_anchor: 'Collective card: one theme (1–5) + one theoretical opening + evidence (timecode or withdrawal of piece)'
-deck_url: /master-lectures/desigual-cohort/
+deck_url: /master-lectures/desigual-cohort/en/
 ---
 
 <!-- prettier-ignore-start -->
@@ -39,7 +39,7 @@ forged: 2026-12-01
 
 > **The most successful Desigual campaigns are no longer organized around the product, but around cultural conflicts.**
 
-**Classroom presentation:** [open deck]({{ '/master-lectures/desigual-cohort/' | relative_url }}) · [Spanish lesson]({{ '/lessons/es/master-lectures/desigual-cohort-campaigns/' | relative_url }})
+**Classroom presentation:** [open deck (EN)]({{ '/master-lectures/desigual-cohort/en/' | relative_url }}) · [deck (ES)]({{ '/master-lectures/desigual-cohort/' | relative_url }}) · [Spanish lesson]({{ '/lessons/es/master-lectures/desigual-cohort-campaigns/' | relative_url }})
 
 This is a **transversal Master Lecture**. It starts from the **Enriched Collaborative State of the Art** of the 2026 cohort and opens it to academic discussion. It contrasts with [Drawing Prada]({{ '/lessons/en/master-lectures/drawing-prada-animated-by-hand/' | relative_url }}): there, the consensus revolved around craft and AI; here, the debate diversifies.
 

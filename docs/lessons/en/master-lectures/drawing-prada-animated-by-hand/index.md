@@ -12,7 +12,7 @@ status: pilot
 tags: [master-lecture, campaign, craft, AI, cohort, transversal]
 master_idea: 'Prada turns craft and human time into a strategic language against an increasingly automated visual culture.'
 practice_anchor: 'Collective card: one finding + one theoretical opening + evidence with timecode'
-deck_url: /master-lectures/drawing-prada/
+deck_url: /master-lectures/drawing-prada/en/
 ---
 
 <!-- prettier-ignore-start -->
@@ -39,7 +39,7 @@ forged: 2026-12-01
 
 > **Prada does not just sell products: it sells a cultural position on human labor in an automated visual culture.**
 
-**In-class presentation:** [open deck]({{ '/master-lectures/drawing-prada/' | relative_url }}) · [Spanish lesson]({{ '/lessons/es/master-lectures/drawing-prada-animated-by-hand/' | relative_url }})
+**In-class presentation:** [open deck (EN)]({{ '/master-lectures/drawing-prada/en/' | relative_url }}) · [deck (ES)]({{ '/master-lectures/drawing-prada/' | relative_url }}) · [Spanish lesson]({{ '/lessons/es/master-lectures/drawing-prada-animated-by-hand/' | relative_url }})
 
 This is a **Master Lecture** — a transversal module, not an official CONTENIDOS row. It starts from the cohort’s **State of the Art (v2)** and opens it to academic discussion.
 
