@@ -103,7 +103,9 @@ breadcrumbs = breadcrumbs | push: breadcrumb_item %} {% endif %} {% endfor %}
 			{% include lesson-action-bar.html %}
 			</div>
 
-			<header class="lesson-header{% if site.data.archive_covers[page.url] %} hero-section hero-section--archive hero-section--hub{% endif %}">
+			{% assign archive_cover = site.data.archive_covers[page.url] %}
+			<header class="lesson-header{% if archive_cover %} hero-section hero-section--archive hero-section--hub{% endif %}">
+				{% if archive_cover %}<div class="hero-section__inner hero-foreground-plane">{% endif %}
 				{% assign cover_key = page.slug | default: page.title | slugify %}
 				{% assign lesson_cover = site.data.lesson_covers[cover_key] %}
 				<div class="lesson-meta">
@@ -178,6 +180,7 @@ breadcrumbs = breadcrumbs | push: breadcrumb_item %} {% endif %} {% endfor %}
 						{{ site.url }}{{ site.baseurl }}{{ page.url }}
 					</a>
 				</p>
+				{% if archive_cover %}</div>{% endif %}
 			</header>
 
 			<div class="lesson-body prose prose-lg prose-slate dark:prose-invert">{{ content }}</div>

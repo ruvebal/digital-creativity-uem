@@ -1,40 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="72" viewBox="0 0 960 72" role="img" aria-labelledby="d3-div-rooms-title">
   <title id="d3-div-rooms-title">Three rooms — structure · mid-fractal · deconstruct</title>
-  <rect width="960" height="72" fill="#F7F2E8"/>
-  <!-- three open rectangles: arrival / collision / exit -->
-  <g fill="none" stroke="#111111" stroke-width="1.2">
+  <rect width="960" height="72" fill="#F7F2E8" fill-opacity="0"/>
+  <g fill="none" stroke="#111111" stroke-width="1.15" opacity="0.28">
     <rect x="120" y="14" width="160" height="44"/>
     <rect x="400" y="14" width="160" height="44"/>
     <rect x="680" y="14" width="160" height="44"/>
   </g>
-  <path d="M280 36 H400" stroke="#C44536" stroke-width="1.4" fill="none"/>
-  <path d="M560 36 H680" stroke="#C44536" stroke-width="1.4" fill="none"/>
-  <circle cx="340" cy="36" r="2.8" fill="#C44536"/>
-  <circle cx="620" cy="36" r="2.8" fill="#C44536"/>
+  <path d="M280 36 H400" stroke="#C44536" stroke-width="1.35" fill="none" opacity="0.4"/>
+  <path d="M560 36 H680" stroke="#C44536" stroke-width="1.35" fill="none" opacity="0.4"/>
+  <circle cx="340" cy="36" r="2.6" fill="#C44536" opacity="0.45"/>
+  <circle cx="620" cy="36" r="2.6" fill="#C44536" opacity="0.45"/>
 
-  <!-- ROOM 1 · STRUCTURE — icosa-ish star (complete wire) -->
-  <g fill="none" stroke="#111111" stroke-width="1" stroke-linejoin="round" transform="translate(200,36)">
+  <g fill="none" stroke="#111111" stroke-width="1" stroke-linejoin="round" opacity="0.4" transform="translate(200,36)">
     <polygon points="0,-16 9,-5 15,8 0,12 -15,8 -9,-5"/>
-    <polygon points="0,-8 6,2 0,10 -6,2" opacity="0.55"/>
-    <line x1="0" y1="-16" x2="0" y2="12" opacity="0.4"/>
+    <polygon points="0,-8 6,2 0,10 -6,2" opacity="0.6"/>
+    <line x1="0" y1="-16" x2="0" y2="12" opacity="0.45"/>
   </g>
 
-  <!-- ROOM 2 · MID — octa opening + recursive triangles -->
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(480,36)">
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.44" transform="translate(480,36)">
     <polygon points="0,-15 13,0 0,15 -13,0" stroke="#111111" stroke-width="1" stroke-dasharray="4 2.5"/>
     <polygon points="-6,-3 6,-3 0,8" stroke="#C44536" stroke-width="1.05"/>
-    <polygon points="-3,-1 3,-1 0,4" stroke="#111111" stroke-width="0.75" opacity="0.75"/>
-    <line x1="13" y1="0" x2="22" y2="-6" stroke="#C44536" stroke-width="0.9" opacity="0.7"/>
+    <polygon points="-3,-1 3,-1 0,4" stroke="#111111" stroke-width="0.75" opacity="0.8"/>
+    <line x1="13" y1="0" x2="22" y2="-6" stroke="#C44536" stroke-width="0.9" opacity="0.75"/>
   </g>
 
-  <!-- ROOM 3 · DECONSTRUCT — tetra multiphase shards -->
-  <g fill="none" stroke-linecap="round" transform="translate(760,36)">
+  <g fill="none" stroke-linecap="round" opacity="0.38" transform="translate(760,36)">
     <polygon points="-14,-10 -2,-14 2,0" stroke="#111111" stroke-width="0.95"/>
     <polygon points="0,-2 14,-8 10,8" stroke="#C44536" stroke-width="1"/>
-    <polygon points="-8,6 4,4 0,16" stroke="#111111" stroke-width="0.85" opacity="0.7"/>
-    <line x1="-14" y1="-10" x2="10" y2="8" stroke="#111111" stroke-dasharray="2 2.5" opacity="0.35"/>
-    <circle cx="14" cy="-8" r="1.15" fill="#C44536" stroke="none"/>
-    <circle cx="-14" cy="-10" r="1.15" fill="#111111" stroke="none"/>
+    <polygon points="-8,6 4,4 0,16" stroke="#111111" stroke-width="0.85" opacity="0.75"/>
+    <line x1="-14" y1="-10" x2="10" y2="8" stroke="#111111" stroke-dasharray="2 2.5" opacity="0.4"/>
+    <circle cx="14" cy="-8" r="1.15" fill="#C44536" stroke="none" opacity="0.7"/>
+    <circle cx="-14" cy="-10" r="1.15" fill="#111111" stroke="none" opacity="0.55"/>
   </g>
 </svg>

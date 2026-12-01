@@ -51,7 +51,7 @@ The course final theme is **Communicate and inspire: What is fashion for you?** 
 </figure>
 
 <figure class="d3-section-divider" aria-hidden="true" markdown="0">
-  <img src="{{ '/assets/images/assignments/d3-curatorial-divider-seam.svg' | relative_url }}?v=2" width="960" height="48" alt="" loading="lazy" decoding="async" />
+  <img src="{{ '/assets/images/assignments/d3-curatorial-divider-seam.svg' | relative_url }}?v=3" width="960" height="48" alt="" loading="lazy" decoding="async" />
 </figure>
 
 ## What a curatorial proposal is (four layers)
@@ -107,7 +107,7 @@ Do not close every meaning. Design **at least two intentional gaps** where the s
 **Do not confuse the four exhibition layers with Steimberg’s triad.** Theme / garment / media / space are *curatorial materials*. Language / medium / support name how meaning travels. You need both.
 
 <figure class="d3-section-divider" aria-hidden="true" markdown="0">
-  <img src="{{ '/assets/images/assignments/d3-curatorial-divider-rooms.svg' | relative_url }}?v=2" width="960" height="72" alt="" loading="lazy" decoding="async" />
+  <img src="{{ '/assets/images/assignments/d3-curatorial-divider-rooms.svg' | relative_url }}?v=3" width="960" height="72" alt="" loading="lazy" decoding="async" />
 </figure>
 
 ## Your claim must be scholarly *and* personal
@@ -120,11 +120,18 @@ Answer *What is fashion for you?* with feeling — and with **named authors and 
 | --- | --- | --- |
 | **Fashion image analysis** | Eight-step trail; describe before critique; Lens A / Lens B | How a key look or still is read in the show |
 | **Steimberg** | Language / medium / support; resignification across supports | How a garment “transposes” when it meets screen, label, or room |
-| **Munari** | Method and constraint as discovery | One formal rule for the exhibition (palette, path ban, label length…) |
 | **Werhane & Bevan** (via D2 habit) | Moral imagination | Who is affected by your spectacle, labour, or borrowed images |
 | **Master Lectures / units** | Volume–depth, references, digital fashion media as taught | Name the lesson or lecture you lean on |
 
 Prefer page-checked course editions and Chicago author–date. Distinguish **author claim** from **your curatorial application**.
+
+### Optional borrow from Creativity Techniques (another course)
+
+Digital Creativity does **not** require Munari, CT technique IDs, or a CT layered-score grammar for D3. Those belong to **Creativity Techniques** (a parallel track). You *may* borrow — and must label the borrow clearly:
+
+- A **formal constraint** or process scaffold from CT (e.g. Munari-style method/constraint, seed collection, incubation, process trail) is welcome if it helps you structure making.  
+- Write it as: *Borrowed from Creativity Techniques — [technique/author] — applied here as…*  
+- Do **not** treat CT methods as Digital Creativity CONTENIDOS, and do **not** replace fashion-image / Steimberg / moral-imagination stakes with a CT checklist.
 
 ### Language · medium · support · circulation (required)
 
@@ -142,7 +149,7 @@ Treat citations as a designed layer. Use **[Zotero](https://www.zotero.org/){:ta
 
 ## Techniques must leave fingerprints on the making
 
-Name creativity / studio techniques you used to *compose* this proposal — not only theories you mention. Reuse course Lab habits and, where useful, techniques practised across the Creativity Techniques kit (seed collection, imposing constraints, process trail, visitor journey, reflection-in-action…). State which ones acted at which stage.
+Name the Digital Creativity Lab / unit habits you used to *compose* this proposal — not only theories you mention. If you also structure the creative process with methods from **Creativity Techniques**, say so explicitly (borrow + stage of use). The graded claim still lives in *this* course’s spines.
 
 ## What to submit
 
@@ -189,8 +196,8 @@ Format: designed PDF, slideshow-as-document, navigable site, or another format a
 | **Ideation** | Theme seeds, wild or quiet images — what you kept human |
 | **Elaboration** | How the claim hardened; which theorists or methods entered |
 | **Iteration** | At least one abandoned route and why |
-| **Restrictions** | One Munari-grade formal rule you obeyed |
-| **Techniques** | Named techniques + when they acted |
+| **Restrictions** | One formal rule you set for yourself (palette, path ban, label length…). Optional: name a CT borrow if that is where the rule came from |
+| **Techniques** | Named DC techniques + when they acted; CT methods only if labelled as borrow |
 | **Triad & circulation** | Language / medium / support; circulation moment; intended–received gap |
 | **Spectator gaps** | The two places meaning is left unfinished on purpose |
 | **Incubation** | Where you stopped forcing an answer |
@@ -215,7 +222,7 @@ This 0–10 rubric evaluates D3 as the official **Case / problem** instrument (*
 | **Curatorial claim & theme** | 20% | Precise question under *What is fashion for you?*; selection policy is consequential. | Clear theme sustained across the package. | Theme understandable but broad or uneven. | No curatorial problem; lookbook without argument. |
 | **Selection, research & credits** | 20% | ≥3 areas; each piece necessary; locator-backed research; Zotero/Chicago hygiene. | Appropriate selection; mostly complete credits. | Shallow or repetitive selection; incomplete credits. | Unresearched, missing, or unjustified works. |
 | **Media dialogue, space & spectator** | 25% | Intra- and media-dialogue vivid; space/journey legible; ≥2 intentional meaning gaps for the receptor. | Coherent experience; dialogue mostly present. | Understandable but underdeveloped dialogue or space. | Flat display; no visitor; no media relationships. |
-| **Process addendum & techniques** | 20% | Ideation → iteration → constraint; triad/circulation; techniques leave fingerprints. | Process and techniques mostly accounted for. | Partial process; techniques named loosely. | No credible trail. |
+| **Process addendum & techniques** | 20% | Ideation → iteration → formal restriction; triad/circulation; DC techniques leave fingerprints (CT borrows labelled). | Process and techniques mostly accounted for. | Partial process; techniques named loosely. | No credible trail. |
 | **Authorship, ethics & package craft** | 15% | Precise AI/human split; care notes; package transmits claim cold. | Declaration and usable package. | Partial declaration or uneven craft. | Missing credits/AI note; illegible package. |
 {: .portfolio-rubric}
 
@@ -230,7 +237,7 @@ Production scale and realism are **not** graded. Mounting the exhibition is **no
 - [ ] Visitor journey + space division + aesthetics  
 - [ ] Two spectator meaning-gaps designed on purpose  
 - [ ] Language / medium / support + circulation note  
-- [ ] Munari-grade constraint named  
+- [ ] One formal restriction named (CT borrow optional, labelled)  
 - [ ] Process addendum with a discarded route  
 - [ ] Zotero (or equivalent) Chicago export  
 - [ ] AI / authorship / image-rights declaration  
@@ -241,7 +248,7 @@ Production scale and realism are **not** graded. Mounting the exhibition is **no
 The photocentric habit of the semester — more renders, more glare, more explanation — is not the only regime available. Leave darkness, silence, and unfinished captions where they serve the question. Then let a cold reader walk the rooms you invented — whether those rooms are a cathedral of mist or a single drawer left ajar.
 
 <figure class="d3-section-divider" aria-hidden="true" markdown="0">
-  <img src="{{ '/assets/images/assignments/d3-curatorial-divider-seam.svg' | relative_url }}?v=2" width="960" height="48" alt="" loading="lazy" decoding="async" />
+  <img src="{{ '/assets/images/assignments/d3-curatorial-divider-seam.svg' | relative_url }}?v=3" width="960" height="48" alt="" loading="lazy" decoding="async" />
 </figure>
 
 ## Optional AI prompts — structure & research only
@@ -265,7 +272,7 @@ MY LOCKED DECISIONS (do not rewrite or “make more creative”):
 - Critical stake / moral imagination note: YOUR_CRITICAL_STAKE
 - Personal voice / why this is mine: YOUR_VOICE
 - Two spectator meaning-gaps I already designed: YOUR_GAP_1 · YOUR_GAP_2
-- Munari-grade constraint I chose: YOUR_CONSTRAINT
+- Formal restriction I chose (optional CT borrow labelled): YOUR_CONSTRAINT
 
 Task: Confirm you received these as immutable. List only clarifying questions
 about structure or research orientation. Do not suggest alternative themes,
@@ -311,7 +318,8 @@ Read first https://ruvebal.github.io/digital-creativity-uem/assignments/en/curat
 Here is my draft structure and my locked decisions (paste again). Help me
 check completeness against: claim, ≥8 pieces across ≥3 areas, two media
 collisions, two spectator gaps, language/medium/support, circulation note,
-Munari constraint, Chicago references, AI/authorship credits.
+formal restriction (CT borrow only if labelled), Chicago references,
+AI/authorship credits.
 
 Do not rewrite my claim or add creative content. Return a checklist of gaps
 and wording nits only.
@@ -329,15 +337,14 @@ Use other AI tools the same way in later phases: research maps, citation formatt
 ## References (orientation — expand with what you actually use)
 
 - Course Master Lecture on fashion image analysis — eight-step method; language / medium / support; circulation.  
-- Munari, Bruno. Method and constraint — see Creativity Techniques / D2 locators as taught in class.  
 - Steimberg, Óscar. 2013. *Semióticas…* Eterna Cadencia — transposition / support / language (course translations; section locators).  
-- Werhane, Patricia H., and David J. Bevan. 2026. *Moral Imagination in the Twenty-first Century.* Cambridge University Press. [https://doi.org/10.1017/9781009565875](https://doi.org/10.1017/9781009565875){:target="_blank" rel="noopener"}.
+- Werhane, Patricia H., and David J. Bevan. 2026. *Moral Imagination in the Twenty-first Century.* Cambridge University Press. [https://doi.org/10.1017/9781009565875](https://doi.org/10.1017/9781009565875){:target="_blank" rel="noopener"}.  
+- Optional CT borrow only: Munari (method/constraint) — cite from Creativity Techniques materials if you use it; not a Digital Creativity D3 requirement.
 
 {% if site.publication.publish_internal_metadata %}
 
 <!-- curriculum-internal:
-D3 curatorial exhibition rewritten 2026-12-01 to match CT D3 standards: document-only (no Atrium/live staging), dream-first hypothetical show, theme What is fashion for you? / Communicate and inspire, spectator-as-creative, media+intra dialogue, triad+circulation, Zotero, process addendum, detailed AI, Munari constraint. Archive hero: archive-d3-curatorial-exhibition (dc-i geometry-live, same pattern as /tracks/en/). Graphics: layered plates · divider-seam/rooms (platonic structure→mid-fractal→deconstruct, minimal). Fashion Commons (unused in prior sessions): montreal, met evening 1840, nina ricci V&A, saint-igny, LACMA morning plate, givenchy illustration, momu, fashion textile museum, met floral study. Optional AI prompts all start with Read first published URL; ban artistic decisions. Official Case/problem 15%. Student HTML must not name Ahmes/Athanor/DevIAC.
-SESSION-RHYTHM §D3 amended in parallel (document submission).
+D3 curatorial exhibition: document-only; theme What is fashion for you?; DC spines (fashion image / Steimberg / Werhane); CT methods optional labelled borrow only — Munari not a DC D3 requirement (Munari remains D2 stake per SESSION-RHYTHM). Archive hero taller + geometry-live alpha; no 100vw breakout (URL align). Dividers: platonic structure→deconstruct at low alpha. AI prompts Read-first URL. Official Case/problem 15%. No Ahmes/Athanor/DevIAC in student HTML.
 -->
 
 {% endif %}
