@@ -27,7 +27,7 @@ deck_url: /master-lectures/drawing-prada/
 {% if site.publication.publish_internal_metadata %}
 <!-- curriculum-internal:
 unit_id: ML-DP-HOLIDAY-2026
-surface: master-lecture (ES first; EN twin later)
+surface: master-lecture (ES source; EN twin at /lessons/en/master-lectures/drawing-prada-animated-by-hand/)
 source: Estado del Arte Colaborativo (v2) — síntesis de cohorte + aperturas teóricas
 film: YouTube jTiRRC-I1So in lesson embed; deck uses Commons metaphorical stills (no YT backdrop; no scraped Prada stills)
 theory: Berger / Gill / McRobbie / Entwistle / Barnard + cohort Jung·Bourdieu·McLuhan — orientation cites; page verify pending [BIBLIO-GAP]
@@ -39,7 +39,7 @@ forged: 2026-12-01
 
 > **Prada no vende solo productos: vende una posición cultural sobre el trabajo humano en una cultura visual automatizada.**
 
-**Presentación en clase:** [abrir deck]({{ '/master-lectures/drawing-prada/' | relative_url }})
+**Presentación en clase:** [abrir deck]({{ '/master-lectures/drawing-prada/' | relative_url }}) · [English lesson]({{ '/lessons/en/master-lectures/drawing-prada-animated-by-hand/' | relative_url }})
 
 Esta es una **Master Lecture** transversal — no es una fila de CONTENIDOS oficiales. Parte del **Estado del arte colaborativo (v2)** de la cohorte y lo abre a discusión académica.
 
@@ -204,12 +204,12 @@ Esta master lecture no cierra el caso: lo **ordena**. Seguid contrastando el dis
 
 - **Síntesis de cohorte:** aportada por el profesor a partir de trabajos de estudiantes (Estado del arte colaborativo v2); no sustituye citas académicas.  
 - **Teoría:** Berger / Gill / McRobbie / Entwistle / Barnard figuran como **aperturas**; localizadores de página impresos pendientes de verificación — no inventar páginas.  
-- **Gemelo EN:** aplazado a petición (español primero; traducción después).
+- **Gemelo EN:** publicado en [Drawing Prada (EN)]({{ '/lessons/en/master-lectures/drawing-prada-animated-by-hand/' | relative_url }}); prosa traducida con Ollama local (`qwen3.8:27b`); revisión humana recomendada.
 
 ## Autoría asistida por IA
 
-Redacción estructural de lección y deck asistida en entorno de estudio (harness local / agente de edición). El contenido de cohorte y la hipótesis colectiva proceden del material docente aportado; las decisiones pedagógicas y la revisión final son del autor del curso.
+Redacción estructural de lección y deck asistida en entorno de estudio (harness local / agente de edición). Gemelo EN traducido localmente (Ollama Qwen) a partir de esta fuente ES. El contenido de cohorte y la hipótesis colectiva proceden del material docente aportado; las decisiones pedagógicas y la revisión final son del autor del curso.
 
 {% if site.publication.publish_internal_metadata %}
-<!-- AI-assisted authorship: forge date 2026-12-01; Spanish-first ML; Commons metaphors on IA/process slides; ISBNs in References; no Ahmes names in student HTML. -->
+<!-- AI-assisted authorship: forge date 2026-12-01; ES source; EN twin via ollama qwen3.8:27b 2026-12-01; Commons metaphors; ISBNs; no Ahmes names in student HTML. -->
 {% endif %}
