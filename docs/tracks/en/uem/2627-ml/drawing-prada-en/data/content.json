@@ -1,0 +1,91 @@
+{
+  "unit_label": "Master Lecture · Drawing Prada: Animated by Hand",
+  "final_event_theme": "Does Prada sell products or a cultural stance against visual automation?",
+  "lang": "en",
+  "youtube_deck_backdrop": {
+    "id": "jTiRRC-I1So",
+    "privacy_embed": "youtube-nocookie",
+    "blurred": true,
+    "seek_from_seconds": 54,
+    "note": "Full-screen muted blurred backdrop; sequential starts 54 + i*(54/n). Lesson page also embeds the film for attentive viewing."
+  },
+  "commons_metaphors_ia_technical": [
+    "factory-workers.jpg",
+    "loom-gear.jpg",
+    "hourglass.jpg"
+  ],
+  "slides": [
+    {
+      "slide_id": "cover",
+      "heading": "Drawing Prada: Animated by Hand"
+    },
+    {
+      "slide_id": "id",
+      "heading": "The Campaign"
+    },
+    {
+      "slide_id": "credits",
+      "heading": "Who Signs the Narrative"
+    },
+    {
+      "slide_id": "hypothesis",
+      "heading": "Collective Hypothesis"
+    },
+    {
+      "slide_id": "h1",
+      "heading": "It Does Not Sell Only Products"
+    },
+    {
+      "slide_id": "h2",
+      "heading": "AI Is the Absent Character"
+    },
+    {
+      "slide_id": "h3",
+      "heading": "The Process Becomes Content"
+    },
+    {
+      "slide_id": "h4",
+      "heading": "Human Time as a Luxury Material"
+    },
+    {
+      "slide_id": "tension",
+      "heading": "Slow Craft / Fast Purchase"
+    },
+    {
+      "slide_id": "berger",
+      "heading": "What Human Work Do We See?"
+    },
+    {
+      "slide_id": "gill",
+      "heading": "Authenticity as a Commodity"
+    },
+    {
+      "slide_id": "mcrobbie",
+      "heading": "Aestheticization of Creativity"
+    },
+    {
+      "slide_id": "entwistle",
+      "heading": "Fashion and Body"
+    },
+    {
+      "slide_id": "barnard",
+      "heading": "Fashion as Communication"
+    },
+    {
+      "slide_id": "bourdieu-mcluhan",
+      "heading": "Jung · Bourdieu · McLuhan"
+    },
+    {
+      "slide_id": "position",
+      "heading": "Products or Position?"
+    },
+    {
+      "slide_id": "lab",
+      "heading": "A Collective Card"
+    },
+    {
+      "slide_id": "outro",
+      "heading": "What the Cohort Contributes"
+    }
+  ]
+}

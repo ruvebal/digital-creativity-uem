@@ -27,7 +27,7 @@ deck_url: /master-lectures/desigual-cohort/
 {% if site.publication.publish_internal_metadata %}
 <!-- curriculum-internal:
 unit_id: ML-DESIGUAL-COHORT-2026
-surface: master-lecture (ES first; EN twin later)
+surface: master-lecture (ES source; EN twin at /lessons/en/master-lectures/desigual-cohort-campaigns/)
 source: Estado del Arte Colaborativo Enriquecido — campañas Desigual (cohorte 2026)
 films: YouTube UboRjAfP1Rw (Born to Disobey); gLb-wzolnqE (Not a Doll); Barcelona's B Side withdrawn — no official iframe
 theory: Berger / Gill / McRobbie / Entwistle / Barnard — orientation cites; page verify pending [BIBLIO-GAP]
@@ -39,7 +39,7 @@ forged: 2026-12-01
 
 > **Las campañas más exitosas de Desigual ya no se organizan alrededor del producto, sino alrededor de conflictos culturales.**
 
-**Presentación en clase:** [abrir deck]({{ '/master-lectures/desigual-cohort/' | relative_url }})
+**Presentación en clase:** [abrir deck (ES)]({{ '/master-lectures/desigual-cohort/' | relative_url }}) · [deck (EN)]({{ '/master-lectures/desigual-cohort/en/' | relative_url }}) · [English lesson]({{ '/lessons/en/master-lectures/desigual-cohort-campaigns/' | relative_url }})
 
 Esta es una **Master Lecture** transversal. Parte del **Estado del arte colaborativo enriquecido** de la cohorte 2026 y lo abre a discusión académica. Contrasta con [Drawing Prada]({{ '/lessons/es/master-lectures/drawing-prada-animated-by-hand/' | relative_url }}): allí el consenso giró sobre artesanía e IA; aquí el debate se diversifica.
 
@@ -226,12 +226,12 @@ Esta master lecture **ordena** la diversidad de la cohorte. Seguid contrastando 
 
 - **Síntesis de cohorte:** aportada por el profesor a partir de trabajos de estudiantes; no sustituye citas académicas.  
 - **Teoría:** aperturas; páginas impresas pendientes — no inventar localizadores.  
-- **Gemelo EN:** aplazado (español primero).
+- **Gemelo EN:** publicado en [Desigual cohort (EN)]({{ '/lessons/en/master-lectures/desigual-cohort-campaigns/' | relative_url }}); prosa traducida con Ollama local (`qwen3.8:27b`); revisión humana recomendada.
 
 ## Autoría asistida por IA
 
-Redacción estructural de lección y deck asistida en entorno de estudio. El contenido de cohorte y la hipótesis colectiva proceden del material docente aportado; las decisiones pedagógicas y la revisión final son del autor del curso.
+Redacción estructural de lección y deck asistida en entorno de estudio. Gemelo EN traducido localmente (Ollama Qwen) a partir de esta fuente ES. El contenido de cohorte y la hipótesis colectiva proceden del material docente aportado; las decisiones pedagógicas y la revisión final son del autor del curso.
 
 {% if site.publication.publish_internal_metadata %}
-<!-- AI-assisted authorship: forge date 2026-12-01; Spanish-first ML; dual YT blur + Barcelona Commons; ISBNs; no Ahmes names in student HTML. -->
+<!-- AI-assisted authorship: forge date 2026-12-01; ES source; EN twin via ollama qwen3.8:27b 2026-12-01; dual YT blur + Barcelona Commons; ISBNs; no Ahmes names in student HTML. -->
 {% endif %}
