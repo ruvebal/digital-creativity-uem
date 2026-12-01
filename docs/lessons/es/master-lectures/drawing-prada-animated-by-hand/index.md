@@ -29,7 +29,7 @@ deck_url: /master-lectures/drawing-prada/
 unit_id: ML-DP-HOLIDAY-2026
 surface: master-lecture (ES first; EN twin later)
 source: Estado del Arte Colaborativo (v2) — síntesis de cohorte + aperturas teóricas
-film: YouTube jTiRRC-I1So (Prada Holiday 2026); blur backdrop only; no scraped campaign stills
+film: YouTube jTiRRC-I1So in lesson embed; deck uses Commons metaphorical stills (no YT backdrop; no scraped Prada stills)
 theory: Berger / Gill / McRobbie / Entwistle / Barnard + cohort Jung·Bourdieu·McLuhan — orientation cites; page verify pending [BIBLIO-GAP]
 forged: 2026-12-01
 -->
@@ -58,7 +58,7 @@ Al terminar esta sesión puedes:
 
 | Bloque | Minutos | Qué ocurre |
 | --- | ---: | --- |
-| Apertura + film en fondo | 8 | Deck; película difuminada a pantalla completa desde 0:54 |
+| Apertura + film | 8 | Deck; visionado del film en la lección (YouTube), no como fondo de slides |
 | Hallazgos 1–4 | 20 | Debate guiado por las preguntas de la cohorte |
 | Aperturas teóricas | 20 | Berger → Barnard; una pregunta por autor |
 | Lab en parejas | 8 | Ficha: hallazgo + teoría + timecode |
@@ -179,17 +179,17 @@ Esta master lecture no cierra el caso: lo **ordena**. Seguid contrastando el dis
 
 ## Créditos de medios
 
-- Película de campaña: Prada, *Holiday 2026 — Drawing Prada: Animated by Hand*, YouTube (canal Prada), id `jTiRRC-I1So`. Uso en clase: visionado / embed oficial; sin descarga de fotogramas para republicar.
-- Deck: fondo YouTube privacy-enhanced (`youtube-nocookie`), difuminado, mute, seek secuencial desde 0:54.
+- Película de campaña: Prada, *Holiday 2026 — Drawing Prada: Animated by Hand*, YouTube (canal Prada), id `jTiRRC-I1So`. Uso en clase: visionado / embed oficial; sin descarga de fotogramas para republicar. El deck **no** usa la película como fondo.
+- Imágenes metafóricas del deck (Commons, dominio público / CC0 / CC BY-SA): mano dibujando (Celineshaw · CC0); salida de fábrica, Watertown NY (Severance Photography · PD); engranaje y telar (Warmglow · CC0); reloj de arena (S Sepp · CC BY-SA 3.0); cámara oscura (Diderot / d’Alembert · PD); mujer tejiendo, Utamaro / MET (CC0).
 
 ## Referencias (orientación)
 
-- Barnard, Malcolm. *Fashion as Communication.* (edición de curso / verificar página).  
-- Berger, John. 1972. *Ways of Seeing.* London: BBC / Penguin.  
-- Entwistle, Joanne. *The Fashioned Body.* (edición de curso / verificar página).  
-- Gill, Rosalind. Trabajos sobre posfeminismo y cultura de consumo (verificar título y página).  
-- McRobbie, Angela. Trabajos sobre cultura juvenil y apropiación del empoderamiento (verificar título y página).  
-- Materiales de marca / cobertura: anuncios y créditos de *Prada Holiday 2026* (fuente primaria audiovisual arriba).
+- Barnard, Malcolm. 2002. *Fashion as Communication.* 2.ª ed. London: Routledge. ISBN 978-0-415-26018-3.  
+- Berger, John. 1972. *Ways of Seeing.* London: BBC / Penguin. ISBN 978-0-14-103579-6 (Penguin Modern Classics).  
+- Entwistle, Joanne. 2015. *The Fashioned Body: Fashion, Dress and Modern Social Theory.* 2.ª ed. Cambridge: Polity. ISBN 978-0-7456-4938-2.  
+- Gill, Rosalind. 2007. *Gender and the Media.* Cambridge: Polity. ISBN 978-0-7456-1915-6.  
+- McRobbie, Angela. 2009. *The Aftermath of Feminism: Gender, Culture and Social Change.* London: SAGE. ISBN 978-0-7619-7062-0.  
+- Materiales de marca / cobertura: anuncios y créditos de *Prada Holiday 2026* (fuente primaria audiovisual arriba). Localizadores de página de las monografías: verificación pendiente.
 
 ## Nota editorial · trabajo en progreso
 
@@ -202,5 +202,5 @@ Esta master lecture no cierra el caso: lo **ordena**. Seguid contrastando el dis
 Redacción estructural de lección y deck asistida en entorno de estudio (harness local / agente de edición). El contenido de cohorte y la hipótesis colectiva proceden del material docente aportado; las decisiones pedagógicas y la revisión final son del autor del curso.
 
 {% if site.publication.publish_internal_metadata %}
-<!-- AI-assisted authorship: forge date 2026-12-01; Spanish-first ML; YouTube blur deck custom JS; no Ahmes names in student HTML. -->
+<!-- AI-assisted authorship: forge date 2026-12-01; Spanish-first ML; Commons metaphors on IA/process slides; ISBNs in References; no Ahmes names in student HTML. -->
 {% endif %}

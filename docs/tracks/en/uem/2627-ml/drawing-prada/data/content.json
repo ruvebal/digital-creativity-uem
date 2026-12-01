@@ -2,15 +2,18 @@
   "unit_label": "Master Lecture · Drawing Prada: Animated by Hand",
   "final_event_theme": "¿Prada vende productos o una posición cultural frente a la automatización visual?",
   "lang": "es",
-  "youtube_backdrop": {
+  "youtube_deck_backdrop": {
     "id": "jTiRRC-I1So",
-    "title": "Prada Holiday 2026 | Drawing Prada: Animated by Hand",
-    "base_start_seconds": 54,
-    "seek_formula": "t_i = 54 + i * (54 / slide_count)",
     "privacy_embed": "youtube-nocookie",
     "blurred": true,
-    "note": "Campaign film embedded as ambient backdrop only; no download of stills. Hand-maintained include decks/drawing-prada.html (not schema_version 2)."
+    "seek_from_seconds": 54,
+    "note": "Full-screen muted blurred backdrop; sequential starts 54 + i*(54/n). Lesson page also embeds the film for attentive viewing."
   },
+  "commons_metaphors_ia_technical": [
+    "factory-workers.jpg",
+    "loom-gear.jpg",
+    "hourglass.jpg"
+  ],
   "slides": [
     { "slide_id": "cover", "heading": "Drawing Prada: Animated by Hand" },
     { "slide_id": "id", "heading": "La campaña" },

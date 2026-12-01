@@ -1,8 +1,42 @@
-/* Drawing Prada master lecture — blurred full-screen campaign film backdrop */
+/* Drawing Prada — blurred YT film behind cards; Commons stills on IA/technical slides */
 .drawing-prada-deck {
 	--dp-card-bg: color-mix(in srgb, #0b1220 78%, transparent);
 	--dp-ink: #f7f2e8;
 	--dp-accent: #e8c56c;
+	--dp-card-on-image: color-mix(in srgb, #0b1220 82%, transparent);
+	background: #050816;
+}
+
+/*
+ * Reveal scroll mode paints .scroll-page with the theme navy and sits above
+ * a body-level video backdrop (z-index 0) — that was the “no background” bug.
+ */
+.drawing-prada-deck .reveal,
+.drawing-prada-deck .reveal .slides,
+.drawing-prada-deck .scroll-page,
+.drawing-prada-deck .scroll-page-sticky,
+.drawing-prada-deck .scroll-page-content,
+.drawing-prada-deck .scroll-snap-point {
+	background: transparent !important;
+	background-color: transparent !important;
+}
+
+.drawing-prada-deck .reveal .slides section {
+	background: transparent !important;
+	border: none;
+	box-shadow: none;
+}
+
+.drawing-prada-deck .slide-background {
+	background-color: transparent !important;
+}
+
+.drawing-prada-deck .slide-background-content {
+	background-color: transparent !important;
+}
+
+.drawing-prada-deck .track-back {
+	z-index: 4;
 }
 
 .drawing-prada-deck .dp-yt-backdrop {
@@ -14,6 +48,7 @@
 	background: #050816;
 }
 
+.drawing-prada-deck .dp-yt-backdrop__poster,
 .drawing-prada-deck .dp-yt-backdrop__frame {
 	position: absolute;
 	top: 50%;
@@ -23,27 +58,36 @@
 	min-width: 100vw;
 	min-height: 56.25vw;
 	transform: translate(-50%, -50%) scale(1.12);
+	filter: blur(10px) saturate(1.1) brightness(0.92);
+}
+
+.drawing-prada-deck .dp-yt-backdrop__poster {
+	background-size: cover;
+	background-position: center;
+	opacity: 1;
+}
+
+.drawing-prada-deck .dp-yt-backdrop__frame {
 	border: 0;
-	filter: blur(18px) saturate(0.85) brightness(0.55);
-	opacity: 0.88;
+	opacity: 0.85;
+}
+
+.drawing-prada-deck .dp-yt-backdrop--dimmed .dp-yt-backdrop__poster,
+.drawing-prada-deck .dp-yt-backdrop--dimmed .dp-yt-backdrop__frame {
+	opacity: 0.18;
 }
 
 .drawing-prada-deck .dp-yt-backdrop__veil {
 	position: absolute;
 	inset: 0;
 	background:
-		linear-gradient(180deg, rgb(5 8 22 / 0.55), rgb(5 8 22 / 0.72)),
-		linear-gradient(90deg, rgb(5 8 22 / 0.35), transparent 40%, rgb(5 8 22 / 0.4));
+		linear-gradient(180deg, rgb(5 8 22 / 0.12), rgb(5 8 22 / 0.28)),
+		linear-gradient(90deg, rgb(5 8 22 / 0.1), transparent 45%, rgb(5 8 22 / 0.14));
 }
 
 .drawing-prada-deck .reveal {
 	position: relative;
 	z-index: 1;
-	background: transparent !important;
-}
-
-.drawing-prada-deck .reveal .slides section {
-	background: transparent !important;
 }
 
 .drawing-prada-deck .student-media-slide,
@@ -57,6 +101,11 @@
 	border: 1px solid color-mix(in srgb, var(--dp-accent) 28%, transparent);
 	box-shadow: 0 1.25rem 3rem rgb(0 0 0 / 0.35);
 	text-align: left;
+}
+
+.drawing-prada-deck .dp-card--on-image {
+	background: var(--dp-card-on-image);
+	border-color: color-mix(in srgb, var(--dp-accent) 40%, transparent);
 }
 
 .drawing-prada-deck .dp-card h1,
@@ -105,6 +154,34 @@
 .drawing-prada-deck .dp-card li {
 	margin: 0.25rem 0;
 	line-height: 1.4;
+}
+
+.drawing-prada-deck .slide-caption {
+	margin-top: 0.85rem;
+	font-size: 0.72rem;
+	line-height: 1.35;
+	opacity: 0.75;
+}
+
+/* Commons metaphors as in-slide layers (Reveal scroll mode ignores data-background-image) */
+.drawing-prada-deck .dp-metaphor-slide {
+	position: relative;
+}
+
+.drawing-prada-deck .dp-metaphor-slide__img {
+	position: absolute;
+	inset: -8vh -8vw;
+	width: calc(100% + 16vw);
+	height: calc(100% + 16vh);
+	object-fit: cover;
+	filter: blur(2px) brightness(0.55);
+	z-index: 0;
+	pointer-events: none;
+}
+
+.drawing-prada-deck .dp-metaphor-slide .dp-card {
+	position: relative;
+	z-index: 1;
 }
 
 .drawing-prada-deck .dp-timecode {
