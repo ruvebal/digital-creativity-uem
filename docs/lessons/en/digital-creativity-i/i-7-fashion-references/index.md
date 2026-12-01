@@ -266,7 +266,7 @@ LAB_LINE: exercise=2; method_id=visual-citation-block + tile-with-lineage; pract
 
 ## Workshop
 
-From session 4: Workshop is protected studio time for D2 Transposition and D3 final event (≈ half / half) — not D1 Analysis clock.
+From session 4: Workshop is protected studio time for D2 Transposition and D3 curatorial exhibition (≈ half / half) — not D1 Analysis clock.
 
 1. **Diagnostic.** Given a reference board with no attribution and no reflection note, name what's missing from an honest sourcing practice.
 2. Write, by hand, the one-sentence representational-pattern reflection for a described board. **No AI — declared as such.**

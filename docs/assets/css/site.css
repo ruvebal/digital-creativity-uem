@@ -1063,6 +1063,42 @@ html.dark,
 	.prose table.portfolio-rubric th,
 	.prose table.portfolio-rubric td { padding: 0.4rem 0.45rem; }
 }
+
+/* D3 — curatorial / layered plates */
+.layered-score-plate {
+	margin: 1.75rem 0 2.25rem;
+	border: 1px solid var(--border-light);
+	border-radius: 0.75rem;
+	background: #14110e;
+	box-shadow: 0 16px 36px rgb(26 15 8 / 0.18);
+	overflow: hidden;
+}
+
+.layered-score-plate__spread {
+	display: block;
+	width: 100%;
+	height: auto;
+	aspect-ratio: 16 / 9;
+	background: #14110e;
+}
+
+.layered-score-plate--day {
+	background: #f3eee4;
+}
+
+.layered-score-plate--day .layered-score-plate__spread {
+	background: #f3eee4;
+}
+
+.prose .layered-score-plate figcaption {
+	padding: 0.7rem 1rem 0.9rem;
+	color: #3d2a1c;
+	font-size: 0.88rem;
+	line-height: 1.45;
+	background: #fff;
+	border-top: 1px solid var(--border-light);
+}
+
 .muted {
 	color: var(--muted);
 }

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="dc-d3-col-title dc-d3-col-desc">
+  <title id="dc-d3-col-title">Curatorial layers — four columns</title>
+  <desc id="dc-d3-col-desc">Example exhibition plate with Theme, Garment, Media dialogue, and Space running in parallel for a hypothetical show answering What is fashion for you?</desc>
+  <defs>
+    <style type="text/css"><![CDATA[
+      .kicker { font: 500 13px/1.2 "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif; fill: #c4a574; letter-spacing: 0.18em; text-transform: uppercase; }
+      .display { font: 500 34px/1.05 "IBM Plex Serif", Georgia, "Times New Roman", serif; fill: #f3eee4; }
+      .head { font: 600 14px/1.2 "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif; fill: #f3eee4; letter-spacing: 0.1em; text-transform: uppercase; }
+      .body { font: 400 14px/1.35 "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif; fill: #d8d0c4; }
+      .cue { font: 500 12px/1.2 "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif; fill: #c44536; letter-spacing: 0.06em; }
+      .note { font: 400 13px/1.35 "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif; fill: #8a8378; }
+    ]]></style>
+  </defs>
+  <rect width="1600" height="900" fill="#14110e"/>
+  <text class="kicker" x="56" y="52">D3 · Example only · not a template to copy</text>
+  <text class="display" x="56" y="100">Four layers. One exhibition.</text>
+  <text class="note" x="56" y="136">Theme · Garment · Media dialogue · Space — read across to hear the collision. Not produced.</text>
+
+  <g>
+    <rect x="56" y="180" width="360" height="40" fill="#1e1a16" stroke="#3a342c"/>
+    <rect x="428" y="180" width="360" height="40" fill="#1e1a16" stroke="#3a342c"/>
+    <rect x="800" y="180" width="360" height="40" fill="#1e1a16" stroke="#3a342c"/>
+    <rect x="1172" y="180" width="372" height="40" fill="#1e1a16" stroke="#3a342c"/>
+    <text class="head" x="236" y="206" text-anchor="middle">Theme</text>
+    <text class="head" x="608" y="206" text-anchor="middle">Garment</text>
+    <text class="head" x="980" y="206" text-anchor="middle">Media dialogue</text>
+    <text class="head" x="1358" y="206" text-anchor="middle">Space</text>
+  </g>
+
+  <g>
+    <rect x="56" y="220" width="360" height="150" fill="#1a1612" stroke="#2e2923"/>
+    <rect x="428" y="220" width="360" height="150" fill="#1a1612" stroke="#2e2923"/>
+    <rect x="800" y="220" width="360" height="150" fill="#1a1612" stroke="#2e2923"/>
+    <rect x="1172" y="220" width="372" height="150" fill="#1a1612" stroke="#2e2923"/>
+    <text class="cue" x="72" y="248">PREMISE</text>
+    <text class="body" x="72" y="276">Fashion is what remains</text>
+    <text class="body" x="72" y="296">when the lookbook is</text>
+    <text class="body" x="72" y="316">turned off.</text>
+    <text class="cue" x="444" y="248">SELECT</text>
+    <text class="body" x="444" y="276">Coat that refuses a body.</text>
+    <text class="body" x="444" y="296">To commission: unfinished</text>
+    <text class="body" x="444" y="316">seam facing the visitor.</text>
+    <text class="cue" x="816" y="248">PAIR</text>
+    <text class="body" x="816" y="276">Still of the coat + live</text>
+    <text class="body" x="816" y="296">feed of empty hangers.</text>
+    <text class="body" x="816" y="316">They disagree on purpose.</text>
+    <text class="cue" x="1188" y="248">ZONE A</text>
+    <text class="body" x="1188" y="276">Antechamber: one lamp,</text>
+    <text class="body" x="1188" y="296">no pedestal. Labels only</text>
+    <text class="body" x="1188" y="316">after the second look.</text>
+  </g>
+
+  <g>
+    <rect x="56" y="382" width="360" height="168" fill="#221810" stroke="#c44536" stroke-width="1.5"/>
+    <rect x="428" y="382" width="360" height="168" fill="#221810" stroke="#c44536" stroke-width="1.5"/>
+    <rect x="800" y="382" width="360" height="168" fill="#221810" stroke="#c44536" stroke-width="1.5"/>
+    <rect x="1172" y="382" width="372" height="168" fill="#221810" stroke="#c44536" stroke-width="1.5"/>
+    <text class="cue" x="72" y="410">COLLISION</text>
+    <text class="body" x="72" y="438">Question on the wall:</text>
+    <text class="body" x="72" y="458">Who finishes this look?</text>
+    <text class="body" x="72" y="478">Leave the answer blank.</text>
+    <text class="cue" x="444" y="410">COLLISION</text>
+    <text class="body" x="444" y="438">Same coat, inverted —</text>
+    <text class="body" x="444" y="458">lining out. Spectator</text>
+    <text class="body" x="444" y="478">must choose which is “real.”</text>
+    <text class="cue" x="816" y="410">COLLISION</text>
+    <text class="body" x="816" y="438">Sound: sewing machine</text>
+    <text class="body" x="816" y="458">loop vs silence scored</text>
+    <text class="body" x="816" y="478">for thirty seconds.</text>
+    <text class="cue" x="1188" y="410">COLLISION</text>
+    <text class="body" x="1188" y="438">Corridor narrows; mirrors</text>
+    <text class="body" x="1188" y="458">show other visitors, not</text>
+    <text class="body" x="1188" y="478">the self. Path forks.</text>
+  </g>
+
+  <g>
+    <rect x="56" y="562" width="360" height="140" fill="#1a1612" stroke="#2e2923"/>
+    <rect x="428" y="562" width="360" height="140" fill="#1a1612" stroke="#2e2923"/>
+    <rect x="800" y="562" width="360" height="140" fill="#1a1612" stroke="#2e2923"/>
+    <rect x="1172" y="562" width="372" height="140" fill="#1a1612" stroke="#2e2923"/>
+    <text class="cue" x="72" y="590">EXIT CLAIM</text>
+    <text class="body" x="72" y="618">Fashion, for me, is the</text>
+    <text class="body" x="72" y="638">gap I leave for you.</text>
+    <text class="cue" x="444" y="590">CREDIT</text>
+    <text class="body" x="444" y="618">Catalogue wall: makers,</text>
+    <text class="body" x="444" y="638">commissions, refusals.</text>
+    <text class="cue" x="816" y="590">ARCHIVE</text>
+    <text class="body" x="816" y="618">QR to process addendum —</text>
+    <text class="body" x="816" y="638">not to a shop.</text>
+    <text class="cue" x="1188" y="590">THRESHOLD</text>
+    <text class="body" x="1188" y="618">Daylight returns. One</text>
+    <text class="body" x="1188" y="638">unlabeled hanger outside.</text>
+  </g>
+
+  <text class="note" x="56" y="760">Red outline = intentional collision. Production coherence is not required. The spectator completes the sentence.</text>
+  <text class="note" x="56" y="790">Steimberg triad (language / medium / support) is not these four columns — name both in your addendum.</text>
+  <text class="note" x="56" y="850">Communicate and inspire · What is fashion for you?</text>
+</svg>

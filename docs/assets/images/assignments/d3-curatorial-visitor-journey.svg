@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="dc-d3-j-title dc-d3-j-desc">
+  <title id="dc-d3-j-title">Curatorial visitor journey — free format</title>
+  <desc id="dc-d3-j-desc">Vertical visitor journey with Arrival, Media collision, Meaning gap, and Exit; space sketch and addendum reminders for a hypothetical fashion exhibition.</desc>
+  <defs>
+    <style type="text/css"><![CDATA[
+      .kicker { font: 500 13px/1.2 "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif; fill: #b42318; letter-spacing: 0.18em; text-transform: uppercase; }
+      .display { font: 500 38px/1.05 "IBM Plex Serif", Georgia, "Times New Roman", serif; fill: #1a1510; }
+      .label { font: 600 14px/1.2 "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif; fill: #1a1510; letter-spacing: 0.08em; text-transform: uppercase; }
+      .body { font: 400 15px/1.35 "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif; fill: #2a241c; }
+      .soft { font: 400 13px/1.35 "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif; fill: #6b6358; }
+      .time { font: 600 13px/1.2 "IBM Plex Mono", ui-monospace, monospace; fill: #c44536; }
+    ]]></style>
+  </defs>
+  <rect width="1600" height="900" fill="#f3eee4"/>
+
+  <text class="kicker" x="64" y="56">D3 · Free format · visitor descends</text>
+  <text class="display" x="64" y="108">Sketch the rooms.</text>
+  <text class="display" x="64" y="158">Leave the meaning open.</text>
+  <text class="soft" x="64" y="192">Arrival · Collision · Gap · Exit — production optional; judgement required.</text>
+
+  <line x1="120" y1="230" x2="120" y2="820" stroke="#1a1510" stroke-width="2"/>
+  <circle cx="120" cy="250" r="8" fill="#c44536"/>
+  <circle cx="120" cy="420" r="8" fill="#287668"/>
+  <circle cx="120" cy="600" r="8" fill="#c44536"/>
+  <circle cx="120" cy="780" r="8" fill="#1a1510"/>
+  <text class="time" x="140" y="255">01 Arrival</text>
+  <text class="time" x="140" y="425">02 Collision</text>
+  <text class="time" x="140" y="605">03 Gap</text>
+  <text class="time" x="140" y="785">04 Exit</text>
+
+  <g transform="translate(280 220)">
+    <text class="label" x="0" y="0">Space sketch</text>
+    <rect x="0" y="16" width="420" height="150" fill="#fff" stroke="#1a1510" stroke-width="1.5"/>
+    <rect x="24" y="40" width="160" height="90" fill="none" stroke="#1a1510"/>
+    <rect x="200" y="40" width="100" height="90" fill="none" stroke="#c44536" stroke-width="1.8"/>
+    <rect x="316" y="40" width="80" height="90" fill="none" stroke="#287668"/>
+    <text class="soft" x="40" y="160">A ante · B collision · C exit light</text>
+    <text class="body" x="450" y="48">Garment: coat on wire</text>
+    <text class="body" x="450" y="72">Media: inverted still</text>
+    <text class="body" x="450" y="96">Sound: machine / silence</text>
+    <text class="body" x="450" y="120">Spectator: fork of paths</text>
+  </g>
+
+  <g transform="translate(280 400)">
+    <text class="label" x="0" y="0">Media keys at collision</text>
+    <rect x="0" y="16" width="200" height="120" fill="#1a1510"/>
+    <text fill="#f3eee4" font-family="IBM Plex Serif, Georgia, serif" font-size="22" x="100" y="78" text-anchor="middle">look / labour</text>
+    <text class="soft" x="24" y="120" fill="#c4a574">screen vs fabric</text>
+    <text class="body" x="220" y="48">Intra-dialogue: two coats argue.</text>
+    <text class="body" x="220" y="72">Media dialogue: still refuses the</text>
+    <text class="body" x="220" y="96">object’s glamour. Sound holds.</text>
+    <text class="body" x="220" y="120">Critical reading: describe first.</text>
+  </g>
+
+  <g transform="translate(280 560)">
+    <text class="label" x="0" y="0">Meaning gap (receptor)</text>
+    <text class="body" x="0" y="40">Blank caption card. Visitor writes one word — or refuses.</text>
+    <text class="body" x="0" y="68">Unlabeled hanger outside. Who claims it?</text>
+    <text class="soft" x="0" y="100">Two gaps minimum. Inspiration ≠ instruction.</text>
+  </g>
+
+  <g transform="translate(1120 230)">
+    <rect x="0" y="0" width="400" height="300" fill="#fff" stroke="#1a1510" stroke-width="1.5"/>
+    <text class="label" x="24" y="40">Addendum reminder</text>
+    <text class="body" x="24" y="78">Ideation · theme seeds</text>
+    <text class="body" x="24" y="108">Selection · why these pieces</text>
+    <text class="body" x="24" y="138">Iteration · what you killed</text>
+    <text class="body" x="24" y="168">Constraint · one Munari rule</text>
+    <text class="body" x="24" y="198">Triad · language/medium/support</text>
+    <text class="body" x="24" y="228">AI · what stayed human</text>
+    <text class="soft" x="24" y="268">Dream first. Never mount it.</text>
+  </g>
+
+  <text class="soft" x="64" y="860">Use any layout a classmate can follow without you in the room. Free format ≠ scrapbook.</text>
+</svg>

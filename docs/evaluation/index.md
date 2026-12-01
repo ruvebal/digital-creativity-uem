@@ -12,7 +12,7 @@ description: 'Assessment weights, five deliverables, and studio evidence bands f
 
 Assessment for Digital Creativity I–II. Official weights come from the UEM guía (2026–27). Studio choreography is parallel with Creativity Techniques: Masterclass → Lab (portfolio) → Workshop (deliverable). This page does **not** invent CONTENIDOS or replace Campus Virtual dates.
 
-**Final event theme:** *Communicate and inspire: What is fashion for you?*
+**D3 theme:** *Communicate and inspire: What is fashion for you?*
 
 ## Official weights (presencial · CD I and CD II)
 
@@ -38,7 +38,7 @@ visible through five deliverables. D1 and D2 divide the single official
 | --- | ---: | --- |
 | D1 Live fashion-image analysis | **10%** | Research and projects |
 | [D2 Transposition]({{ '/assignments/en/transposition/' | relative_url }}) | **10%** | Research and projects |
-| D3 Atrium | **15%** | Case / problem |
+| [D3 Curatorial exhibition]({{ '/assignments/en/curatorial-exhibition/' | relative_url }}) | **15%** | Case / problem |
 | D4 Final Digital Portfolio Notebook | **10%** | Lab / studio notebook |
 | D5 Exam | **55%** | Knowledge tests |
 | **Total** | **100%** | Official categories preserved |
@@ -52,7 +52,7 @@ The Spanish-cohort Plan de trabajo (Sandra Jiménez Duarte) runs four continuous
 1. **Analysis strip** — sessions 1–2: modelled analysis; from session 3: **2 × 15 min** student defences  
 2. **Masterclass** — ideas + images (accepted course media packs)  
 3. **Lab (Portfolio)** — exercises + debates → portfolio index  
-4. **Workshop (from session 4)** — ≈ half **D2 Transposition** · ≈ half **D3 final event**  
+4. **Workshop (from session 4)** — ≈ half **D2 Transposition** · ≈ half **D3 curatorial exhibition**  
 
 **First lessons (sessions 1–3):** no Workshop block — session ends after Lab.  
 **Lab ≠ Workshop.** Names are not swapped.
@@ -63,7 +63,7 @@ The Spanish-cohort Plan de trabajo (Sandra Jiménez Duarte) runs four continuous
 | --- | --- | --- |
 | **D1 Analysis** | 15 min defence · slideshow · 2 students/session from s3 | Fashion image related to a **Madrid exhibition** piece (coordinated visit) |
 | **[D2 Transposition]({{ '/assignments/en/transposition/' | relative_url }})** | **Same task as the Spanish ACT3 Transposición:** a **cartel** (image series OK) transposed from another language (song, film, poem, literary work, theatre, …) — composition, colour, hierarchy, type; source + process trail | Output **into an image** · submit before **23 November 2026** through Campus Virtual |
-| **D3 Atrium** | Tech script + live defence | Theme: *What is fashion for you?* |
+| **[D3 Curatorial exhibition]({{ '/assignments/en/curatorial-exhibition/' | relative_url }})** | Designed package only (hypothetical show; not produced) | Theme: *What is fashion for you?* |
 | **D4 Portfolio index** | Lab exercises + D1–D3 | Same for both subjects |
 | **D5 Exam** | Critical demonstration of course understanding + final self-review of portfolio process | Same |
 
