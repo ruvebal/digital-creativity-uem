@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="48" viewBox="0 0 960 48" role="img" aria-labelledby="d3-div-seam-title">
+  <title id="d3-div-seam-title">Section seam — decorative divider</title>
+  <rect width="960" height="48" fill="#F7F2E8"/>
+  <!-- hairline seam + one accent stitch -->
+  <line x1="40" y1="24" x2="420" y2="24" stroke="#111111" stroke-width="1"/>
+  <line x1="440" y1="24" x2="520" y2="24" stroke="#C44536" stroke-width="2"/>
+  <line x1="540" y1="24" x2="920" y2="24" stroke="#111111" stroke-width="1"/>
+  <circle cx="430" cy="24" r="2.5" fill="#111111"/>
+  <circle cx="530" cy="24" r="2.5" fill="#111111"/>
+</svg>

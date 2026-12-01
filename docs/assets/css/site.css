@@ -1099,6 +1099,37 @@ html.dark,
 	border-top: 1px solid var(--border-light);
 }
 
+/* D3 — sparse fashion photographs / drawings (not a dense gallery) */
+.d3-fashion-figure {
+	margin: 2rem auto 2.5rem;
+	max-width: 22rem;
+}
+.d3-fashion-figure--wide {
+	max-width: 36rem;
+}
+.d3-fashion-figure img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+.prose .d3-fashion-figure figcaption {
+	margin-top: 0.55rem;
+	font-size: 0.84rem;
+	line-height: 1.4;
+	color: var(--muted, #5c534a);
+}
+.d3-section-divider {
+	margin: 2.25rem auto 1.75rem;
+	max-width: 42rem;
+	border: 0;
+	background: transparent;
+}
+.d3-section-divider img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
 .muted {
 	color: var(--muted);
 }
