@@ -14,7 +14,7 @@ practice_anchor: 'Grabar una prenda en cámara lenta y luz; convertir una ráfag
 deck_url: /master-lectures/dance-cinema-fashion-body-cloth/
 series: dance-cinema-fashion
 series_part: 1
-references: [shinkle-2008, laban-1987, kandinsky-2012, schlemmer-1987]
+references: [shinkle-2008, laban-1987, kandinsky-2012, schlemmer-1987, afi-tillies-1914, afi-whirl-of-life-1915, afi-so-this-is-paris-1926, afi-twinkletoes-1926]
 ---
 
 <!-- prettier-ignore-start -->
@@ -47,6 +47,8 @@ forge: digital-creativity-pedagogy/forge/DANCE-CINEMA-FASHION-FORGE.mdc · ledge
 .dcf-prompt code { white-space: normal; }
 .dcf-watch { border: 1px dashed currentColor; border-radius: 6px; padding: .7rem 1rem; margin: 1rem 0; }
 .dcf-guard { border-radius: 6px; padding: .8rem 1rem; margin: 1rem 0; background: rgba(180,68,44,.10); }
+.dcf-embed { width: 100%; aspect-ratio: 16 / 9; margin: 1.25rem auto; background: #050505; border-radius: 6px; overflow: hidden; }
+.dcf-embed iframe { display: block; width: 100%; height: 100%; border: 0; }
 </style>
 
 {% include lesson-semantic-graphic.html %}
@@ -99,6 +101,36 @@ Antes de los vídeos, lee una imagen con la [tarjeta de ocho pasos]({{ '/lessons
 
 ---
 
+## Bailes en pantalla · cuatro registros de cine mudo
+
+Estos registros amplían el archivo del movimiento: de las primeras películas de trucos al baile como espectáculo popular y cinematográfico. Permiten comparar cómo se mueve un cuerpo, cómo la película hace legible ese movimiento y qué nos invita a creer su escenario.
+
+- ***Tillie’s Punctured Romance*** (Keystone Film Company, 1914), dirección de Mack Sennett (1880–1960). Largometraje mudo en blanco y negro; película de 35 mm transferida a vídeo digital. La <a href="https://catalog.afi.com/Film/18200-TILLIES-PUNCTUREDROMANCE" target="_blank" rel="noopener">ficha de AFI Catalog</a> [(American Film Institute n.d.)](#ref-afi-tillies-1914) lo describe como una comedia de seis rollos y destaca el papel de Marie Dressler y el debut de Charles Chaplin en un largometraje. Su fisicalidad cómica es una interpretación escénica, no una prueba del movimiento cotidiano.
+- ***The Whirl of Life*** (Cort Film Corp., 1915), dirección de Oliver D. Bailey (1875–1932); vestuario de Lucile, Lady Duff Gordon (Lucy Christiana Sutherland, 1863–1935). Película muda de 35 mm transferida a vídeo digital. La <a href="https://catalog.afi.com/Film/16226-THE-WHIRL-OF-LIFE" target="_blank" rel="noopener">ficha de AFI Catalog</a> [(American Film Institute n.d.)](#ref-afi-whirl-of-life-1915) identifica bailes de los Castle como el foxtrot, la hesitation, el one-step, el pigeon walk y el maxixe.
+- ***So This Is Paris*** (Warner Bros. Pictures, Inc., 1926), dirección de Ernst Lubitsch (1892–1947). Largometraje mudo en blanco y negro; película de 35 mm transferida a vídeo digital. Su concurso de charlestón invita a observar de cerca cómo el encuadre y el montaje dan forma al baile para el público; la <a href="https://catalog.afi.com/Film/12247-SO-THIS-IS-PARIS" target="_blank" rel="noopener">ficha de AFI Catalog</a> [(American Film Institute n.d.)](#ref-afi-so-this-is-paris-1926) confirma la producción e identifica el charlestón como tema.
+- ***Twinkletoes*** (John McCormick Productions, 1926), dirección de Charles Brabin (1883–1957). Película muda de 35 mm transferida a vídeo digital. La <a href="https://catalog.afi.com/Film/12893-TWINKLETOES" target="_blank" rel="noopener">ficha de AFI Catalog</a> [(American Film Institute n.d.)](#ref-afi-twinkletoes-1926) registra el baile de music hall de Colleen Moore y el escenario de Limehouse. Preguntad cómo construye la película su escenario de personajes chinos a partir de una investigación sobre el Chinatown de San Francisco: es una decisión de producción que debe interrogarse, no una prueba transparente sobre las comunidades chinas de Londres.
+
+Los datos de producción están contrastados; las preguntas sobre movimiento y encuadre son interpretativas. Comparad una pose fija, un paso que se desplaza y un corte: ¿qué permite hacer cada uno al vestuario de la bailarina o el bailarín?
+
+<div class="dcf-grid dcf-grid--2" markdown="0">
+<figure class="dcf-media" markdown="0">
+<div class="dcf-embed"><iframe src="https://www.youtube-nocookie.com/embed/kFpQV2WXfSM" title="Tillie's Punctured Romance (1914), película completa, Charlie Chaplin Films" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<figcaption><em>Tillie’s Punctured Romance</em> · película completa, subida por Charlie Chaplin Films. Cine mudo; no se ha verificado una pista de subtítulos. Alternativa textual: el registro anterior y la <a href="https://catalog.afi.com/Film/18200-TILLIES-PUNCTUREDROMANCE" target="_blank" rel="noopener">sinopsis de AFI</a>. <a href="https://www.youtube.com/watch?v=kFpQV2WXfSM" target="_blank" rel="noopener">Abrir en YouTube</a>.</figcaption>
+</figure>
+<figure class="dcf-media" markdown="0">
+<div class="dcf-embed"><iframe src="https://www.youtube-nocookie.com/embed/QuuCtN6obL0" title="The Whirl of Life (1915), Vernon e Irene Castle" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<figcaption><em>The Whirl of Life</em> · copia de YouTube subida por The Drive In Movie History. Cine mudo; no se ha verificado una pista de subtítulos. Alternativa textual: el registro anterior y la <a href="https://catalog.afi.com/Film/16226-THE-WHIRL-OF-LIFE" target="_blank" rel="noopener">sinopsis de AFI</a>. <a href="https://www.youtube.com/watch?v=QuuCtN6obL0" target="_blank" rel="noopener">Abrir en YouTube</a>.</figcaption>
+</figure>
+<figure class="dcf-media" markdown="0">
+<div class="dcf-embed"><iframe src="https://www.youtube-nocookie.com/embed/YZzNGccE1zY" title="So This Is Paris (1926), película completa" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<figcaption><em>So This Is Paris</em> · película muda completa. Alternativa textual: el registro anterior y la <a href="https://catalog.afi.com/Film/12247-SO-THIS-IS-PARIS" target="_blank" rel="noopener">sinopsis de AFI</a>; no se ha verificado una pista de subtítulos en esta copia. <a href="https://www.youtube.com/watch?v=YZzNGccE1zY" target="_blank" rel="noopener">Abrir en YouTube</a>.</figcaption>
+</figure>
+<figure class="dcf-media" markdown="0">
+<div class="dcf-embed"><iframe src="https://www.youtube-nocookie.com/embed/QOn5yO754q4" title="Twinkletoes (1926), película completa con Colleen Moore" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<figcaption><em>Twinkletoes</em> · película muda completa, subida por I Demand Complete Silents. No se ha verificado una pista de subtítulos. Alternativa textual: el registro anterior y la <a href="https://catalog.afi.com/Film/12893-TWINKLETOES" target="_blank" rel="noopener">sinopsis de AFI</a>. <a href="https://www.youtube.com/watch?v=QOn5yO754q4" target="_blank" rel="noopener">Abrir en YouTube</a>.</figcaption>
+</figure>
+</div>
+
 ## Masterclass · tres ideas (40′)
 
 ### 1 · El cuerpo vestido en movimiento
@@ -138,7 +170,7 @@ La túnica «griega» de Duncan y la columna plisada de Fortuny toman prestada u
 
 ### 2 · La tela que vuela
 
-Hay vestuarios que siguen al cuerpo y otros que se convierten en la danza. Loïe Fuller patentó en 1894 una «prenda para bailarinas»: una falda amplia colgada de la cabeza, con varillas ligeras de aluminio o bambú para lanzar la tela en olas y alas — abre la [patente](https://patents.google.com/patent/US518347A/en){:target="_blank" rel="noopener"} como documento primario.
+Hay vestuarios que siguen al cuerpo y otros que se convierten en la danza. Loïe Fuller patentó en 1894 una «prenda para bailarinas»: una falda amplia colgada de la cabeza, con varillas ligeras de aluminio o bambú para lanzar la tela en olas y alas — abre la <a href="https://patents.google.com/patent/US518347A/en" target="_blank" rel="noopener">patente</a>{:target="_blank" rel="noopener"} como documento primario.
 
 <figure class="dcf-media" style="max-width: 520px" markdown="0">
 <img src="{{ '/assets/images/master-lectures/dance-cinema-fashion/fuller-patent-1894.png' | relative_url }}" alt="Dibujo de patente, línea negra sobre blanco: fig. 1 una falda amplia en forma de campana colgada de una corona; figs. 2 y 3 dos varillas ligeras, una recta y otra curvada; fig. 4 una bailarina que sujeta las varillas dentro de olas de tela en espiral. Encabezado: M. L. Fuller, Garment for Dancers, n.º 518,347, patentado el 17 de abril de 1894." loading="lazy" decoding="async" style="background:#fff">
@@ -241,7 +273,7 @@ Mira **qué hace la tela después de que se mueve el cuerpo** y trata cada pelí
 
 ## Créditos de medios
 
-Todas las películas e imágenes son de dominio público o con licencia abierta; cada pie nombra autor, licencia y página de origen. Las películas se alojan como copias mudas recodificadas de los originales de dominio público. Los diagramas son del curso (CC BY-NC-SA 4.0).
+Los cuatro reproductores de las películas se cargan desde YouTube; cada pie nombra el canal que subió el vídeo e incluye enlaces a la película y a su ficha de AFI. Los diagramas son del curso (CC BY-NC-SA 4.0).
 
 ## Referencias
 

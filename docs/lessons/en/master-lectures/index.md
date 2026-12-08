@@ -15,6 +15,7 @@ Shared **analysis methods** used across tracks. Not official CONTENIDOS unit IDs
 | --- | --- | --- |
 | **Image morphology** | [Lesson]({{ '/lessons/en/master-lectures/image-morphology/' | relative_url }}) | [Deck]({{ '/master-lectures/image-morphology/' | relative_url }}) |
 | **Fashion image analysis** | [Lesson]({{ '/lessons/en/master-lectures/fashion-image-analysis/' | relative_url }}) | [Deck]({{ '/master-lectures/fashion-image-analysis/' | relative_url }}) |
+| **Curating fashion: nine exhibitions** | [Lesson]({{ '/lessons/en/master-lectures/curating-fashion-exhibitions/' | relative_url }}) | [Deck]({{ '/master-lectures/curating-fashion-exhibitions/' | relative_url }}) |
 | **Drawing Prada: Animated by Hand** | [Lesson (EN)]({{ '/lessons/en/master-lectures/drawing-prada-animated-by-hand/' | relative_url }}) · [ES]({{ '/lessons/es/master-lectures/drawing-prada-animated-by-hand/' | relative_url }}) | [Deck (EN)]({{ '/master-lectures/drawing-prada/en/' | relative_url }}) · [ES]({{ '/master-lectures/drawing-prada/' | relative_url }}) |
 | **Desigual · Cohort 2026** | [Lesson (EN)]({{ '/lessons/en/master-lectures/desigual-cohort-campaigns/' | relative_url }}) · [ES]({{ '/lessons/es/master-lectures/desigual-cohort-campaigns/' | relative_url }}) | [Deck (EN)]({{ '/master-lectures/desigual-cohort/en/' | relative_url }}) · [ES]({{ '/master-lectures/desigual-cohort/' | relative_url }}) |
 | **Volume perception and depth** (series) | Perceive · construct · compute — enrichment after I.5, before I.6 | — |

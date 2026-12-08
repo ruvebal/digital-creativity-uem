@@ -1,0 +1,569 @@
+{
+ "spec": {
+  "title": "Fractal-architect retro R1: rescan packing construction, stochastic growth and dimension",
+  "slug": "profield-formula-driven-visual-systems",
+  "k": 10,
+  "terms_scope": "all",
+  "questions": [
+   {
+    "id": "R1-PACK",
+    "decision": "Is there a page-readable packing construction (Apollonian gasket, Descartes circle theorem, inversion) to ground a packing grammar family?",
+    "phrasings": [
+     "Apollonian gasket construction by repeatedly inscribing tangent circles in the gaps",
+     "Descartes circle theorem relating the curvatures of four mutually tangent circles",
+     "circle inversion in a circle maps tangent circles to tangent circles, used to build circle packings",
+     "recursive circle packing algorithm that fills a region with tangent circles"
+    ],
+    "counter": [
+     "packing dimension and Hausdorff dimension theory without any explicit construction of the packing",
+     "sphere packing density in lattices unrelated to recursive circle filling"
+    ],
+    "terms": [
+     "Apollonian",
+     "Descartes",
+     "circle packing",
+     "inversion",
+     "tangent circles",
+     "curvature"
+    ]
+   },
+   {
+    "id": "R1-GROW",
+    "decision": "Is there a page-readable formula, or only a procedural description, for stochastic growth (DLA, random midpoint displacement, fractional Brownian motion)?",
+    "phrasings": [
+     "diffusion-limited aggregation: random walkers stick to a growing cluster",
+     "random midpoint displacement algorithm for generating fractal terrain or curves",
+     "fractional Brownian motion with Hurst exponent H and variance of increments proportional to time to the 2H",
+     "successive random additions and spectral synthesis of fractional Brownian motion"
+    ],
+    "counter": [
+     "ordinary Brownian motion with independent increments, no long-range correlation",
+     "deterministic iterated function system with no random choice"
+    ],
+    "terms": [
+     "diffusion-limited",
+     "DLA",
+     "midpoint displacement",
+     "fractional Brownian",
+     "Hurst",
+     "percolation",
+     "random walk"
+    ]
+   },
+   {
+    "id": "R1-DIM",
+    "decision": "Which page-readable definitions give box-counting dimension and similarity dimension for the dimension estimator?",
+    "phrasings": [
+     "box-counting dimension D = lim log N(epsilon) / log(1/epsilon)",
+     "similarity dimension from the equation r1^D + r2^D + ... + rN^D = 1",
+     "self-similarity dimension D = log N / log(1/r) for N copies scaled by ratio r",
+     "estimating fractal dimension as the slope of log N(S) against log of box size"
+    ],
+    "counter": [
+     "Hausdorff dimension defined by covers with arbitrary diameters rather than a regular grid of boxes",
+     "topological dimension is always an integer"
+    ],
+    "terms": [
+     "box-counting",
+     "box counting",
+     "similarity dimension",
+     "box dimension",
+     "capacity dimension",
+     "Moran"
+    ]
+   }
+  ]
+ },
+ "results": [
+  {
+   "id": "R1-PACK",
+   "decision": "Is there a page-readable packing construction (Apollonian gasket, Descartes circle theorem, inversion) to ground a packing grammar family?",
+   "pro": [
+    {
+     "node": "2f0e3e32-4685-55c0-87a0-ceef43adecf1",
+     "file": "Stefan Kottwitz - LaTeX Graphics with TikZ_ A practitioner's guide to drawing 2D and 3D images, diagrams, charts, and plots (2023, Packt Publishing).epub",
+     "pdf_page": 11,
+     "document_id": "77b71111-58b6-5951-88ab-8101ab4e0354",
+     "content": "\\fill[red!70] (-1,0) circle (1.2) (-1,0) circle (2); \\fill[red!70] (1,0) circle (1.2) (1,0) circle (2);",
+     "support": 0.5,
+     "mean_sim": 0.6893097530714088,
+     "score": 0.3446548765357044,
+     "found": "vector",
+     "citation": "(Kottwitz, 2023, p. 11) [2f0e3e32-4685-55c0-87a0-ceef43adecf1] page_index=10 confidence=0.95 source=metadata kind=person scheme=pdf_order evaluator_safe=yes",
+     "evaluator_safe": true,
+     "cite_status": "SAFE"
+    },
+    {
+     "node": "5e898eea-9e08-5f88-8900-c3b34a5608ff",
+     "file": "Przemyslaw Prusinkiewicz, Aristid Lindenmayer - The Algorithmic Beauty of Plants (2004, Springer).pdf",
+     "pdf_page": 120,
+     "document_id": "abe96eda-344a-534c-8124-374caf717b37",
+     "content": "Figure 4.13: Patterns of tangent circles drawn on the surface of a cylinder as a function of circle diameter",
+     "support": 0.5,
+     "mean_sim": 0.6841483589007189,
+     "score": 0.34207417945035945,
+     "found": "vector",
+     "citation": "[BIBLIO-GAP] 5e898eea-9e08-5f88-8900-c3b34a5608ff",
+     "evaluator_safe": false,
+     "cite_status": "BIBLIO-GAP"
+    },
+    {
+     "node": "d761b329-ec33-5521-9ed0-0ea254193449",
+     "file": "Stefan Kottwitz - LaTeX Graphics with TikZ_ A practitioner's guide to drawing 2D and 3D images, diagrams, charts, and plots (2023, Packt Publishing).epub",
+     "pdf_page": 17,
+     "document_id": "77b71111-58b6-5951-88ab-8101ab4e0354",
+     "content": "From a basic math book, we can get the parametrization of a circle. It is x(t)=r*cos(t) and y(t)=r*sin(t), with r as the radius of the circle and t as the angle between 0 and 360 degrees. That’s a constant radius, which means a constant distance from the origin. A spiral has an increasing or decreas",
+     "support": 0.5,
+     "mean_sim": 0.6771529767841178,
+     "score": 0.3385764883920589,
+     "found": "vector",
+     "citation": "(Kottwitz, 2023, p. 17) [d761b329-ec33-5521-9ed0-0ea254193449] page_index=16 confidence=0.95 source=metadata kind=person scheme=pdf_order evaluator_safe=yes",
+     "evaluator_safe": true,
+     "cite_status": "SAFE"
+    },
+    {
+     "node": "c8ed24d1-d07d-56d1-8dcc-b8403cfaa85a",
+     "file": "[Undergraduate Topics in Computer Science] Vince, John - Mathematics for Computer Graphics (2017, Springer London _ Imprint _ Springer).pdf",
+     "pdf_page": 502,
+     "document_id": "f9b441d0-37d3-597b-82cc-8783eaa78049",
+     "content": "From the geometry of a circle, we know that",
+     "support": 0.5,
+     "mean_sim": 0.6766344543590543,
+     "score": 0.33831722717952717,
+     "found": "vector",
+     "citation": "(Vince, 2017, p. 502) [c8ed24d1-d07d-56d1-8dcc-b8403cfaa85a] page_index=501 confidence=0.95 source=metadata kind=person scheme=pdf_order evaluator_safe=yes",
+     "evaluator_safe": true,
+     "cite_status": "SAFE"
+    },
+    {
+     "node": "591a3a3f-d008-5df3-bdb0-2c667615e4ca",
+     "file": "Stefan Kottwitz - LaTeX Graphics with TikZ_ A practitioner's guide to drawing 2D and 3D images, diagrams, charts, and plots (2023, Packt Publishing).epub",
+     "pdf_page": 6,
+     "document_id": "77b71111-58b6-5951-88ab-8101ab4e0354",
+     "content": "Figure 2.4 – Circles in Cartesian coordinates",
+     "support": 0.5,
+     "mean_sim": 0.6763616972363682,
+     "score": 0.3381808486181841,
+     "found": "vector",
+     "citation": "(Kottwitz, 2023, p. 6) [591a3a3f-d008-5df3-bdb0-2c667615e4ca] page_index=5 confidence=0.95 source=metadata kind=person scheme=pdf_order evaluator_safe=yes",
+     "evaluator_safe": true,
+     "cite_status": "SAFE"
+    },
+    {
+     "node": "25c124f6-10e9-542e-9363-ae79284a5309",
+     "file": "Michael F. Barnsley, Robert L. Devaney, Benoit B. Mandelbrot, He - The science of fractal images (1988, Springer) [10.1007_978-1-4612-3784-6].pdf",
+     "pdf_page": 305,
+     "document_id": "3a304b6f-d9e5-5f1e-bcd7-c0e17248ab6b",
+     "content": "Finally, it is possible to use a somewhat different recursive algorithm when, for example, no primitive routines to fill a disk exists. In this algorithm, we break the image into square regions, and compute the lower bound on the distance to M from the center of each region. If the region is wholly ",
+     "support": 0.25,
+     "mean_sim": 0.7098230532583115,
+     "score": 0.17745576331457788,
+     "found": "vector",
+     "citation": "(Barnsley, 1988, p. 305) [25c124f6-10e9-542e-9363-ae79284a5309] page_index=304 confidence=0.95 source=metadata kind=person scheme=pdf_order evaluator_safe=yes",
+     "evaluator_safe": true,
+     "cite_status": "SAFE"
+    },
+    {
+     "node": "87e0e590-610f-51b7-8a7b-7ee4958f9dd5",
+     "file": "[Graduate Studies in Mathematics, Volume 247 - Graduate Studies in Mathematics, Volume 247] An Invitation to Fractal Geometry_ Fractal Dimensions, Self-Similarity, and Fractal Curves 2.pdf",
+     "pdf_page": 43,
+     "document_id": "5c5b6113-853a-5b45-b059-628fc04152a1",
+     "content": "Figure1.6. Aheuristic construction of the Sierpinski gasket 𝐒𝐆 , as described in Example 1.9. The first step, removing the open middle equilateral triangle from the unit equilateral triangle, indirectly encodes all the information necessary to construct 𝐒𝐆 .",
+     "support": 0.25,
+     "mean_sim": 0.6990793165390157,
+     "score": 0.17476982913475392,
+     "found": "vector",
+     "citation": "(Lapidus, 2024, p. 43) [87e0e590-610f-51b7-8a7b-7ee4958f9dd5] page_index=42 confidence=0.95 source=metadata kind=person scheme=pdf_order evaluator_safe=yes",
+     "evaluator_safe": true,
+     "cite_status": "SAFE"
+    },
+    {
+     "node": "93751ea5-906f-5f62-a0f1-432ac1ab73ea",
+     "file": "Heinz-Otto Peitgen, Hartmut Jürgens, Dietmar Saupe (auth.) - Chaos and Fractals_ New Frontiers of Science (2004, Springer) [10.1007_b97624].pdf",
+     "pdf_page": 86,
+     "document_id": "14a3cade-72c5-5681-bffa-6b5eab7e36cd",
+     "content": "The basic geometric construction of the Sierpinski gasket goes as follows. We begin with a triangle in the plane and then apply a repetitive scheme of operations to it (when we say triangle here, we mean a blackened, 'filled-in' triangle). Pick the midpoints of its three sides. Together with the old",
+     "support": 0.25,
+     "mean_sim": 0.6980651719714854,
+     "score": 0.17451629299287136,
+     "found": "vector",
+     "citation": "(Peitgen, 2004, p. 86) [93751ea5-906f-5f62-a0f1-432ac1ab73ea] page_index=85 confidence=0.95 source=metadata kind=person scheme=pdf_order evaluator_safe=yes",
+     "evaluator_safe": true,
+     "cite_status": "SAFE"
+    }
+   ],
+   "counter": [
+    {
+     "node": "0a5cdef5-99e3-50b1-8b0e-e74c6c7ad4c1",
+     "file": "[Graduate Studies in Mathematics, Volume 247 - Graduate Studies in Mathematics, Volume 247] An Invitation to Fractal Geometry_ Fractal Dimensions, Self-Similarity, and Fractal Curves 2.pdf",
+     "pdf_page": 395,
+     "document_id": "5c5b6113-853a-5b45-b059-628fc04152a1",
+     "content": "For any set 𝐴 ⊆ ℝ 𝑚 -and, in particular, for any 𝐴 ∈ ℬ(ℝ 𝑚 ) -the packing dimension of 𝐴 , denoted dim𝑃(𝐴) , is given by (8.132), where 𝒫 𝑡 ≔ 𝒫 ℎ𝑡 denotes, respectively, the packing outer measure (when 𝐴 ⊆ ℝ 𝑚 is arbitrary) or the packing measure (when 𝐴 ⊆ ℝ 𝑚 is a Borel set). In other words, dim𝑃(𝐴",
+     "support": 1.0,
+     "mean_sim": 0.726481346162838,
+     "score": 0.726481346162838
+    },
+    {
+     "node": "73dd49a9-1238-526a-90fc-428f56e628b4",
+     "file": "[Graduate Studies in Mathematics, Volume 247 - Graduate Studies in Mathematics, Volume 247] An Invitation to Fractal Geometry_ Fractal Dimensions, Self-Similarity, and Fractal Curves 2.pdf",
+     "pdf_page": 339,
+     "document_id": "5c5b6113-853a-5b45-b059-628fc04152a1",
+     "content": "(or box) dimensions. Note that, like the Hausdorff dimension-but unlike the Minkowski (or box) dimension, which is associated with a content-the packing dimension is associated with a measure, the so-called packing measure.",
+     "support": 0.5,
+     "mean_sim": 0.864459216594919,
+     "score": 0.4322296082974595
+    },
+    {
+     "node": "45d9ac9f-f95a-5e2f-b164-be3ab53ebbf3",
+     "file": "[Graduate Studies in Mathematics, Volume 247 - Graduate Studies in Mathematics, Volume 247] An Invitation to Fractal Geometry_ Fractal Dimensions, Self-Similarity, and Fractal Curves 2.pdf",
+     "pdf_page": 395,
+     "document_id": "5c5b6113-853a-5b45-b059-628fc04152a1",
+     "content": "8.9.4. Packing and Modified Box-Counting Dimensions. Just as is the case for Hausdorff measures (see Subsection 8.9.2) when we choose for the gauge functions (or dimension functions) the power functions ℎ(𝑥) ≔ ℎ𝑡(𝑥) = 𝑥 𝑡 , for all 𝑥 > 0 , where 𝑡 ≥ 0 is arbitrary, we obtain the ( standard ) 𝑡 -dime",
+     "support": 0.5,
+     "mean_sim": 0.8528252658457673,
+     "score": 0.42641263292288367
+    },
+    {
+     "node": "8211d8fa-84d1-5560-a44f-54c13bc132b0",
+     "file": "[Graduate Studies in Mathematics, Volume 247 - Graduate Studies in Mathematics, Volume 247] An Invitation to Fractal Geometry_ Fractal Dimensions, Self-Similarity, and Fractal Curves 2.pdf",
+     "pdf_page": 393,
+     "document_id": "5c5b6113-853a-5b45-b059-628fc04152a1",
+     "content": "8.9.3. Generalized Packing Measures and Dimension Functions. We briefly discuss here the 'dual' notions, in some sense, of the (generalized) Hausdorff measure and Hausdorff dimension (function), namely, the (generalized) packing measure and dimension (function). These notions were first introduced b",
+     "support": 0.5,
+     "mean_sim": 0.8382467366247733,
+     "score": 0.41912336831238667
+    }
+   ]
+  },
+  {
+   "id": "R1-GROW",
+   "decision": "Is there a page-readable formula, or only a procedural description, for stochastic growth (DLA, random midpoint displacement, fractional Brownian motion)?",
+   "pro": [
+    {
+     "node": "6821eee4-09e8-5d54-9546-2d7964cce6b1",
+     "file": "Heinz-Otto Peitgen, Hartmut Jürgens, Dietmar Saupe (auth.) - Chaos and Fractals_ New Frontiers of Science (2004, Springer) [10.1007_b97624].pdf",
+     "pdf_page": 484,
+     "document_id": "14a3cade-72c5-5681-bffa-6b5eab7e36cd",
+     "content": "Although possible, it is hard to obtain curves of different fractal dimensions by modifying the method of summing up white noise, the method described first on page 451 and in figure 9.26. But a small change in the random midpoint displacement method yields approximations of fractional Brownian moti",
+     "support": 0.5,
+     "mean_sim": 0.7729021947762591,
+     "score": 0.38645109738812955,
+     "found": "both",
+     "coverage": 0.42857142857142855,
+     "db": "/Users/ruvebal/ahmes-library/scholar/documents/heinz_otto_peitgen_hartmut_jurgens_dietmar_saupe_auth_chaos_and_fractals_new_frontiers_of_science_2004_springer_10_1007_b97624_1a3cd504/extract/extraction.db",
+     "citation": "(Peitgen, 2004, p. 484) [6821eee4-09e8-5d54-9546-2d7964cce6b1] page_index=483 confidence=0.95 source=metadata kind=person scheme=pdf_order evaluator_safe=yes",
+     "evaluator_safe": true,
+     "cite_status": "SAFE"
+    },
+    {
+     "node": "b0b42681-9b57-5f7c-b9e5-f9339dad6488",
+     "file": "Michael F. Barnsley, Robert L. Devaney, Benoit B. Mandelbrot, He - The science of fractal images (1988, Springer) [10.1007_978-1-4612-3784-6].pdf",
+     "pdf_page": 105,
+     "document_id": "3a304b6f-d9e5-5f1e-bcd7-c0e17248ab6b",
+     "content": "2.4 Fractional Brownian motion: Approximation by spectral synthesis",
+     "support": 0.5,
+     "mean_sim": 0.83788578035046,
+     "score": 0.41894289017523,
+     "found": "vector",
+     "citation": "(Barnsley, 1988, p. 105) [b0b42681-9b57-5f7c-b9e5-f9339dad6488] page_index=104 confidence=0.95 source=metadata kind=person scheme=pdf_order evaluator_safe=yes",
+     "evaluator_safe": true,
+     "cite_status": "SAFE"
+    },
+    {
+     "node": "48849437-9689-53bf-bf10-26e76f8e4ce3",
+     "file": "Michael F. Barnsley, Robert L. Devaney, Benoit B. Mandelbrot, He - The science of fractal images (1988, Springer) [10.1007_978-1-4612-3784-6].pdf",
+     "pdf_page": 106,
+     "document_id": "3a304b6f-d9e5-5f1e-bcd7-c0e17248ab6b",
+     "content": "2.4.2 The spectral exponent f3 in fractional Brownian motion",
+     "support": 0.5,
+     "mean_sim": 0.7795540122316215,
+     "score": 0.38977700611581073,
+     "found": "vector",
+     "citation": "(Barnsley, 1988, p. 106) [48849437-9689-53bf-bf10-26e76f8e4ce3] page_index=105 confidence=0.95 source=metadata kind=person scheme=pdf_order evaluator_safe=yes",
+     "evaluator_safe": true,
+     "cite_status": "SAFE"
+    },
+    {
+     "node": "27ff574f-ca62-56dd-86c0-81383fae0d5d",
+     "file": "Michael F. Barnsley, Robert L. Devaney, Benoit B. Mandelbrot, He - The science of fractal images (1988, Springer) [10.1007_978-1-4612-3784-6].pdf",
+     "pdf_page": 57,
+     "document_id": "3a304b6f-d9e5-5f1e-bcd7-c0e17248ab6b",
+     "content": "1.3 Mathematical models: Fractional Brownian motion",
+     "support": 0.5,
+     "mean_sim": 0.7744202417615814,
+     "score": 0.3872101208807907,
+     "found": "vector",
+     "citation": "(Barnsley, 1988, p. 57) [27ff574f-ca62-56dd-86c0-81383fae0d5d] page_index=56 confidence=0.95 source=metadata kind=person scheme=pdf_order evaluator_safe=yes",
+     "evaluator_safe": true,
+     "cite_status": "SAFE"
+    },
+    {
+     "node": "42bccd50-5507-53fc-821f-1f1b77dda510",
+     "file": "Heinz-Otto Peitgen, Hartmut Jürgens, Dietmar Saupe (auth.) - Chaos and Fractals_ New Frontiers of Science (2004, Springer) [10.1007_b97624].pdf",
+     "pdf_page": 484,
+     "document_id": "14a3cade-72c5-5681-bffa-6b5eab7e36cd",
+     "content": "where H = ~ . The generalization to parameters 0 < H < 1 is called fractional Brownian motion. We say that the increments of X are statistically self-similar with parameter H, in other words",
+     "support": 0.5,
+     "mean_sim": 0.7741951960480047,
+     "score": 0.38709759802400234,
+     "found": "vector",
+     "citation": "(Peitgen, 2004, p. 484) [42bccd50-5507-53fc-821f-1f1b77dda510] page_index=483 confidence=0.95 source=metadata kind=person scheme=pdf_order evaluator_safe=yes",
+     "evaluator_safe": true,
+     "cite_status": "SAFE"
+    },
+    {
+     "node": "6bae4f93-2efb-5f8b-a492-49237996e276",
+     "file": "Michael F. Barnsley, Robert L. Devaney, Benoit B. Mandelbrot, He - The science of fractal images (1988, Springer) [10.1007_978-1-4612-3784-6].pdf",
+     "pdf_page": 97,
+     "document_id": "3a304b6f-d9e5-5f1e-bcd7-c0e17248ab6b",
+     "content": "2.3 Fractional Brownian motion: Approximation by spatial methods",
+     "support": 0.5,
+     "mean_sim": 0.7687160696986959,
+     "score": 0.38435803484934794,
+     "found": "vector",
+     "citation": "(Barnsley, 1988, p. 97) [6bae4f93-2efb-5f8b-a492-49237996e276] page_index=96 confidence=0.95 source=metadata kind=person scheme=pdf_order evaluator_safe=yes",
+     "evaluator_safe": true,
+     "cite_status": "SAFE"
+    },
+    {
+     "node": "8106749f-f412-56db-9808-aece79614fd2",
+     "file": "Michael F. Barnsley, Robert L. Devaney, Benoit B. Mandelbrot, He - The science of fractal images (1988, Springer) [10.1007_978-1-4612-3784-6].pdf",
+     "pdf_page": 73,
+     "document_id": "3a304b6f-d9e5-5f1e-bcd7-c0e17248ab6b",
+     "content": "A fractional Brownian motion, VH( t), is a single valued function of one vari­ able, t (usually time). Its increments VH(t2) -VH(tl) have a Gaussian distri­ bution with variance",
+     "support": 0.25,
+     "mean_sim": 0.8801883388541021,
+     "score": 0.22004708471352552,
+     "found": "vector",
+     "citation": "(Barnsley, 1988, p. 73) [8106749f-f412-56db-9808-aece79614fd2] page_index=72 confidence=0.95 source=metadata kind=person scheme=pdf_order evaluator_safe=yes",
+     "evaluator_safe": true,
+     "cite_status": "SAFE"
+    },
+    {
+     "node": "eca3ea0d-97d7-5c2c-81a7-3299164373db",
+     "file": "Heinz-Otto Peitgen, Hartmut Jürgens, Dietmar Saupe (auth.) - Chaos and Fractals_ New Frontiers of Science (2004, Springer) [10.1007_b97624].pdf",
+     "pdf_page": 490,
+     "document_id": "14a3cade-72c5-5681-bffa-6b5eab7e36cd",
+     "content": "Generating a fractal coastline by means of successive random mid­ point displacements.",
+     "support": 0.25,
+     "mean_sim": 0.8422895305965152,
+     "score": 0.2105723826491288,
+     "found": "vector",
+     "citation": "(Peitgen, 2004, p. 490) [eca3ea0d-97d7-5c2c-81a7-3299164373db] page_index=489 confidence=0.95 source=metadata kind=person scheme=pdf_order evaluator_safe=yes",
+     "evaluator_safe": true,
+     "cite_status": "SAFE"
+    }
+   ],
+   "counter": [
+    {
+     "node": "1b1745ca-450e-56c9-9d17-d53bf4c3a6c2",
+     "file": "Heinz-Otto Peitgen, Hartmut Jürgens, Dietmar Saupe (auth.) - Chaos and Fractals_ New Frontiers of Science (2004, Springer) [10.1007_b97624].pdf",
+     "pdf_page": 484,
+     "document_id": "14a3cade-72c5-5681-bffa-6b5eab7e36cd",
+     "content": "Ordinary Brownian motion is a random process X (t) with Gaussian increments and",
+     "support": 0.5,
+     "mean_sim": 0.8070446068869299,
+     "score": 0.40352230344346496
+    },
+    {
+     "node": "86cf01eb-1d55-58b7-8133-da40fd9cedae",
+     "file": "Michael F. Barnsley, Robert L. Devaney, Benoit B. Mandelbrot, He - The science of fractal images (1988, Springer) [10.1007_978-1-4612-3784-6].pdf",
+     "pdf_page": 74,
+     "document_id": "3a304b6f-d9e5-5f1e-bcd7-c0e17248ab6b",
+     "content": "As with the usual Brownian motion, although VH(t) is continuous, it is nowhere differentiable. Nevertheless, many constructs have been developed (and are relevant to the problem of light scattering from fractals) to give mean­ ing to \"derivative offractional Brownian motion\" asfractional Gaussian no",
+     "support": 0.5,
+     "mean_sim": 0.7728721148868571,
+     "score": 0.38643605744342857
+    },
+    {
+     "node": "dbb7f1e6-8925-5c10-ac79-47b856418a16",
+     "file": "Michael F. Barnsley, Robert L. Devaney, Benoit B. Mandelbrot, He - The science of fractal images (1988, Springer) [10.1007_978-1-4612-3784-6].pdf",
+     "pdf_page": 99,
+     "document_id": "3a304b6f-d9e5-5f1e-bcd7-c0e17248ab6b",
+     "content": "gories: H < t, H = t and H > 'Z\" The case H = t is the ordinary Brownian motion which has independent increments, i.e. X (t2) -X (tl) and X(t3) -X(t2) with tl < t2 < t3 are independent in the sense of probability theory, their correlationt is O. For H > t there is a positive correlation be­ tween th",
+     "support": 0.5,
+     "mean_sim": 0.7722369775796722,
+     "score": 0.3861184887898361
+    },
+    {
+     "node": "a87334af-308b-5321-a6b3-6edad3ac6517",
+     "file": "Michael F. Barnsley, Robert L. Devaney, Benoit B. Mandelbrot, He - The science of fractal images (1988, Springer) [10.1007_978-1-4612-3784-6].pdf",
+     "pdf_page": 58,
+     "document_id": "3a304b6f-d9e5-5f1e-bcd7-c0e17248ab6b",
+     "content": "In the usual Brownian motion or random walk, the sum of independent incre-",
+     "support": 0.5,
+     "mean_sim": 0.7592274068041741,
+     "score": 0.37961370340208705
+    }
+   ]
+  },
+  {
+   "id": "R1-DIM",
+   "decision": "Which page-readable definitions give box-counting dimension and similarity dimension for the dimension estimator?",
+   "pro": [
+    {
+     "node": "2be52e81-13e0-5ff9-831c-2ab0487492d4",
+     "file": "[Graduate Studies in Mathematics, Volume 247 - Graduate Studies in Mathematics, Volume 247] An Invitation to Fractal Geometry_ Fractal Dimensions, Self-Similarity, and Fractal Curves 2.pdf",
+     "pdf_page": 182,
+     "document_id": "5c5b6113-853a-5b45-b059-628fc04152a1",
+     "content": "4.7. Moran's Equation and Similarity Dimension",
+     "support": 0.25,
+     "mean_sim": 0.8080183855607619,
+     "score": 0.20200459639019047,
+     "found": "both",
+     "coverage": 0.3333333333333333,
+     "db": "/Users/ruvebal/ahmes-library/scholar/documents/graduate_studies_in_mathematics_volume_247_graduate_studies_in_mathematics_volume_247_an_invitation_to_fractal_geometry_fractal_dimensions_self_similarity_and_fractal_curves_2_76b0c906/extract/extraction.db",
+     "citation": "(Lapidus, 2024, p. 182) [2be52e81-13e0-5ff9-831c-2ab0487492d4] page_index=181 confidence=0.95 source=metadata kind=person scheme=pdf_order evaluator_safe=yes",
+     "evaluator_safe": true,
+     "cite_status": "SAFE"
+    },
+    {
+     "node": "3d518283-6b3a-5a24-beb1-85cd4c57f16d",
+     "file": "[Graduate Studies in Mathematics, Volume 247 - Graduate Studies in Mathematics, Volume 247] An Invitation to Fractal Geometry_ Fractal Dimensions, Self-Similarity, and Fractal Curves 2.pdf",
+     "pdf_page": 50,
+     "document_id": "5c5b6113-853a-5b45-b059-628fc04152a1",
+     "content": "The discussion above leads to the notion of similarity dimension for selfsimilar sets. We refrain from giving the technical definition of similarity dimension until Chapter 4, but loosely speaking, if a set 𝐴 is equal to the union of 𝑁 ∈ ℕ\\{1} nearly disjoint copies of itself with scales given by 𝑟 ",
+     "support": 0.25,
+     "mean_sim": 0.7909331854680055,
+     "score": 0.19773329636700138,
+     "found": "both",
+     "coverage": 0.3333333333333333,
+     "db": "/Users/ruvebal/ahmes-library/scholar/documents/graduate_studies_in_mathematics_volume_247_graduate_studies_in_mathematics_volume_247_an_invitation_to_fractal_geometry_fractal_dimensions_self_similarity_and_fractal_curves_2_76b0c906/extract/extraction.db",
+     "citation": "(Lapidus, 2024, p. 50) [3d518283-6b3a-5a24-beb1-85cd4c57f16d] page_index=49 confidence=0.95 source=metadata kind=person scheme=pdf_order evaluator_safe=yes",
+     "evaluator_safe": true,
+     "cite_status": "SAFE"
+    },
+    {
+     "node": "469045d4-7aba-5a59-bd2e-c4f10542c286",
+     "file": "[Graduate Studies in Mathematics, Volume 247 - Graduate Studies in Mathematics, Volume 247] An Invitation to Fractal Geometry_ Fractal Dimensions, Self-Similarity, and Fractal Curves 2.pdf",
+     "pdf_page": 385,
+     "document_id": "5c5b6113-853a-5b45-b059-628fc04152a1",
+     "content": "where 𝐷𝑆 is the similarity dimension of 𝐴 . Indeed, by Moran's Theorem (Theorem 5.40) we have dim𝐻(𝐴) = dim𝐵(𝐴) = 𝐷𝑆 ; so, by Corollary 8.45 the equalities in (8.119) hold.",
+     "support": 0.25,
+     "mean_sim": 0.7885308444804027,
+     "score": 0.19713271112010067,
+     "found": "both",
+     "coverage": 0.3333333333333333,
+     "db": "/Users/ruvebal/ahmes-library/scholar/documents/graduate_studies_in_mathematics_volume_247_graduate_studies_in_mathematics_volume_247_an_invitation_to_fractal_geometry_fractal_dimensions_self_similarity_and_fractal_curves_2_76b0c906/extract/extraction.db",
+     "citation": "(Lapidus, 2024, p. 385) [469045d4-7aba-5a59-bd2e-c4f10542c286] page_index=384 confidence=0.95 source=metadata kind=person scheme=pdf_order evaluator_safe=yes",
+     "evaluator_safe": true,
+     "cite_status": "SAFE"
+    },
+    {
+     "node": "1b569c30-db88-5f96-92e9-d5b6a51c9501",
+     "file": "[Graduate Studies in Mathematics, Volume 247 - Graduate Studies in Mathematics, Volume 247] An Invitation to Fractal Geometry_ Fractal Dimensions, Self-Similarity, and Fractal Curves 2.pdf",
+     "pdf_page": 51,
+     "document_id": "5c5b6113-853a-5b45-b059-628fc04152a1",
+     "content": "Definition 1.21 ( Box-Counting Dimension ) . For a nonempty bounded set 𝐴 ⊆ ℝ 𝑚 , the box-counting dimension (or box dimension , in short) of 𝐴 , denoted",
+     "support": 0.25,
+     "mean_sim": 0.7800838297324224,
+     "score": 0.1950209574331056,
+     "found": "both",
+     "coverage": 0.3333333333333333,
+     "db": "/Users/ruvebal/ahmes-library/scholar/documents/graduate_studies_in_mathematics_volume_247_graduate_studies_in_mathematics_volume_247_an_invitation_to_fractal_geometry_fractal_dimensions_self_similarity_and_fractal_curves_2_76b0c906/extract/extraction.db",
+     "citation": "(Lapidus, 2024, p. 51) [1b569c30-db88-5f96-92e9-d5b6a51c9501] page_index=50 confidence=0.95 source=metadata kind=person scheme=pdf_order evaluator_safe=yes",
+     "evaluator_safe": true,
+     "cite_status": "SAFE"
+    },
+    {
+     "node": "7d2fbf1c-49db-5ef9-a257-248483ea4d0e",
+     "file": "Heinz-Otto Peitgen, Hartmut Jürgens, Dietmar Saupe (auth.) - Chaos and Fractals_ New Frontiers of Science (2004, Springer) [10.1007_b97624].pdf",
+     "pdf_page": 215,
+     "document_id": "14a3cade-72c5-5681-bffa-6b5eab7e36cd",
+     "content": "The result is that the self-similarity dimension can be computed in two equivalent ways:",
+     "support": 0.5,
+     "mean_sim": 0.8464963643096086,
+     "score": 0.4232481821548043,
+     "found": "vector",
+     "citation": "(Peitgen, 2004, p. 215) [7d2fbf1c-49db-5ef9-a257-248483ea4d0e] page_index=214 confidence=0.95 source=metadata kind=person scheme=pdf_order evaluator_safe=yes",
+     "evaluator_safe": true,
+     "cite_status": "SAFE"
+    },
+    {
+     "node": "9bdbfd3e-c698-5975-b58d-81648c843657",
+     "file": "Heinz-Otto Peitgen, Hartmut Jürgens, Dietmar Saupe (auth.) - Chaos and Fractals_ New Frontiers of Science (2004, Springer) [10.1007_b97624].pdf",
+     "pdf_page": 221,
+     "document_id": "14a3cade-72c5-5681-bffa-6b5eab7e36cd",
+     "content": "where in the term on the right we have used logarithms with base 2 while the term on the left holds for any base. The result thus is the base 2 logarithm of the factor by which the box-count increases from one grid to the next. This slope is an estimate for the box-counting dimension of the fractal.",
+     "support": 0.5,
+     "mean_sim": 0.8348868032261367,
+     "score": 0.41744340161306837,
+     "found": "vector",
+     "citation": "(Peitgen, 2004, p. 221) [9bdbfd3e-c698-5975-b58d-81648c843657] page_index=220 confidence=0.95 source=metadata kind=person scheme=pdf_order evaluator_safe=yes",
+     "evaluator_safe": true,
+     "cite_status": "SAFE"
+    },
+    {
+     "node": "3f1348e3-ec97-5838-80f8-6b81da9122fc",
+     "file": "[Graduate Studies in Mathematics, Volume 247 - Graduate Studies in Mathematics, Volume 247] An Invitation to Fractal Geometry_ Fractal Dimensions, Self-Similarity, and Fractal Curves 2.pdf",
+     "pdf_page": 480,
+     "document_id": "5c5b6113-853a-5b45-b059-628fc04152a1",
+     "content": "103 Since 𝚽𝐾𝐶 consists of 4 similarities of scaling ratio 1/3 , the similarity dimension 𝜎 = 𝜎𝐾𝐶 of 𝚪𝐾𝐶 is uniquely determined by the equation ∑ 4 𝑗=1 𝑟 𝜍 𝑗 = 1 , with 𝜎 > 0 ; i.e., 4(1/3) 𝜍 = 1 or, equivalently, 3 𝜍 = 4 , which, indeed, yields 𝜎 = 𝜎 𝐾𝐶 = log 4/ log 3 .",
+     "support": 0.5,
+     "mean_sim": 0.8188473865458373,
+     "score": 0.40942369327291867,
+     "found": "vector",
+     "citation": "(Lapidus, 2024, p. 480) [3f1348e3-ec97-5838-80f8-6b81da9122fc] page_index=479 confidence=0.95 source=metadata kind=person scheme=pdf_order evaluator_safe=yes",
+     "evaluator_safe": true,
+     "cite_status": "SAFE"
+    },
+    {
+     "node": "6b315eaa-4647-5d18-87e5-06e50b1d8a33",
+     "file": "[Graduate Studies in Mathematics, Volume 247 - Graduate Studies in Mathematics, Volume 247] An Invitation to Fractal Geometry_ Fractal Dimensions, Self-Similarity, and Fractal Curves 2.pdf",
+     "pdf_page": 183,
+     "document_id": "5c5b6113-853a-5b45-b059-628fc04152a1",
+     "content": "Definition 4.67 ( Similarity Dimension ) . Let 𝚽 be a self-similar system that satisfies the Open Set Condition with scaling ratios 𝐫 = (𝑟 1 , . . . , 𝑟𝑁) andattractor 𝐹𝚽 . Then, as in Subsection 1.3.4, the similarity dimension of 𝐹𝚽 , denoted 𝐷𝑆 , is the unique real solution of the Moran equation a",
+     "support": 0.5,
+     "mean_sim": 0.8106268852993103,
+     "score": 0.40531344264965513,
+     "found": "vector",
+     "citation": "(Lapidus, 2024, p. 183) [6b315eaa-4647-5d18-87e5-06e50b1d8a33] page_index=182 confidence=0.95 source=metadata kind=person scheme=pdf_order evaluator_safe=yes",
+     "evaluator_safe": true,
+     "cite_status": "SAFE"
+    }
+   ],
+   "counter": [
+    {
+     "node": "11db2740-4df8-55ff-8a61-b4f4affb4990",
+     "file": "[Graduate Studies in Mathematics, Volume 247 - Graduate Studies in Mathematics, Volume 247] An Invitation to Fractal Geometry_ Fractal Dimensions, Self-Similarity, and Fractal Curves 2.pdf",
+     "pdf_page": 339,
+     "document_id": "5c5b6113-853a-5b45-b059-628fc04152a1",
+     "content": "The Hausdorff dimension of a set 𝐴 is defined in terms of 𝛿 -covers of 𝐴 which, for a given 𝛿 > 0 , are countable collections of sets with diameter at most 𝛿 whose union contains 𝐴 (see Chapters 5-7). If we restrict the 𝛿 -covers to sets with diameter equal to 𝛿 , much of the difficulty inherent to ",
+     "support": 0.5,
+     "mean_sim": 0.8654678119879823,
+     "score": 0.43273390599399114
+    },
+    {
+     "node": "d8652a08-9df5-5401-bec0-1319d3c2ef26",
+     "file": "Fractal Functions Communication with Fractional Calculus{A. Gowrisankar_ T. M. C Priyanka_ Santo Banerjee}(2025){111113592}.pdf",
+     "pdf_page": 13,
+     "document_id": "f8422b7a-7adb-5fad-8ba9-37cbebbc12f3",
+     "content": "Hausdorff dimension of a given set . K involves taking the infimum over covers consisting of balls of radius less than or equal to a given. δ > 0, this procedure makes the explicit computation difficult. A slight simplification is obtained by considering only covers by the balls of radius equal to .",
+     "support": 0.5,
+     "mean_sim": 0.862570423598038,
+     "score": 0.431285211799019
+    },
+    {
+     "node": "484cb8e0-09da-5306-8905-8927bc96a4c9",
+     "file": "[Graduate Studies in Mathematics, Volume 247 - Graduate Studies in Mathematics, Volume 247] An Invitation to Fractal Geometry_ Fractal Dimensions, Self-Similarity, and Fractal Curves 2.pdf",
+     "pdf_page": 46,
+     "document_id": "5c5b6113-853a-5b45-b059-628fc04152a1",
+     "content": "Hausdorff dimension is not easily defined, but it is a very powerful mathematical tool. The definition and a thorough discussion of Hausdorff dimension can be found in Chapter 5; see, in particular, Definition 5.13 in Section 5.2. Preliminary versions of the box-counting (or box) and Minkowski dimen",
+     "support": 0.5,
+     "mean_sim": 0.8486424753801189,
+     "score": 0.42432123769005947
+    },
+    {
+     "node": "3496381a-f472-5bba-abc0-7b9392a5d7fe",
+     "file": "Heinz-Otto Peitgen, Hartmut Jürgens, Dietmar Saupe (auth.) - Chaos and Fractals_ New Frontiers of Science (2004, Springer) [10.1007_b97624].pdf",
+     "pdf_page": 224,
+     "document_id": "14a3cade-72c5-5681-bffa-6b5eab7e36cd",
+     "content": "We will restrict ourselves to a definition of the Hausdorff dimension for sets A which are imbedded in Euclidean space",
+     "support": 0.5,
+     "mean_sim": 0.8356215770347566,
+     "score": 0.4178107885173783
+    }
+   ]
+  }
+ ]
+}

@@ -14,7 +14,7 @@ practice_anchor: 'Move from inspiration to sketch to a defined costume constrain
 deck_url: /master-lectures/dance-cinema-fashion-costume-camera/
 series: dance-cinema-fashion
 series_part: 2
-references: [pfeiffer-2009, sill-2008, benjamin-1998, eckersall-2017, diaz-soloaga-2016]
+references: [pfeiffer-2009, sill-2008, benjamin-1998, eckersall-2017, diaz-soloaga-2016, afi-so-this-is-paris-1926, afi-whirl-of-life-1915]
 ---
 
 <!-- prettier-ignore-start -->
@@ -56,6 +56,7 @@ PROVENANCE_LINE: claim=ML-DCF.laban-inner-life; status=INSTRUCTOR-TRANSCRIPTION;
 PROVENANCE_LINE: claim=ML-DCF.laban-effort-factors; status=INSTRUCTOR-TRANSCRIPTION; source={quotations_bank.txt; Laban 1987, cap. I, p.28}; public="(Laban 1987, 28)"; evaluator_safe=n/a
 PROVENANCE_LINE: claim=ML-DCF.schlemmer-step; status=INSTRUCTOR-TRANSCRIPTION; source={quotations_bank.txt; Schlemmer, Escritos sobre arte, Paidós 1987, p.112}; public="(Schlemmer 1987, 112)"; evaluator_safe=n/a
 PROVENANCE_LINE: claim=ML-DCF.benjamin-dialogue; status=INSTRUCTOR-TRANSCRIPTION; source={sketchpad.xml; Benjamin 1998, 98–99}; public="(Benjamin 1998, 99)"; evaluator_safe=n/a; edition=Understanding Brecht (Verso 1998) to confirm against the book
+RESEARCH_HELD (web-checked; not promoted pending local Ahmes node + Chicago resolver verification): Green, Denise N. 2017, “The Best Known and Best Dressed Woman in America: Irene Castle and Silent Film Style,” DOI 10.1080/03612112.2017.1352160; Kristin Thompson, Herr Lubitsch Goes to Hollywood (Amsterdam University Press, 2005), 122–23, Library of Congress open PDF. Potential uses: Lucile/Irene Castle screen-fashion circulation; So This Is Paris Charleston montage and kaleidoscopic lens.
 OUT-OF-VAULT primary records linked, not cited: US Patent 518,347 (Fuller, 1894); Numeridanse / Maison de la Danse record of Admiring La Argentina (1986 recording); Commons file pages for every media item.
 S1–S15 of the research ledger remain outside the vault: no Duncan, Fuller, Schlemmer, Graham, butoh, abjection scholarship is page-verified yet.
 -->
@@ -129,6 +130,10 @@ Read one costume drawing with the [eight-step card]({{ '/lessons/en/master-lectu
 
 ## Masterclass · two ideas (40′)
 ### 4 · Costume makes a choreography
+
+The four silent-film cases in [Part 1]({{ '/lessons/en/master-lectures/dance-cinema-fashion-body-cloth/' | relative_url }}) also make costume authorship visible. In *The Whirl of Life*, the supplied Lucile costume credit invites a question: how does naming a couturière change what we notice about a dancer’s screen wardrobe? The film record also identifies the Castles’ dances and production details (<a href="https://catalog.afi.com/Film/16226-THE-WHIRL-OF-LIFE" target="_blank" rel="noopener">AFI Catalog</a>; [American Film Institute n.d.](#ref-afi-whirl-of-life-1915)). In *So This Is Paris*, the Charleston contest invites attention to how framing and editing shape the relation between dancing bodies and clothes. The film record confirms the production and dance subject (<a href="https://catalog.afi.com/Film/12247-SO-THIS-IS-PARIS" target="_blank" rel="noopener">AFI Catalog</a>; [American Film Institute n.d.](#ref-afi-so-this-is-paris-1926)).
+
+The credits also set limits on attribution. Lucile is specifically credited for costumes on *The Whirl of Life*; the records consulted here do not establish costume designers for the other three films. Do not infer a designer from a visible garment or costume a performer appears to wear.
 
 Oskar Schlemmer's *Triadic Ballet* built **rigid, geometric figures** that decide how the body can step and turn.
 

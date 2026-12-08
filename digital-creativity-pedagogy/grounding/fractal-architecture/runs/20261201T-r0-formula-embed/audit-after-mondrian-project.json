@@ -1,0 +1,67 @@
+{
+  "project": {
+    "slug": "mondrian-project",
+    "library": "scholar"
+  },
+  "garbled_embedded_nodes": [],
+  "ineligible_garbled_nodes": [],
+  "near_duplicate_nodes": [],
+  "near_duplicate_config": {
+    "cosine_similarity": 0.99,
+    "minimum_neighbours": 50,
+    "sample_limit": 500
+  },
+  "unembedded_runs": [],
+  "dead_tuples": [
+    {
+      "table_name": "anchor_geographic",
+      "live_tuples": 0,
+      "dead_tuples": 0
+    },
+    {
+      "table_name": "anchor_semantic",
+      "live_tuples": 0,
+      "dead_tuples": 0
+    },
+    {
+      "table_name": "anchor_spatial",
+      "live_tuples": 0,
+      "dead_tuples": 0
+    },
+    {
+      "table_name": "document",
+      "live_tuples": 0,
+      "dead_tuples": 0
+    },
+    {
+      "table_name": "entity",
+      "live_tuples": 0,
+      "dead_tuples": 0
+    },
+    {
+      "table_name": "entity_mention",
+      "live_tuples": 0,
+      "dead_tuples": 0
+    },
+    {
+      "table_name": "fission_node",
+      "live_tuples": 0,
+      "dead_tuples": 0
+    },
+    {
+      "table_name": "layout_block",
+      "live_tuples": 0,
+      "dead_tuples": 0
+    },
+    {
+      "table_name": "node_embedding",
+      "live_tuples": 16,
+      "dead_tuples": 0
+    },
+    {
+      "table_name": "relation",
+      "live_tuples": 0,
+      "dead_tuples": 0
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "project": {
+    "slug": "profield-formula-driven-visual-systems",
+    "library": "scholar"
+  },
+  "garbled_embedded_nodes": [],
+  "ineligible_garbled_nodes": [
+    {
+      "node_id": "a1b90466-a8d8-5ac0-a16e-44a088876769",
+      "document_id": "abe96eda-344a-534c-8124-374caf717b37",
+      "page_index": 26
+    },
+    {
+      "node_id": "8a4916e0-75d8-596a-84b3-7e06013c06e8",
+      "document_id": "4b8adcd4-b5b3-5e7e-9464-7b99fc316e02",
+      "page_index": 11
+    },
+    {
+      "node_id": "8ebe619e-3d68-5303-a672-5af8415477ec",
+      "document_id": "f9b441d0-37d3-597b-82cc-8783eaa78049",
+      "page_index": 157
+    },
+    {
+      "node_id": "604aaea2-3b73-5ef9-88dd-334d99b81fec",
+      "document_id": "f9b441d0-37d3-597b-82cc-8783eaa78049",
+      "page_index": 175
+    },
+    {
+      "node_id": "35abda18-def1-52c8-9f02-0460a92e048a",
+      "document_id": "f9b441d0-37d3-597b-82cc-8783eaa78049",
+      "page_index": 199
+    },
+    {
+      "node_id": "954d15ec-7287-5e93-9655-c310b37552fc",
+      "document_id": "f9b441d0-37d3-597b-82cc-8783eaa78049",
+      "page_index": 213
+    },
+    {
+      "node_id": "bd1bfba0-4301-5071-8530-2d61504b28d2",
+      "document_id": "f9b441d0-37d3-597b-82cc-8783eaa78049",
+      "page_index": 213
+    },
+    {
+      "node_id": "6e9bf561-4aac-54d6-bcd7-ca342ac4b1c7",
+      "document_id": "f9b441d0-37d3-597b-82cc-8783eaa78049",
+      "page_index": 237
+    }
+  ],
+  "near_duplicate_nodes": [],
+  "near_duplicate_config": {
+    "cosine_similarity": 0.99,
+    "minimum_neighbours": 50,
+    "sample_limit": 500
+  },
+  "unembedded_runs": [],
+  "dead_tuples": [
+    {
+      "table_name": "anchor_geographic",
+      "live_tuples": 0,
+      "dead_tuples": 0
+    },
+    {
+      "table_name": "anchor_semantic",
+      "live_tuples": 0,
+      "dead_tuples": 0
+    },
+    {
+      "table_name": "anchor_spatial",
+      "live_tuples": 0,
+      "dead_tuples": 0
+    },
+    {
+      "table_name": "document",
+      "live_tuples": 0,
+      "dead_tuples": 2
+    },
+    {
+      "table_name": "entity",
+      "live_tuples": 0,
+      "dead_tuples": 0
+    },
+    {
+      "table_name": "entity_mention",
+      "live_tuples": 0,
+      "dead_tuples": 0
+    },
+    {
+      "table_name": "fission_node",
+      "live_tuples": 0,
+      "dead_tuples": 0
+    },
+    {
+      "table_name": "layout_block",
+      "live_tuples": 0,
+      "dead_tuples": 0
+    },
+    {
+      "table_name": "node_embedding",
+      "live_tuples": 6134,
+      "dead_tuples": 0
+    },
+    {
+      "table_name": "relation",
+      "live_tuples": 0,
+      "dead_tuples": 0
+    }
+  ]
+}

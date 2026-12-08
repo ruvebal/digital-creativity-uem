@@ -1,0 +1,4 @@
+{"slug": "mondrian-project", "k": 10, "terms_scope": "all",
+ "questions": [{"id": "BC", "decision": "R0 gate: a Bountis formula node is reachable",
+   "phrasings": ["fractal dimension box counting log N(S)", "box-counting estimate of the fractal dimension of a painting"],
+   "terms": ["box"]}]}

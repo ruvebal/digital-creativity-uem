@@ -56,6 +56,8 @@ The course final theme is **Communicate and inspire: What is fashion for you?** 
 
 ## What a curatorial proposal is (four layers)
 
+For examples of curatorial choices in practice, explore [Curating Fashion: Nine Exhibitions, Nine Ways of Seeing]({{ '/lessons/en/master-lectures/curating-fashion-exhibitions/' | relative_url }}).
+
 Write one designed document (or navigable package) in which **at least four layers** work together:
 
 | Layer | What it carries | Not the same as |

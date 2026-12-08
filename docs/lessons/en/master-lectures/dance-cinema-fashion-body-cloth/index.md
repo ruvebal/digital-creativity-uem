@@ -14,7 +14,7 @@ practice_anchor: 'Film a garment in slow motion and light; turn a burst into one
 deck_url: /master-lectures/dance-cinema-fashion-body-cloth/
 series: dance-cinema-fashion
 series_part: 1
-references: [shinkle-2008, laban-1987, kandinsky-2012, schlemmer-1987]
+references: [shinkle-2008, laban-1987, kandinsky-2012, schlemmer-1987, afi-tillies-1914, afi-whirl-of-life-1915, afi-so-this-is-paris-1926, afi-twinkletoes-1926]
 ---
 
 <!-- prettier-ignore-start -->
@@ -55,6 +55,7 @@ PROVENANCE_LINE: claim=ML-DCF.laban-inner-life; status=INSTRUCTOR-TRANSCRIPTION;
 PROVENANCE_LINE: claim=ML-DCF.laban-effort-factors; status=INSTRUCTOR-TRANSCRIPTION; source={quotations_bank.txt; Laban 1987, cap. I, p.28}; public="(Laban 1987, 28)"; evaluator_safe=n/a
 PROVENANCE_LINE: claim=ML-DCF.schlemmer-step; status=INSTRUCTOR-TRANSCRIPTION; source={quotations_bank.txt; Schlemmer, Escritos sobre arte, Paidós 1987, p.112}; public="(Schlemmer 1987, 112)"; evaluator_safe=n/a
 PROVENANCE_LINE: claim=ML-DCF.benjamin-dialogue; status=INSTRUCTOR-TRANSCRIPTION; source={sketchpad.xml; Benjamin 1998, 98–99}; public="(Benjamin 1998, 99)"; evaluator_safe=n/a; edition=Understanding Brecht (Verso 1998) to confirm against the book
+RESEARCH_HELD (web-checked; not promoted pending local Ahmes node + Chicago resolver verification): Green, Denise N. 2017, “The Best Known and Best Dressed Woman in America: Irene Castle and Silent Film Style,” DOI 10.1080/03612112.2017.1352160; Kristin Thompson, Herr Lubitsch Goes to Hollywood (Amsterdam University Press, 2005), 122–23, Library of Congress open PDF. Potential uses: Lucile/Irene Castle screen-fashion circulation; So This Is Paris Charleston montage and kaleidoscopic lens.
 OUT-OF-VAULT primary records linked, not cited: US Patent 518,347 (Fuller, 1894); Numeridanse / Maison de la Danse record of Admiring La Argentina (1986 recording); Commons file pages for every media item.
 S1–S15 of the research ledger remain outside the vault: no Duncan, Fuller, Schlemmer, Graham, butoh, abjection scholarship is page-verified yet.
 -->
@@ -73,6 +74,8 @@ S1–S15 of the research ledger remain outside the vault: no Duncan, Fuller, Sch
 .dcf-prompt code { white-space: normal; }
 .dcf-watch { border: 1px dashed currentColor; border-radius: 6px; padding: .7rem 1rem; margin: 1rem 0; }
 .dcf-guard { border-radius: 6px; padding: .8rem 1rem; margin: 1rem 0; background: rgba(180,68,44,.10); }
+.dcf-embed { width: 100%; aspect-ratio: 16 / 9; margin: 1.25rem auto; background: #050505; border-radius: 6px; overflow: hidden; }
+.dcf-embed iframe { display: block; width: 100%; height: 100%; border: 0; }
 </style>
 
 {% include lesson-semantic-graphic.html %}
@@ -125,6 +128,36 @@ Before the clips, read one still with the [eight-step card]({{ '/lessons/en/mast
 
 ---
 
+## Screen dances · four silent-film records
+
+These records extend the movement archive from early trick films to dance as popular performance and screen spectacle. They are useful for comparing how a body moves, how a film makes that movement legible, and what its setting asks viewers to believe.
+
+- ***Tillie’s Punctured Romance*** (Keystone Film Company, 1914), directed by Mack Sennett (1880–1960). Silent black-and-white feature; 35mm film transferred to digital video. The <a href="https://catalog.afi.com/Film/18200-TILLIES-PUNCTUREDROMANCE" target="_blank" rel="noopener">AFI Catalog record</a> [(American Film Institute n.d.)](#ref-afi-tillies-1914) describes it as a six-reel comedy and notes that Marie Dressler’s performance and Charles Chaplin’s feature debut helped make it a landmark. Read its comic physicality as performance, not as evidence of ordinary movement.
+- ***The Whirl of Life*** (Cort Film Corp., 1915), directed by Oliver D. Bailey (1875–1932); costumes by Lucile, Lady Duff Gordon (Lucy Christiana Sutherland, 1863–1935). Silent 35mm film transferred to digital video. The <a href="https://catalog.afi.com/Film/16226-THE-WHIRL-OF-LIFE" target="_blank" rel="noopener">AFI Catalog</a> [(American Film Institute n.d.)](#ref-afi-whirl-of-life-1915) identifies the Castles’ dances as including the fox trot, hesitation, one-step, pigeon walk and maxixe.
+- ***So This Is Paris*** (Warner Bros. Pictures, Inc., 1926), directed by Ernst Lubitsch (1892–1947). Silent black-and-white feature; 35mm film transferred to digital video. Its Charleston contest invites a close look at how framing and editing shape the dance for spectators; the <a href="https://catalog.afi.com/Film/12247-SO-THIS-IS-PARIS" target="_blank" rel="noopener">AFI Catalog</a> [(American Film Institute n.d.)](#ref-afi-so-this-is-paris-1926) confirms the production record and identifies the Charleston as a subject.
+- ***Twinkletoes*** (John McCormick Productions, 1926), directed by Charles Brabin (1883–1957). Silent 35mm film transferred to digital video. The <a href="https://catalog.afi.com/Film/12893-TWINKLETOES" target="_blank" rel="noopener">AFI Catalog</a> [(American Film Institute n.d.)](#ref-afi-twinkletoes-1926) records Colleen Moore’s music-hall dance and the film’s Limehouse setting. Ask how the film constructs its Chinese-character setting through a San Francisco Chinatown research analogue; this is a production choice to interrogate, not transparent evidence about London’s Chinese communities.
+
+The production facts above are source-checked; the movement and framing questions are interpretive prompts. Compare a held pose, a travelling step and a cut: what does each let the dancer’s costume do?
+
+<div class="dcf-grid dcf-grid--2" markdown="0">
+<figure class="dcf-media" markdown="0">
+<div class="dcf-embed"><iframe src="https://www.youtube-nocookie.com/embed/kFpQV2WXfSM" title="Tillie's Punctured Romance (1914), full film, Charlie Chaplin Films" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<figcaption><em>Tillie’s Punctured Romance</em> · full film, uploaded by Charlie Chaplin Films. Silent film; no verified caption track. Text alternative: the preceding record and <a href="https://catalog.afi.com/Film/18200-TILLIES-PUNCTUREDROMANCE" target="_blank" rel="noopener">AFI synopsis</a>. <a href="https://www.youtube.com/watch?v=kFpQV2WXfSM" target="_blank" rel="noopener">Open on YouTube</a>.</figcaption>
+</figure>
+<figure class="dcf-media" markdown="0">
+<div class="dcf-embed"><iframe src="https://www.youtube-nocookie.com/embed/QuuCtN6obL0" title="The Whirl of Life (1915), Vernon and Irene Castle" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<figcaption><em>The Whirl of Life</em> · YouTube copy uploaded by The Drive In Movie History. Silent film; no verified caption track. Text alternative: the preceding record and <a href="https://catalog.afi.com/Film/16226-THE-WHIRL-OF-LIFE" target="_blank" rel="noopener">AFI synopsis</a>. <a href="https://www.youtube.com/watch?v=QuuCtN6obL0" target="_blank" rel="noopener">Open on YouTube</a>.</figcaption>
+</figure>
+<figure class="dcf-media" markdown="0">
+<div class="dcf-embed"><iframe src="https://www.youtube-nocookie.com/embed/YZzNGccE1zY" title="So This Is Paris (1926), full film" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<figcaption><em>So This Is Paris</em> · full silent film. Text alternative: the preceding record and <a href="https://catalog.afi.com/Film/12247-SO-THIS-IS-PARIS" target="_blank" rel="noopener">AFI synopsis</a>; this upload has no verified caption track. <a href="https://www.youtube.com/watch?v=YZzNGccE1zY" target="_blank" rel="noopener">Open on YouTube</a>.</figcaption>
+</figure>
+<figure class="dcf-media" markdown="0">
+<div class="dcf-embed"><iframe src="https://www.youtube-nocookie.com/embed/QOn5yO754q4" title="Twinkletoes (1926), full film starring Colleen Moore" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<figcaption><em>Twinkletoes</em> · full silent film, uploaded by I Demand Complete Silents. No verified caption track. Text alternative: the preceding record and <a href="https://catalog.afi.com/Film/12893-TWINKLETOES" target="_blank" rel="noopener">AFI synopsis</a>. <a href="https://www.youtube.com/watch?v=QOn5yO754q4" target="_blank" rel="noopener">Open on YouTube</a>.</figcaption>
+</figure>
+</div>
+
 ## Masterclass · three ideas (40′)
 ### 1 · The moving, dressed body
 
@@ -163,7 +196,7 @@ Duncan's “Greek” tunic and Fortuny's pleated column both borrow an idea of a
 
 ### 2 · Cloth that flies
 
-Some costumes follow the body; others become the dance. Loïe Fuller patented a “garment for dancers” in 1894: a wide skirt hung from the head, with light wands of aluminium or bamboo that let the dancer throw the cloth into waves and wings — open the [patent itself](https://patents.google.com/patent/US518347A/en){:target="_blank" rel="noopener"} as a primary record.
+Some costumes follow the body; others become the dance. Loïe Fuller patented a “garment for dancers” in 1894: a wide skirt hung from the head, with light wands of aluminium or bamboo that let the dancer throw the cloth into waves and wings — open the <a href="https://patents.google.com/patent/US518347A/en" target="_blank" rel="noopener">patent itself</a>{:target="_blank" rel="noopener"} as a primary record.
 
 <figure class="dcf-media" style="max-width: 520px" markdown="0">
 <img src="{{ '/assets/images/master-lectures/dance-cinema-fashion/fuller-patent-1894.png' | relative_url }}" alt="Patent drawing, black line on white: Fig. 1 a wide bell-shaped skirt hung from a head crown; Figs. 2 and 3 two light wands, one straight and one hooked; Fig. 4 a dancer holding the wands inside spiralling waves of cloth. Header: M. L. Fuller, Garment for Dancers, No. 518,347, patented Apr. 17, 1894." loading="lazy" decoding="async" style="background:#fff">
@@ -266,7 +299,7 @@ Watch **what the cloth does after the body moves**, and treat every old film as 
 
 ## Media credits
 
-All films and images are public domain or openly licensed; each caption names the creator, licence and source page. Films are hosted as silent, re-encoded copies of the public-domain originals. Diagrams are course-made (CC BY-NC-SA 4.0).
+The four film players load from YouTube; each caption names its uploader and links to the video and AFI record. Diagrams are course-made (CC BY-NC-SA 4.0).
 
 ## References
 

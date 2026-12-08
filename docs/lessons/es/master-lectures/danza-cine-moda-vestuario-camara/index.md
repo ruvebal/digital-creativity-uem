@@ -14,7 +14,7 @@ practice_anchor: 'Construir un vestuario de restricción y grabarlo; grabar una 
 deck_url: /master-lectures/dance-cinema-fashion-costume-camera/
 series: dance-cinema-fashion
 series_part: 2
-references: [pfeiffer-2009, sill-2008, benjamin-1998, eckersall-2017, diaz-soloaga-2016]
+references: [pfeiffer-2009, sill-2008, benjamin-1998, eckersall-2017, diaz-soloaga-2016, afi-so-this-is-paris-1926, afi-whirl-of-life-1915]
 ---
 
 <!-- prettier-ignore-start -->
@@ -101,6 +101,10 @@ Lee un dibujo de vestuario con la [tarjeta de ocho pasos]({{ '/lessons/en/master
 ## Masterclass · dos ideas (40′)
 
 ### 4 · El vestuario hace la coreografía
+
+Los cuatro casos de cine mudo de la [parte 1]({{ '/lessons/es/master-lectures/danza-cine-moda-cuerpo-tela/' | relative_url }}) también hacen visible la autoría del vestuario. En *The Whirl of Life*, el crédito de vestuario a Lucile invita a preguntar: ¿cómo cambia nuestra lectura del vestuario de una bailarina cuando se nombra a una modista? El registro de la película identifica los bailes de los Castle y otros datos de producción (<a href="https://catalog.afi.com/Film/16226-THE-WHIRL-OF-LIFE" target="_blank" rel="noopener">AFI Catalog</a>; [American Film Institute n.d.](#ref-afi-whirl-of-life-1915)). En *So This Is Paris*, el concurso de charlestón invita a observar cómo el encuadre y el montaje dan forma a la relación entre los cuerpos que bailan y sus prendas. El registro confirma la producción y el tema de baile (<a href="https://catalog.afi.com/Film/12247-SO-THIS-IS-PARIS" target="_blank" rel="noopener">AFI Catalog</a>; [American Film Institute n.d.](#ref-afi-so-this-is-paris-1926)).
+
+Los créditos también ponen límites a la atribución. Lucile figura específicamente por el vestuario de *The Whirl of Life*; los registros consultados aquí no identifican diseñadores de vestuario para las otras tres películas. No deduzcas quién diseñó una prenda solo por verla en pantalla.
 
 El *Ballet triádico* de Oskar Schlemmer construyó **figuras rígidas y geométricas** que deciden cómo puede pisar y girar el cuerpo.
 

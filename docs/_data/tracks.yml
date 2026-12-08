@@ -285,6 +285,14 @@
       deck_path: 'tracks/en/uem/2627-ml/fashion-image-analysis/'
       deck_permalink: '/master-lectures/fashion-image-analysis/'
       lesson_path: 'lessons/en/master-lectures/fashion-image-analysis/'
+    - title: 'Master Lecture · Curating fashion: nine exhibitions'
+      slug: 'curating-fashion-exhibitions'
+      unit_id: ML-CFE
+      special: true
+      lang: en
+      deck_path: 'tracks/en/uem/2627-ml/curating-fashion-exhibitions/'
+      deck_permalink: '/master-lectures/curating-fashion-exhibitions/'
+      lesson_path: 'lessons/en/master-lectures/curating-fashion-exhibitions/'
     - title: 'Master Lecture · Seeing volume'
       slug: 'volume-depth-perception'
       unit_id: ML-VD-A

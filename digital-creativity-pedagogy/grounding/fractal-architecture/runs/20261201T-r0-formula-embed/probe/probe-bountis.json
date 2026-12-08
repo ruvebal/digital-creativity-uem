@@ -1,0 +1,129 @@
+{
+ "spec": {
+  "slug": "mondrian-project",
+  "k": 10,
+  "terms_scope": "all",
+  "questions": [
+   {
+    "id": "BC",
+    "decision": "R0 gate: a Bountis formula node is reachable",
+    "phrasings": [
+     "fractal dimension box counting log N(S)",
+     "box-counting estimate of the fractal dimension of a painting"
+    ],
+    "terms": [
+     "box"
+    ]
+   }
+  ]
+ },
+ "results": [
+  {
+   "id": "BC",
+   "decision": "R0 gate: a Bountis formula node is reachable",
+   "pro": [
+    {
+     "node": "21f1dcc1-4cba-5512-bc55-ff46878ece55",
+     "file": "[International Journal of Arts and Technology vol. 10 iss. 1] Fractal analysis of tree paintings by Piet Mondrian (1872-1944){Bountis, Tassos_ Fokas, Athanassios S._ Psarakis, Emmanoui.pdf",
+     "pdf_page": 12,
+     "document_id": "1cc992e7-5538-5593-960a-109d57ea565e",
+     "content": "Algorithm 1 Computing the fractal dimension by using the box counting approach and linear regression",
+     "support": 1.0,
+     "mean_sim": 0.8340994715937999,
+     "score": 0.8340994715937999,
+     "found": "vector",
+     "citation": "(Bountis, 2017, p. 12) [21f1dcc1-4cba-5512-bc55-ff46878ece55] page_index=11 confidence=0.95 source=metadata kind=person scheme=pdf_order evaluator_safe=yes",
+     "evaluator_safe": true,
+     "cite_status": "SAFE"
+    },
+    {
+     "node": "80af2101-f447-5a40-952e-9ca2d0ec8497",
+     "file": "[International Journal of Arts and Technology vol. 10 iss. 1] Fractal analysis of tree paintings by Piet Mondrian (1872-1944){Bountis, Tassos_ Fokas, Athanassios S._ Psarakis, Emmanoui.pdf",
+     "pdf_page": 10,
+     "document_id": "1cc992e7-5538-5593-960a-109d57ea565e",
+     "content": "6 Estimation of the fractal dimension using box counting and linear regression",
+     "support": 1.0,
+     "mean_sim": 0.8312697783201191,
+     "score": 0.8312697783201191,
+     "found": "vector",
+     "citation": "(Bountis, 2017, p. 10) [80af2101-f447-5a40-952e-9ca2d0ec8497] page_index=9 confidence=0.95 source=metadata kind=person scheme=pdf_order evaluator_safe=yes",
+     "evaluator_safe": true,
+     "cite_status": "SAFE"
+    },
+    {
+     "node": "2458367c-7402-5b54-8e91-82e4b6b833f8",
+     "file": "[International Journal of Arts and Technology vol. 10 iss. 1] Fractal analysis of tree paintings by Piet Mondrian (1872-1944){Bountis, Tassos_ Fokas, Athanassios S._ Psarakis, Emmanoui.pdf",
+     "pdf_page": 3,
+     "document_id": "1cc992e7-5538-5593-960a-109d57ea565e",
+     "content": "In Section 4, we review some basic facts of fractal geometry and describe the standard approach for calculating fractal dimensions, which employ the box counting method also used earlier for Pollock's paintings. In Section 5, we present the results of a preliminary computation, based on a two-step '",
+     "support": 1.0,
+     "mean_sim": 0.7545953363395743,
+     "score": 0.7545953363395743,
+     "found": "vector",
+     "citation": "(Bountis, 2017, p. 3) [2458367c-7402-5b54-8e91-82e4b6b833f8] page_index=2 confidence=0.95 source=metadata kind=person scheme=pdf_order evaluator_safe=yes",
+     "evaluator_safe": true,
+     "cite_status": "SAFE"
+    },
+    {
+     "node": "e399132d-ce3d-567a-84c0-bade268163a3",
+     "file": "[International Journal of Arts and Technology vol. 10 iss. 1] Fractal analysis of tree paintings by Piet Mondrian (1872-1944){Bountis, Tassos_ Fokas, Athanassios S._ Psarakis, Emmanoui.pdf",
+     "pdf_page": 7,
+     "document_id": "1cc992e7-5538-5593-960a-109d57ea565e",
+     "content": "The fundamental property of a fractal object (or fractal for short), is that it is consists of parts of smaller and smaller magnitude, whose total contribution can be estimated by covering the object by an increasing number of 'boxes' of smaller and smaller size (Barnsley, 1993). If the object is em",
+     "support": 1.0,
+     "mean_sim": 0.7354454570600557,
+     "score": 0.7354454570600557,
+     "found": "vector",
+     "citation": "(Bountis, 2017, p. 7) [e399132d-ce3d-567a-84c0-bade268163a3] page_index=6 confidence=0.95 source=metadata kind=person scheme=pdf_order evaluator_safe=yes",
+     "evaluator_safe": true,
+     "cite_status": "SAFE"
+    },
+    {
+     "node": "90a7a4d5-1701-56d1-ae0f-537d70b282a0",
+     "file": "[International Journal of Arts and Technology vol. 10 iss. 1] Fractal analysis of tree paintings by Piet Mondrian (1872-1944){Bountis, Tassos_ Fokas, Athanassios S._ Psarakis, Emmanoui.pdf",
+     "pdf_page": 13,
+     "document_id": "1cc992e7-5538-5593-960a-109d57ea565e",
+     "content": "Table 2 The estimated fractal dimensions and y -intecepts, as well as related statistics obtained from the solution of the linear regression problem (13) for the paintings Red Tree and Farmhouse Tree",
+     "support": 1.0,
+     "mean_sim": 0.7209655926557768,
+     "score": 0.7209655926557768,
+     "found": "vector"
+    },
+    {
+     "node": "bcde9773-808c-5086-b6f7-399e2369ecff",
+     "file": "[International Journal of Arts and Technology vol. 10 iss. 1] Fractal analysis of tree paintings by Piet Mondrian (1872-1944){Bountis, Tassos_ Fokas, Athanassios S._ Psarakis, Emmanoui.pdf",
+     "pdf_page": 3,
+     "document_id": "1cc992e7-5538-5593-960a-109d57ea565e",
+     "content": "and lead to the estimation of their fractal dimension. We also describe various counterarguments expressed by a number of scientists regarding the reliability of the dimension calculations, and their use for determining the authenticity of a given painting. In Section 3, we discuss certain philosoph",
+     "support": 0.5,
+     "mean_sim": 0.8060886785069443,
+     "score": 0.40304433925347216,
+     "found": "vector"
+    },
+    {
+     "node": "c23aefde-c8dc-55a7-b7c4-b647adf7bc77",
+     "file": "[International Journal of Arts and Technology vol. 10 iss. 1] Fractal analysis of tree paintings by Piet Mondrian (1872-1944){Bountis, Tassos_ Fokas, Athanassios S._ Psarakis, Emmanoui.pdf",
+     "pdf_page": 12,
+     "document_id": "1cc992e7-5538-5593-960a-109d57ea565e",
+     "content": "The estimated fractal dimension ˆ D and the estimated y -intercept ˆ M for each one of the aforementioned paintings, as well as their 99 % confidence intervals are contained in the second and the third column respectively of Table 2. By taking into account that a confidence interval provides a measu",
+     "support": 0.5,
+     "mean_sim": 0.795565829467113,
+     "score": 0.3977829147335565,
+     "found": "vector"
+    },
+    {
+     "node": "06bd3f72-28ce-50cf-8cb6-fa9b3544d375",
+     "file": "[International Journal of Arts and Technology vol. 10 iss. 1] Fractal analysis of tree paintings by Piet Mondrian (1872-1944){Bountis, Tassos_ Fokas, Athanassios S._ Psarakis, Emmanoui.pdf",
+     "pdf_page": 2,
+     "document_id": "1cc992e7-5538-5593-960a-109d57ea565e",
+     "content": "In the present paper we argue that the Dutch artist Piet Mondrian, at least with regard to two of his well-known tree paintings, has created fractal patterns that can be characterised by a specific non-integer dimension. In order to compute this dimension we will first examine two paintings of Mondr",
+     "support": 0.5,
+     "mean_sim": 0.7938134342460463,
+     "score": 0.39690671712302317,
+     "found": "vector"
+    }
+   ],
+   "counter": []
+  }
+ ]
+}

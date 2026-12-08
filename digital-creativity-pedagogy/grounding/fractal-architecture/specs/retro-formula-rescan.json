@@ -1,0 +1,53 @@
+{
+  "title": "Fractal-architect retro R1: rescan packing construction, stochastic growth and dimension",
+  "slug": "profield-formula-driven-visual-systems",
+  "k": 10,
+  "terms_scope": "all",
+  "questions": [
+    {
+      "id": "R1-PACK",
+      "decision": "Is there a page-readable packing construction (Apollonian gasket, Descartes circle theorem, inversion) to ground a packing grammar family?",
+      "phrasings": [
+        "Apollonian gasket construction by repeatedly inscribing tangent circles in the gaps",
+        "Descartes circle theorem relating the curvatures of four mutually tangent circles",
+        "circle inversion in a circle maps tangent circles to tangent circles, used to build circle packings",
+        "recursive circle packing algorithm that fills a region with tangent circles"
+      ],
+      "counter": [
+        "packing dimension and Hausdorff dimension theory without any explicit construction of the packing",
+        "sphere packing density in lattices unrelated to recursive circle filling"
+      ],
+      "terms": ["Apollonian", "Descartes", "circle packing", "inversion", "tangent circles", "curvature"]
+    },
+    {
+      "id": "R1-GROW",
+      "decision": "Is there a page-readable formula, or only a procedural description, for stochastic growth (DLA, random midpoint displacement, fractional Brownian motion)?",
+      "phrasings": [
+        "diffusion-limited aggregation: random walkers stick to a growing cluster",
+        "random midpoint displacement algorithm for generating fractal terrain or curves",
+        "fractional Brownian motion with Hurst exponent H and variance of increments proportional to time to the 2H",
+        "successive random additions and spectral synthesis of fractional Brownian motion"
+      ],
+      "counter": [
+        "ordinary Brownian motion with independent increments, no long-range correlation",
+        "deterministic iterated function system with no random choice"
+      ],
+      "terms": ["diffusion-limited", "DLA", "midpoint displacement", "fractional Brownian", "Hurst", "percolation", "random walk"]
+    },
+    {
+      "id": "R1-DIM",
+      "decision": "Which page-readable definitions give box-counting dimension and similarity dimension for the dimension estimator?",
+      "phrasings": [
+        "box-counting dimension D = lim log N(epsilon) / log(1/epsilon)",
+        "similarity dimension from the equation r1^D + r2^D + ... + rN^D = 1",
+        "self-similarity dimension D = log N / log(1/r) for N copies scaled by ratio r",
+        "estimating fractal dimension as the slope of log N(S) against log of box size"
+      ],
+      "counter": [
+        "Hausdorff dimension defined by covers with arbitrary diameters rather than a regular grid of boxes",
+        "topological dimension is always an integer"
+      ],
+      "terms": ["box-counting", "box counting", "similarity dimension", "box dimension", "capacity dimension", "Moran"]
+    }
+  ]
+}

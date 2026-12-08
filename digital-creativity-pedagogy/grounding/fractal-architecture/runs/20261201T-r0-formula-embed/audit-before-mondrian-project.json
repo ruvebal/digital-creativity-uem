@@ -1,0 +1,98 @@
+{
+  "project": {
+    "slug": "mondrian-project",
+    "library": "scholar"
+  },
+  "garbled_embedded_nodes": [],
+  "ineligible_garbled_nodes": [],
+  "near_duplicate_nodes": [],
+  "near_duplicate_config": {
+    "cosine_similarity": 0.99,
+    "minimum_neighbours": 50,
+    "sample_limit": 500
+  },
+  "unembedded_runs": [
+    {
+      "document_id": "1cc992e7-5538-5593-960a-109d57ea565e",
+      "title": "[International Journal of Arts and Technology vol. 10 iss. 1] Fractal analysis of tree paintings by Piet Mondrian (1872-1944){Bountis, Tassos_ Fokas, Athanassios S._ Psarakis, Emmanoui.pdf",
+      "page_index": 6,
+      "node_count": 1
+    },
+    {
+      "document_id": "1cc992e7-5538-5593-960a-109d57ea565e",
+      "title": "[International Journal of Arts and Technology vol. 10 iss. 1] Fractal analysis of tree paintings by Piet Mondrian (1872-1944){Bountis, Tassos_ Fokas, Athanassios S._ Psarakis, Emmanoui.pdf",
+      "page_index": 7,
+      "node_count": 3
+    },
+    {
+      "document_id": "1cc992e7-5538-5593-960a-109d57ea565e",
+      "title": "[International Journal of Arts and Technology vol. 10 iss. 1] Fractal analysis of tree paintings by Piet Mondrian (1872-1944){Bountis, Tassos_ Fokas, Athanassios S._ Psarakis, Emmanoui.pdf",
+      "page_index": 8,
+      "node_count": 3
+    },
+    {
+      "document_id": "1cc992e7-5538-5593-960a-109d57ea565e",
+      "title": "[International Journal of Arts and Technology vol. 10 iss. 1] Fractal analysis of tree paintings by Piet Mondrian (1872-1944){Bountis, Tassos_ Fokas, Athanassios S._ Psarakis, Emmanoui.pdf",
+      "page_index": 9,
+      "node_count": 3
+    },
+    {
+      "document_id": "1cc992e7-5538-5593-960a-109d57ea565e",
+      "title": "[International Journal of Arts and Technology vol. 10 iss. 1] Fractal analysis of tree paintings by Piet Mondrian (1872-1944){Bountis, Tassos_ Fokas, Athanassios S._ Psarakis, Emmanoui.pdf",
+      "page_index": 10,
+      "node_count": 6
+    }
+  ],
+  "dead_tuples": [
+    {
+      "table_name": "anchor_geographic",
+      "live_tuples": 0,
+      "dead_tuples": 0
+    },
+    {
+      "table_name": "anchor_semantic",
+      "live_tuples": 0,
+      "dead_tuples": 0
+    },
+    {
+      "table_name": "anchor_spatial",
+      "live_tuples": 0,
+      "dead_tuples": 0
+    },
+    {
+      "table_name": "document",
+      "live_tuples": 0,
+      "dead_tuples": 0
+    },
+    {
+      "table_name": "entity",
+      "live_tuples": 0,
+      "dead_tuples": 0
+    },
+    {
+      "table_name": "entity_mention",
+      "live_tuples": 0,
+      "dead_tuples": 0
+    },
+    {
+      "table_name": "fission_node",
+      "live_tuples": 0,
+      "dead_tuples": 0
+    },
+    {
+      "table_name": "layout_block",
+      "live_tuples": 0,
+      "dead_tuples": 0
+    },
+    {
+      "table_name": "node_embedding",
+      "live_tuples": 0,
+      "dead_tuples": 0
+    },
+    {
+      "table_name": "relation",
+      "live_tuples": 0,
+      "dead_tuples": 0
+    }
+  ]
+}

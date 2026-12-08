@@ -1,0 +1,23 @@
+:root { color-scheme: dark; --r-background-color: #100e14; --r-main-color: #fffaf1; --r-heading-color: #fffaf1; }
+html, body, .reveal, .reveal-viewport { margin: 0; background: #100e14 !important; color: #fffaf1 !important; font-family: system-ui, sans-serif; }
+.reveal { font-size: clamp(24px, 2.6vw, 40px); }
+.reveal .slides section { text-align: left; box-sizing: border-box; padding: 3rem 5%; color: #fffaf1 !important; background: #100e14 !important; }
+.reveal h1, .reveal h2 { color: #fffaf1; font-family: Georgia, serif; line-height: 1.08; letter-spacing: -.025em; margin: 0 0 .45em; }
+.reveal h1 { font-size: 2.6em; }
+.reveal h2 { font-size: 1.8em; }
+.reveal p { max-width: 24em; line-height: 1.35; }
+.reveal .eyebrow { color: #e3b2a0; text-transform: uppercase; font-size: .55em; letter-spacing: .14em; }
+.reveal .small { font-size: .58em; line-height: 1.45; }
+.reveal a, .deck-home { color: #ffe2af; }
+.deck-home { position: fixed; top: 1rem; left: 1.2rem; z-index: 20; font-size: 14px; }
+.reveal .slides section.film-background { background: rgba(15, 11, 18, .74) !important; border-radius: .45em; }
+.reveal .slides section h1, .reveal .slides section h2, .reveal .slides section p { color: #fffaf1 !important; }
+.reveal .slides section .eyebrow { color: #ffd1b8 !important; }
+.reveal .slides section a { color: #ffe2af !important; }
+.reveal .backgrounds, .reveal .background, .reveal .slide-background { background-color: #100e14 !important; }
+.reveal .slides section.video-case { background: rgba(18, 14, 21, .74) !important; border-radius: .45em; }
+.reveal .slides section .spotify-player { display: block; max-width: 660px; margin-top: 1rem; }
+.reveal .slide-background:has(iframe) iframe,
+.reveal .slide-background:has(img) img { filter: blur(9px) brightness(.42); transform: scale(1.08); }
+.reveal .slide-background .slide-background-content[style*="background-image"] { filter: blur(9px) brightness(.42); transform: scale(1.08); }
+@media (prefers-reduced-motion: reduce) { .reveal .slide-background:has(iframe) { display: none !important; } }
