@@ -50,7 +50,7 @@ This is a **transversal Master Lecture**. It starts from the **Enriched Collabor
 By the end of this session, you can:
 
 1. Distinguish three Desigual cases (*Barcelona’s B Side*, *Born to Disobey*, *Not a Doll*) without confusing notoriety and reputation.
-2. Formulate the cohort’s **collective hypothesis** and anchor it to at least one named student work.
+2. Formulate the cohort’s **collective hypothesis** and anchor it to at least one cohort contribution.
 3. Use a theoretical opening (Berger, Gill, McRobbie, Entwistle, or Barnard) to sharpen a question about the gaze, activism, or fashion language.
 4. Point out the tension between **brand message** and **reinterpretation** (community, media, platforms).
 
@@ -59,7 +59,7 @@ By the end of this session, you can:
 | Block | Minutes | What happens |
 | --- | ---: | --- |
 | Opening + campaign map | 8 | Deck; official films in lesson / blurred background in deck |
-| Four cohort contributions | 20 | Lorena → Nerea → Noa → *Not a Doll* |
+| Four cohort contributions | 20 | notoriety → cultural hijacking → algorithms → *Not a Doll* |
 | Five collective themes | 12 | Message control → activism |
 | Theoretical openings | 12 | Berger → Barnard |
 | Pair lab | 8 | Card: theme + theory + evidence |
@@ -75,9 +75,9 @@ The best contributions appear when the analysis **stops centering on the garment
 
 ## Campaign 1 · Desigual × Ottolinger — *Barcelona’s B Side*
 
-**Cohort voice:** Lorena Maya.
+**Cohort voice:** contribution on notoriety and reputation.
 
-Lorena identifies a fundamental issue: the difference between **generating conversation** and generating a **positive perception** of the brand. A campaign can achieve enormous notoriety and, at the same time, produce negative reputational effects.
+The contribution identifies a fundamental issue: the difference between **generating conversation** and generating a **positive perception** of the brand. A campaign can achieve enormous notoriety and, at the same time, produce negative reputational effects.
 
 **Emerging critical questions**
 
@@ -91,9 +91,9 @@ Lorena identifies a fundamental issue: the difference between **generating conve
 
 ## Campaign 2 · *Born to Disobey* — cultural hijacking
 
-**Cohort voice:** Nerea Morais.
+**Cohort voice:** contribution on cultural hijacking.
 
-Nerea introduces the concept of **cultural hijacking**: the campaign works because it appropriates an existing cultural conversation (AI, Elon Musk, trans identity, automation).
+The contribution introduces the concept of **cultural hijacking**: the campaign works because it appropriates an existing cultural conversation (AI, Elon Musk, trans identity, automation).
 
 **Critical question:** Does the brand create the debate or simply enter an already existing one?
 
@@ -103,7 +103,7 @@ Nerea introduces the concept of **cultural hijacking**: the campaign works becau
 
 ## Campaign 3 · *Born to Disobey* — algorithm and proposal
 
-**Cohort voice:** Noa Zuazo.
+**Cohort voice:** contribution on algorithms and proposals.
 
 Especially developed strategic contribution: Desigual uses algorithm-governed platforms to spread a message **against** algorithmic homogenization. Second contribution: the `#DisobeyYourFeed` proposal transforms critical analysis into a possible communication solution — from analyzing to **proposing**.
 
@@ -131,13 +131,13 @@ Appears in *Barcelona’s B Side*, *Not a Doll*, and *Born to Disobey*. Communit
 
 ### 2 · Culture has become the main medium of dissemination
 
-Traditionally: brand → advertising → consumer. Now: brand → **cultural conversation** → user (Nerea in *Born to Disobey*; Lorena in *Barcelona’s B Side*).
+Traditionally: brand → advertising → consumer. Now: brand → **cultural conversation** → user (in *Born to Disobey* and *Barcelona’s B Side*).
 
 **Question:** Do brands sell products or positions within cultural conversations?
 
 ### 3 · Community versus audience
 
-Noa: views, likes, and coverage **do not** imply community.
+Views, likes, and coverage **do not** imply community.
 
 **Question:** How does a campaign transform into a relationship?
 
@@ -192,13 +192,13 @@ Fashion as language: Desigual products communicate identity, belonging, cultural
 2. Write a critical question **that is not already** in the deck.
 3. Evidence: timecode in *Born to Disobey* or *Not a Doll*, **or** argued note on the **withdrawal** of *Barcelona’s B Side* (without scraping the withdrawn video).
 
-Submission in the portfolio index: two sentences + evidence + names.
+Submission in the portfolio index: two sentences + evidence + attribution to the campaign or theme.
 
 ## Quick Recovery
 
 1. What is the collective hypothesis in one sentence?
-2. Difference between notoriety / reputation in Lorena’s case.
-3. What is *cultural hijacking* according to Nerea?
+2. How do notoriety and reputation differ in *Barcelona’s B Side*?
+3. How does *cultural hijacking* work in *Born to Disobey*?
 4. What does `#DisobeyYourFeed` propose?
 5. Formulate Berger’s question about the gaze on Barcelona.
 
