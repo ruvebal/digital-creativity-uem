@@ -8,7 +8,7 @@ cd "$ROOT"
 
 A="$CASCADE/assessment"
 
-require_file "$A/question-bank.yml"
+require_file private/assessment/question-bank.yml
 require_file "$A/TRANSPOSITION-BRIEF.md"
 require_file "$A/DIVERGENCE-VS-PLAN-DE-TRABAJO.md"
 require_file "$A/APPROVAL.md"
@@ -31,7 +31,7 @@ present "brief ES otro lenguaje" "otro lenguaje" "$A/TRANSPOSITION-BRIEF.md"
 present "divergence table exists" "Divergence" "$A/DIVERGENCE-VS-PLAN-DE-TRABAJO.md"
 
 # Question bank rules (Ruby — matches CT EX10 shape)
-ruby - "$A/question-bank.yml" docs/_data/references.yml <<'RB' && pass "question bank rules" || fail "question bank rules"
+ruby - private/assessment/question-bank.yml docs/_data/references.yml <<'RB' && pass "question bank rules" || fail "question bank rules"
 require "yaml"
 bank = YAML.load_file(ARGV[0])
 qs = bank.is_a?(Hash) ? bank["questions"] : bank
@@ -65,7 +65,7 @@ RB
 # Optional retrieval slides: exactly one per bank unit that names a deck path.
 # Ruby YAML only — land regression runs on the integration worktree, which may
 # have no node_modules (js-yaml would fail there even when the cascade WT passes).
-ruby - "$A/question-bank.yml" <<'RB' && pass "retrieval slides (optional, consistent)" || fail "retrieval slides"
+ruby - private/assessment/question-bank.yml <<'RB' && pass "retrieval slides (optional, consistent)" || fail "retrieval slides"
 require "yaml"
 require "json"
 bank = YAML.load_file(ARGV[0])

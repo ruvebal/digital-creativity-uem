@@ -16,3 +16,7 @@ digital-creativity-pedagogy/**/pdfs/
 *.~lock.*
 # Cascade harness per-worktree lane marker
 .cascade-lane
+
+# Exam banks and exam forms: never commit (repo is public)
+private/assessment/
+private/exams/
