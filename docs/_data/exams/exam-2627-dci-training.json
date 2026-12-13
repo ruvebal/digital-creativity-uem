@@ -1,0 +1,466 @@
+{
+  "metadata": {
+    "title": "Digital Creativity I — training exam (2026-27)",
+    "course": "Digital Creativity I",
+    "duration_minutes": 90,
+    "total_points": 10,
+    "language": "en",
+    "date_created": "2026-12-13",
+    "author": "Rubén Vega Balbás, PhD",
+    "question_count": 15,
+    "published_as": "interactive-training",
+    "scoring_note": "Theory 3 pts (12 MC × 0.25) · Essays 7 pts (3 + 2 + 2)"
+  },
+  "categories": [
+    {
+      "id": "theory",
+      "name": "Theory (3 points)",
+      "description": "12 practice multiple-choice questions, 0.25 each (from the public practice set)"
+    },
+    {
+      "id": "essays",
+      "name": "Reflective essays (7 points)",
+      "description": "Learning, AI use, critical feedback"
+    }
+  ],
+  "questions": [
+    {
+      "id": "I1-01",
+      "category": "theory",
+      "type": "multichoice",
+      "name": "I1-01 · i-1-digital-images",
+      "points": 0.25,
+      "single": true,
+      "question": "<p>Shinkle maps fashion photography as a wide array of practices. Which list matches that page?</p>",
+      "answers": [
+        {
+          "text": "Editorial, advertising, beauty, portraiture, and documentary, among others.",
+          "fraction": 100,
+          "feedback": "Correct."
+        },
+        {
+          "text": "Only editorial and advertising.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "Only runway and e-commerce catalog shots.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "Only gallery prints and museum loans.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        }
+      ],
+      "generalfeedback": "<p>Source: Masterclass, \"1 · Field of practices\"</p>\n<p>Lesson: <a href=\"https://ruvebal.github.io/digital-creativity-uem/lessons/en/digital-creativity-i/i-1-digital-images/\">I.1 · Introduction to Digital Images</a></p>",
+      "lesson_ref": "https://ruvebal.github.io/digital-creativity-uem/lessons/en/digital-creativity-i/i-1-digital-images/",
+      "lesson_label": "I.1 · Introduction to Digital Images"
+    },
+    {
+      "id": "I2-08",
+      "category": "theory",
+      "type": "multichoice",
+      "name": "I2-08 · i-2-2d-drawing",
+      "points": 0.25,
+      "single": true,
+      "question": "<p>Rubin’s practitioner stance in this unit pushes against which literacy trap?</p>",
+      "answers": [
+        {
+          "text": "Treating handle fluency / tool worship as authorship or taste.",
+          "fraction": 100,
+          "feedback": "Correct."
+        },
+        {
+          "text": "Listening to references before drawing.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "Leaving construction marks visible.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "Naming export decisions.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        }
+      ],
+      "generalfeedback": "<p>Source: Analysis / field tension</p>\n<p>Lesson: <a href=\"https://ruvebal.github.io/digital-creativity-uem/lessons/en/digital-creativity-i/i-2-2d-drawing/\">I.2 · 2D Digital Technology: Drawing Tools</a></p>",
+      "lesson_ref": "https://ruvebal.github.io/digital-creativity-uem/lessons/en/digital-creativity-i/i-2-2d-drawing/",
+      "lesson_label": "I.2 · 2D Digital Technology: Drawing Tools"
+    },
+    {
+      "id": "I3-01",
+      "category": "theory",
+      "type": "multichoice",
+      "name": "I3-01 · i-3-color-bitmaps",
+      "points": 0.25,
+      "single": true,
+      "question": "<p>What is a bitmap image in this unit’s definition?</p>",
+      "answers": [
+        {
+          "text": "An infinite resolution vector path.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "A text-only HTML table.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "A fixed grid of colour values — mode, depth, and gamut also foreclose later options.",
+          "fraction": 100,
+          "feedback": "Correct."
+        },
+        {
+          "text": "A 3D mesh with UVs only.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        }
+      ],
+      "generalfeedback": "<p>Source: Masterclass claim / bitmap limits</p>\n<p>Lesson: <a href=\"https://ruvebal.github.io/digital-creativity-uem/lessons/en/digital-creativity-i/i-3-color-bitmaps/\">I.3 · Colour, Bitmap Images</a></p>",
+      "lesson_ref": "https://ruvebal.github.io/digital-creativity-uem/lessons/en/digital-creativity-i/i-3-color-bitmaps/",
+      "lesson_label": "I.3 · Colour, Bitmap Images"
+    },
+    {
+      "id": "I3-03",
+      "category": "theory",
+      "type": "multichoice",
+      "name": "I3-03 · i-3-color-bitmaps",
+      "points": 0.25,
+      "single": true,
+      "question": "<p>AlDahoul et al. (2025) warn that image-generation/classification systems can…</p>",
+      "answers": [
+        {
+          "text": "Reproduce intersectional gender and racial bias — not representationally neutral infrastructure.",
+          "fraction": 100,
+          "feedback": "Correct."
+        },
+        {
+          "text": "Guarantee fair fashion imagery automatically.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "Replace all human colour judgement.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "Only affect black-and-white scans.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        }
+      ],
+      "generalfeedback": "<p>Source: Critical perspective</p>\n<p>Lesson: <a href=\"https://ruvebal.github.io/digital-creativity-uem/lessons/en/digital-creativity-i/i-3-color-bitmaps/\">I.3 · Colour, Bitmap Images</a></p>",
+      "lesson_ref": "https://ruvebal.github.io/digital-creativity-uem/lessons/en/digital-creativity-i/i-3-color-bitmaps/",
+      "lesson_label": "I.3 · Colour, Bitmap Images"
+    },
+    {
+      "id": "I4-N01",
+      "category": "theory",
+      "type": "multichoice",
+      "name": "I4-N01 · i-4-effects",
+      "points": 0.25,
+      "single": true,
+      "question": "<p>Following Shinkle's field lens, which three questions does I.4 say you ask about an effect?</p>",
+      "answers": [
+        {
+          "text": "Which preset was used and in which app.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "Who made it, where it acts, and who reads it.",
+          "fraction": 100,
+          "feedback": "Correct."
+        },
+        {
+          "text": "How many layers it has and what file type.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "Which filter family it belongs to and its price.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        }
+      ],
+      "generalfeedback": "<p>Source: Analysis, \"Critical perspective\"</p>\n<p>Lesson: <a href=\"https://ruvebal.github.io/digital-creativity-uem/lessons/en/digital-creativity-i/i-4-effects/\">I.4 · Effects</a></p>",
+      "lesson_ref": "https://ruvebal.github.io/digital-creativity-uem/lessons/en/digital-creativity-i/i-4-effects/",
+      "lesson_label": "I.4 · Effects"
+    },
+    {
+      "id": "I4-N04",
+      "category": "theory",
+      "type": "multichoice",
+      "name": "I4-N04 · i-4-effects",
+      "points": 0.25,
+      "single": true,
+      "question": "<p>Why does I.4 link AlDahoul et al. (2025) to the lack of disclosure around heavily retouched or generated images?</p>",
+      "answers": [
+        {
+          "text": "Without disclosure, such images can make homogenising face and body codes look natural.",
+          "fraction": 100,
+          "feedback": "Correct."
+        },
+        {
+          "text": "Without disclosure, such images become illegal to publish on any platform.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "Without disclosure, such images lose resolution when they are shared.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "Without disclosure, such images can no longer be edited by their authors.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        }
+      ],
+      "generalfeedback": "<p>Source: Analysis, \"Critical perspective\"</p>\n<p>Lesson: <a href=\"https://ruvebal.github.io/digital-creativity-uem/lessons/en/digital-creativity-i/i-4-effects/\">I.4 · Effects</a></p>",
+      "lesson_ref": "https://ruvebal.github.io/digital-creativity-uem/lessons/en/digital-creativity-i/i-4-effects/",
+      "lesson_label": "I.4 · Effects"
+    },
+    {
+      "id": "I5-01",
+      "category": "theory",
+      "type": "multichoice",
+      "name": "I5-01 · i-5-three-dimensional-form",
+      "points": 0.25,
+      "single": true,
+      "question": "<p>Papahristou and Zolota Tatsi (2024, 5) report IHU teaching 3D virtual prototyping when?</p>",
+      "answers": [
+        {
+          "text": "In the third year, alongside 2D CAD patternmaking, after traditional patternmaking and basic construction.",
+          "fraction": 100,
+          "feedback": "Correct."
+        },
+        {
+          "text": "In week one before any 2D literacy.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "Only as a replacement for all physical making.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "Never alongside 2D courses.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        }
+      ],
+      "generalfeedback": "<p>Source: Masterclass / verified course-structure</p>\n<p>Lesson: <a href=\"https://ruvebal.github.io/digital-creativity-uem/lessons/en/digital-creativity-i/i-5-three-dimensional-form/\">I.5 · Fundamentals and Representation of Three-Dimensional Form</a></p>",
+      "lesson_ref": "https://ruvebal.github.io/digital-creativity-uem/lessons/en/digital-creativity-i/i-5-three-dimensional-form/",
+      "lesson_label": "I.5 · Fundamentals and Representation of Three-Dimensional Form"
+    },
+    {
+      "id": "I5-03",
+      "category": "theory",
+      "type": "multichoice",
+      "name": "I5-03 · i-5-three-dimensional-form",
+      "points": 0.25,
+      "single": true,
+      "question": "<p>AMFI’s progressive integration of 3D prototyping (Papahristou 2024, 3) moved from…</p>",
+      "answers": [
+        {
+          "text": "Only marketing PDFs with no form work.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "Deleting all 2D from year one.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "Initially the final prototyping phase, later extended toward the conceptual phase.",
+          "fraction": 100,
+          "feedback": "Correct."
+        },
+        {
+          "text": "Banishing physical muslins forever on day one.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        }
+      ],
+      "generalfeedback": "<p>Source: Masterclass / AMFI case</p>\n<p>Lesson: <a href=\"https://ruvebal.github.io/digital-creativity-uem/lessons/en/digital-creativity-i/i-5-three-dimensional-form/\">I.5 · Fundamentals and Representation of Three-Dimensional Form</a></p>",
+      "lesson_ref": "https://ruvebal.github.io/digital-creativity-uem/lessons/en/digital-creativity-i/i-5-three-dimensional-form/",
+      "lesson_label": "I.5 · Fundamentals and Representation of Three-Dimensional Form"
+    },
+    {
+      "id": "I6-03",
+      "category": "theory",
+      "type": "multichoice",
+      "name": "I6-03 · i-6-volume",
+      "points": 0.25,
+      "single": true,
+      "question": "<p>What does Coats (2026) support for this course — and what not?</p>",
+      "answers": [
+        {
+          "text": "Proves CLO is mandatory worldwide.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "Denies hybrid studios exist.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "Approves collecting student data without consent.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "Supports that a theorised hybrid volume module exists; does not generalise beyond that module/tool/cohort.",
+          "fraction": 100,
+          "feedback": "Correct."
+        }
+      ],
+      "generalfeedback": "<p>Source: What this supports</p>\n<p>Lesson: <a href=\"https://ruvebal.github.io/digital-creativity-uem/lessons/en/digital-creativity-i/i-6-volume/\">I.6 · Volume</a></p>",
+      "lesson_ref": "https://ruvebal.github.io/digital-creativity-uem/lessons/en/digital-creativity-i/i-6-volume/",
+      "lesson_label": "I.6 · Volume"
+    },
+    {
+      "id": "I6-01",
+      "category": "theory",
+      "type": "multichoice",
+      "name": "I6-01 · i-6-volume",
+      "points": 0.25,
+      "single": true,
+      "question": "<p>Coats (2026) frames “The Denim Project” hybrid studio within which learning model?</p>",
+      "answers": [
+        {
+          "text": "Pure lecture with no studio.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "A constructivist / experiential learning model (iterating across analogue and digital).",
+          "fraction": 100,
+          "feedback": "Correct."
+        },
+        {
+          "text": "Exam-only colour theory.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "VTON product shipping as the only lab.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        }
+      ],
+      "generalfeedback": "<p>Source: Masterclass claim</p>\n<p>Lesson: <a href=\"https://ruvebal.github.io/digital-creativity-uem/lessons/en/digital-creativity-i/i-6-volume/\">I.6 · Volume</a></p>",
+      "lesson_ref": "https://ruvebal.github.io/digital-creativity-uem/lessons/en/digital-creativity-i/i-6-volume/",
+      "lesson_label": "I.6 · Volume"
+    },
+    {
+      "id": "I7-05",
+      "category": "theory",
+      "type": "multichoice",
+      "name": "I7-05 · i-7-fashion-references",
+      "points": 0.25,
+      "single": true,
+      "question": "<p>Campinho (2025, 2) is used here as…</p>",
+      "answers": [
+        {
+          "text": "A licence to scrape any paywalled archive.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "Proof that search is always empowering.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "A representation-ethics anchor for search results — not a full mood-board teaching-sequence proof.",
+          "fraction": 100,
+          "feedback": "Correct."
+        },
+        {
+          "text": "A substitute for D2 cartel craft.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        }
+      ],
+      "generalfeedback": "<p>Source: Editorial / supports line</p>\n<p>Lesson: <a href=\"https://ruvebal.github.io/digital-creativity-uem/lessons/en/digital-creativity-i/i-7-fashion-references/\">I.7 · Compositional Sources and References in Fashion Design</a></p>",
+      "lesson_ref": "https://ruvebal.github.io/digital-creativity-uem/lessons/en/digital-creativity-i/i-7-fashion-references/",
+      "lesson_label": "I.7 · Compositional Sources and References in Fashion Design"
+    },
+    {
+      "id": "FIA-01",
+      "category": "theory",
+      "type": "multichoice",
+      "name": "FIA-01 · fashion-image-analysis",
+      "points": 0.25,
+      "single": true,
+      "question": "<p>Kandinsky’s teaching shorthand (2012, 9) treats point, line, and plane as…</p>",
+      "answers": [
+        {
+          "text": "A claim that every fashion image is pure geometry.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "A Photoshop preset pack.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        },
+        {
+          "text": "A looking order: point as smallest attention event, line as movement, plane as their relation.",
+          "fraction": 100,
+          "feedback": "Correct."
+        },
+        {
+          "text": "A grading formula for D5.",
+          "fraction": 0,
+          "feedback": "Not this one. Check the source and lesson below."
+        }
+      ],
+      "generalfeedback": "<p>Source: Morphological evidence</p>\n<p>Lesson: <a href=\"https://ruvebal.github.io/digital-creativity-uem/lessons/en/master-lectures/fashion-image-analysis/\">Master Lecture · Fashion image analysis</a></p>",
+      "lesson_ref": "https://ruvebal.github.io/digital-creativity-uem/lessons/en/master-lectures/fashion-image-analysis/",
+      "lesson_label": "Master Lecture · Fashion image analysis"
+    },
+    {
+      "id": "E1",
+      "category": "essays",
+      "type": "essay",
+      "name": "What you learned",
+      "points": 3,
+      "response_lines": 10,
+      "question": "<p><strong>What you learned (3 points).</strong> Choose <strong>two ideas from different units</strong> of Digital Creativity I that changed how you work. For each one: name the idea and the lesson or author it comes from; describe one specific moment in your own coursework (an exercise, a deliverable, a decision) where you used it; and say what you would now do differently because of it.</p>",
+      "generalfeedback": "<p>Guidance: name each idea and the lesson or author it comes from, then point to one moment in your own coursework where you used it. Generic summaries of the lessons score low.</p>"
+    },
+    {
+      "id": "E2",
+      "category": "essays",
+      "type": "essay",
+      "name": "How you used AI, and how to use it better",
+      "points": 2,
+      "response_lines": 8,
+      "question": "<p><strong>How you used AI (2 points).</strong> Describe how you used, or deliberately did not use, AI tools in this course. Give <strong>one concrete example where AI helped</strong> your work and <strong>one where it misled you or took over a decision that should have been yours</strong>. Then explain how you would use it better next time, and which part of the work must stay yours. Use the course's own disclosure practice (what changed, why, and what you refused to do) and its question of when an effect becomes manipulation.</p>",
+      "generalfeedback": "<p>Guidance: give two concrete examples from your own work (one where AI helped, one where it misled you or took over a decision), then say what you would change and what must stay yours. Using AI a lot, a little or not at all is not what is graded: the quality of your reflection is.</p>"
+    },
+    {
+      "id": "E3",
+      "category": "essays",
+      "type": "essay",
+      "name": "Critical feedback to improve the subject",
+      "points": 2,
+      "response_lines": 8,
+      "question": "<p><strong>Critical feedback to the professor (2 points).</strong> Help improve this subject for next year. Name <strong>one thing that worked</strong> and <strong>one that did not</strong> (a unit, exercise, tool, pace, assessment or the way the course was taught), and propose <strong>one concrete change</strong>. Justify each point with your own experience in the course. Honest criticism is expected and is not penalised.</p>",
+      "generalfeedback": "<p>Guidance: be specific (name the unit, exercise, tool or practice) and justify each point from your own experience. Honest criticism is expected and is never penalised.</p>"
+    }
+  ]
+}
