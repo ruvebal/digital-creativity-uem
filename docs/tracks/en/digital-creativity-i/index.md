@@ -26,7 +26,7 @@ Track forge status (developers only — not student-facing):
 
 **End-of-course review:** [Review: the main ideas]({{ '/tracks/dci/review-main-ideas/' | relative_url }}) — one slideshow through I.1–I.9 and the master lectures.
 
-**Exam preparation:** [Training exam]({{ '/exam/dci-training/' | relative_url }}) — same shape as the final (theory 3 points, three reflective essays 7 points), with study, mock-exam and review modes.
+**Exam preparation:** [Training exam]({{ '/exam/dci-training/' | relative_url }}) — Part I of the final (theory, 3 points), with study, mock-exam and review modes. Part II waits in the real exam.
 
 | Unit | Lesson | Master idea & rationale |
 | --- | --- | --- |
