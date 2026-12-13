@@ -2,8 +2,27 @@
 
 **Target implementation:** `/Users/ruvebal/src/profield`
 **Requesting repository:** `digital-creativity-uem`
-**Consumer:** the instructor-facing session prompts in `digital-creativity-pedagogy/forge/session-prompts/`
+**Upstream plan:** `/Users/ruvebal/src/profield/docs/DEV_PLAN/MEDIA-PROSPECTOR/` (phases MP0–MP5)
+**Consumers:** the instructor-facing session prompts in `digital-creativity-pedagogy/forge/session-prompts/`,
+the student decks (`STUDENT-SLIDESHOW-FORGE.mdc`), and lesson placeholders (`MEDIA-PLACEHOLDER-CONTRACT.md`)
 **Priority:** teaching-pack infrastructure, read-only discovery first
+
+## 0. Status (audited 2026-12-13)
+
+This began as a request; the tool now exists. Evidence held in this repository:
+
+| Evidence | Where |
+| --- | --- |
+| CLI `profield media-prospect` (`--course --unit --field --subfield --media-type --providers --max-results --no-llm`) | `IMAGE-ONTOLOGY-MEDIA-PROSPECTOR-REQUEST.md`, `dignity/start_research.py` |
+| Manifests `schema_version: media-manifest-v1`, `engine_version: 0.1.0`, plus a per-run `audit.jsonl` and `rejected.json` | `dignity/profield/images/media-prospector/I.1/dignity-0{1,2,3}/` |
+| Unit runs under `~/src/profield/runs/media-prospector/<UNIT>/<RUN>/manifest.json` | `MEDIA-SEARCH-RECEIPT-I.3-I.4-2026-09-22.md`, `DEV_PLAN/VOLUME-DEPTH-SERIES/PHASE-V3.md` |
+| Human-accepted MP5 packs | `docs/_data/media-packs/ml-vd-{a,b}-volume-depth.yml` |
+| Repo-side rights gate and deck binding | `scripts/rehydrate-student-media.mjs`, `scripts/lib/media-rules.mjs` (`npm run media:rehydrate`, run in `prebuild`) |
+
+What follows is the contract the implementation is held to. Where shipped
+behaviour and this contract differ, §10 lists the open gap. Do not treat this
+file as an install guide for Profield. The upstream DEV_PLAN is authoritative
+for how it is built; this file is authoritative for what this repository will accept.
 
 ## 1. Goal
 
@@ -46,6 +65,23 @@ official CONTENIDOS anchors; it does not replace them.
 | II.5 | portfolio publishing | case study, responsive IA, accessibility, authorship |
 | II.6 | fashion extended reality | AR layer, hologram-like display, trigger, audience response |
 
+The `field` and `subfield` values in this table are the canonical query keys
+(the I.1 dignity manifests use them verbatim). The `## Media prospector request` line in
+each session prompt is a free-text search hint written before this vocabulary
+settled. Its `field=` and `subfield=` wording differs (for example I.1 writes
+`fashion image studies`, I.3 writes `colour and bitmap imaging`). Map it to this
+table and pass the prompt wording only as `search_text`; never use it as the
+`field` key.
+
+**Units outside this table.** The query also accepts unit keys that sit outside
+the fifteen CONTENIDOS units. These do not change the taxonomy above:
+
+- `I.0`: the image-ontology masterclass; vocabulary and extra classifiers in
+  `IMAGE-ONTOLOGY-MEDIA-PROSPECTOR-REQUEST.md`.
+- `ML-*`: the master-lecture keys from `docs/_data/tracks.yml`, such as
+  `ML-VD-A` and `ML-VD-B`, which already have accepted packs. Each master
+  lecture states its own field/subfield in its DEV_PLAN phase.
+
 ## 3. Studio-semantics classifier
 
 Return one primary and up to two secondary labels from this enum:
@@ -65,6 +101,20 @@ Classification must include a short rationale tied to the requested subfield,
 for example: `process_demonstration because the clip exposes the analogue →
 digital handoff and the requested lesson is I.6 volume`. A visually attractive
 asset with no teachable observation is not an exemplar by default.
+
+The session prompts and `SESSION-PROMPT-FORGE.mdc` §C use informal labels.
+Normalise them to the enum before querying:
+
+| Prompt wording | Enum value |
+| --- | --- |
+| `historical context`, `genre exemplar` | `historical_context`, `exemplar` |
+| `process demonstration`, `technical demonstration`, `breakdown`, `process walkthrough`, `process comparison`, `demonstration` | `process_demonstration` |
+| `failure` | `counterexample` |
+| `archive object`, `reference` | `object` (add `historical_context` when dated) |
+| `research process` | `process_trace` |
+| `audience experience`, `interface graphic` | `audience_experience`, `interface_graphic` |
+
+A label not in this table is a forge error in the prompt, not a new enum value.
 
 ## 4. Licence classifier
 
@@ -94,17 +144,56 @@ The classifier must distinguish at least:
 - non-commercial or no-derivatives restrictions;
 - model/property/privacy rights;
 - permission to crop, subtitle, transcode, remix, or download;
-- expiry, regional, or collection-specific restrictions.
+- expiry, regional, or collection-specific restrictions;
+- **EU copyright term (life + 70).** This site is published from Spain.
+  "Public domain" on a US provider page (Commons, Internet Archive, LoC) is
+  not `conforming_public` here unless the author's death year places the
+  work outside the EU term, or the source states an EU-valid basis
+  (`PD-old-70`, `PD-EU`, CC0, PDM). A death year that leaves the EU term
+  running downgrades the record to `conditional`.
 
-## 5. Proposed result contract
+The repo-side gate enforces this regardless of the upstream class.
+`scripts/lib/media-rules.mjs` (`rightsVerdict`) accepts only `PD-old-70`,
+`PD-EU`, `CC0`, `PDM`, `CC-BY-3.0`, `CC-BY-4.0`, `CC-BY-SA-3.0`, and
+`CC-BY-SA-4.0`. It also requires author, canonical source URL,
+`eu_term_ok: true` with a death year or a stated reason, and no review tag in
+the title. Emit `spdx` (or an equivalent licence token) together with
+`author_death_year` and `eu_term_reason`, so the record can pass that gate
+without hand repair. `spdx: null` on a `conforming_public` record (as in the
+I.1 dignity manifests) cannot pass it.
+
+## 5. Result contract (`media-manifest-v1`)
 
 Return a versioned JSON manifest; do not write directly into the teaching repo.
-One record should resemble:
+The envelope as shipped:
 
 ```json
 {
-  "asset_id": "stable-provider-id",
+  "schema_version": "media-manifest-v1",
+  "manifest_id": "run or collection id",
+  "unit_id": "II.4",
+  "course": "CD II",
+  "field": "fashion video",
+  "subfield": "fashion film, storyboard, edit, export",
+  "query": {"media_type": "video", "semantics": [], "language": null,
+            "duration_max": null, "licence_actions": [], "slot": null,
+            "max_results": 8, "collection": null, "search_text": "free-text hint"},
+  "generated_at": "ISO-8601 UTC",
+  "engine_version": "0.1.0",
+  "assets": [],
+  "rejected": []
+}
+```
+
+Each run directory also carries `audit.jsonl` (one line per provider request:
+`ts`, `adapter`, `adapter_version`, `canonical_source_url`, `http_status`,
+`retrieval_date`) and `rejected.json`. One `assets[]` record:
+
+```json
+{
+  "asset_id": "provider:stable-id",
   "media_type": "video|image|graphic",
+  "media_slot_id": "II.4.video.consent-before-cuts or null",
   "unit_id": "II.4",
   "field": "fashion video",
   "subfield": "fashion film, storyboard, edit, export",
@@ -113,14 +202,17 @@ One record should resemble:
   "canonical_source_url": "https://canonical.example/item",
   "asset_url": "https://canonical.example/file-or-player",
   "creator": "Verified creator or organization",
-  "date": "2025 or null",
+  "date": "creation/publication date of the work, or null",
   "rights": {
     "class": "conforming_attribution",
     "spdx": "CC-BY-4.0",
     "source_statement": "Verbatim short rights statement",
     "retrieved_at": "2026-08-29",
-    "actions": {"embed": true, "download": true, "crop": true, "remix": true},
-    "credit_line": "Creator — title — source — licence"
+    "actions": {"embed": true, "download": true, "crop": true, "remix": true,
+                "subtitle": true, "transcode": true},
+    "credit_line": "Creator — title — source — licence",
+    "author_death_year": "integer or null",
+    "eu_term_reason": "short basis, or empty"
   },
   "accessibility": {
     "captions": true,
@@ -130,13 +222,22 @@ One record should resemble:
   },
   "provenance": {"adapter": "provider-name", "source_hash": "optional"},
   "confidence": {"semantic": 0.0, "rights": 0.0},
-  "review": {"status": "needs_human_review", "notes": []}
+  "review": {"status": "needs_human_review", "notes": [],
+             "accepted_at": null, "accepted_by": null}
 }
 ```
 
+`date` means the date of the work. A provider upload or revision timestamp is
+not a work date. The I.1 dignity manifests currently emit the Commons upload
+time here (§10). `author_death_year` and `eu_term_reason` are requested
+additions (§4); they are not yet in v1.
+
 `source_hash` is an integrity aid, not an Ahmes or curriculum identifier. Do
 not return local paths, private corpus IDs, or internal retrieval metadata to a
-student-facing build.
+student-facing build. Profield run IDs may sit in unpublished review data and
+in `docs/_data/media-packs/*.yml` (the `profield_run_id` field), but no layout,
+deck, or lesson may render them. `npm run verify:publication` blocks
+`profield/runs` paths in `_site`; it does not yet match bare run IDs.
 
 ## 6. Discovery and verification pipeline
 
@@ -153,13 +254,32 @@ student-facing build.
    missing.
 8. Rank first by rights confidence and semantic fit, then by technical quality.
 9. Mark every record `needs_human_review` until a teacher accepts the pack.
-10. Export the manifest for review; only an explicit repo-side acceptance step
-    may copy approved metadata into `docs/_data/` or a lesson.
+   Acceptance is recorded upstream in
+   `runs/media-prospector/review-state.json` (`status: accepted` plus
+   `assignments[]` of `project_id` and `unit_id`). Named collections
+   (`runs/media-prospector/collections/*.json`) are editorial snapshots, not
+   acceptance.
+10. Export the manifest for review. Only an explicit repo-side step may bring
+    approved metadata into this repository, and there are two routes:
+    - **Lesson/ML packs (MP5):** an accepted row is imported to
+      `docs/_data/media-packs/<pack>.yml` and matched by `media_slot_id`
+      (`MEDIA-PLACEHOLDER-CONTRACT.md` § Swap-in).
+    - **Student decks:** `npm run media:rehydrate` reads `review-state.json`
+      and `excellence/curation/autopilot-assets.json` (read-only). It binds only
+      the `asset_id` a slide names, runs the §4 rights gate, caches renditions
+      in `docs/assets/images/deck-media/`, and copies public-safe fields into
+      the deck's `content.json`. A slide whose asset fails falls back to a
+      diagram. It never ranks assets onto slides (PHASE-EX4).
 
 ## 7. Integration with these session prompts
 
-Each guide requests one video, 2–3 still images, and one explanatory graphic.
-The acceptance UI/CLI should let the instructor filter by:
+`SESSION-PROMPT-FORGE.mdc` §C defines the media brief as three cards per
+session: one video card, one still-image card (2–3 images), and one
+explanatory-graphic card. These map to the `media_role` values `video`,
+`still`, and `graphic` in `MEDIA-PLACEHOLDER-CONTRACT.md`. Each prompt's
+`## Media prospector request` line carries only the search hint (§2, §3); the
+card shape lives in the forge. The acceptance UI/CLI should let the instructor
+filter by:
 
 ```text
 unit_id + studio_semantics + licence.class + media_type + duration + language
@@ -189,19 +309,54 @@ DevIAC, node IDs, extraction paths, or resolver states.
 
 ## 9. Acceptance tests
 
-The implementation is ready for this repository when it can demonstrate:
+The implementation is ready for this repository when it can demonstrate each
+test below. A test passes only on a named artefact: a manifest, a fixture, or
+an upstream test ID. A narrative claim does not count. The status column says
+what this repository can see as of 2026-12-13. "Not evidenced here" means no
+artefact in this repository shows the test; it may pass upstream.
 
-1. a query for `II.4 / fashion video / process_demonstration` returning at least
-   one legal candidate and one rejected/uncertain candidate with reasons;
-2. a thumbnail-only result rejected before export;
-3. a CC BY image returning a complete credit line and crop permission;
-4. an embed-only video blocked from download/remix export;
-5. contradictory rights metadata downgraded to `reject_unknown`;
-6. an asset with no transcript/static fallback flagged for accessibility review;
-7. the same asset deduplicated across two unit queries;
-8. a manifest export containing no local paths, private corpus IDs, or student data;
-9. a human acceptance step required before repo integration;
-10. a reproducible provider audit record with retrieval date and adapter version.
+| # | Test | Pass condition | Status here |
+| --- | --- | --- | --- |
+| 1 | `II.4 / fashion video / process_demonstration` query | `assets[]` ≥ 1 with a `conforming_*` class **and** ≥ 1 record in `rejected[]` or `conditional`, each with a reason | Not evidenced here. No II.4 or video manifest in repo |
+| 2 | Thumbnail-only result | Lands in `rejected[]` with a reason; never in `assets[]` | Not evidenced here |
+| 3 | CC BY image | `rights.class = conforming_attribution`, `spdx` set, `credit_line` names creator, title, source and licence, `actions.crop = true` | **Failing**: the one `conforming_attribution` record in the I.1 dignity runs has `spdx: null` |
+| 4 | Embed-only video | `rights.class = embed_only`, `actions.download = false`, `actions.remix = false`; never cached into `docs/assets/` | Not evidenced here |
+| 5 | Contradictory rights metadata | Downgraded to `reject_unknown` with both statements preserved | Not evidenced upstream. The repo gate does catch one case: a death year that contradicts a PD claim (`media-rules.mjs`) |
+| 6 | No transcript / static fallback / alt text | `review.notes` names each missing field; status stays `needs_human_review` | Evidenced: I.1 dignity manifests (`accessibility: missing …` notes) |
+| 7 | Same asset in two unit queries | One `asset_id`, two unit assignments; no duplicate record | Repo side only: rehydrate deduplicates by `asset_id`. Upstream not evidenced |
+| 8 | Export hygiene | No local paths, private corpus IDs, or student data in any manifest; no run ID rendered in `_site` | Evidenced for the I.1 dignity manifests (no `/Users/` paths); `_site` check covers paths, not bare run IDs (§5) |
+| 9 | Human acceptance before integration | Nothing reaches `docs/` without `review-state.json` `accepted` + assignment, or `review.accepted_by` in an MP5 pack | Evidenced: `media-packs/ml-vd-*.yml` carry `accepted_by`/`accepted_at`; rehydrate refuses unaccepted IDs |
+| 10 | Reproducible audit | `audit.jsonl` per run with `retrieval_date` and `adapter_version` | Evidenced: I.1 dignity runs |
+| 11 | EU term | A US-"public domain" work whose author died fewer than 70 years ago is not `conforming_public` | Not upstream; enforced only by repo gate (§4) |
+| 12 | Work date | `date` is the work's date, not the provider upload time | **Failing**: most I.1 dignity records carry Commons upload timestamps |
 
-Please return the proposed schema/API and a small fixture manifest before wiring
-this into the public Jekyll build.
+The schema/fixture step requested in the first version is superseded by the
+shipped `media-manifest-v1` (§5). Further schema changes need a version bump
+(`media-manifest-v2`) so that `rehydrate-student-media.mjs` can branch on it.
+
+## 10. Open gaps (audit 2026-12-13)
+
+1. **Rights class without a licence token.** Every I.1 dignity record has
+   `spdx: null`, including the CC BY one. Such records cannot pass `rightsVerdict` (§4). Emit an SPDX-like token plus
+   `author_death_year` and `eu_term_reason`.
+2. **Work date.** In 18 of 21 I.1 dignity records, `date` holds the provider
+   upload timestamp (test 12).
+3. **Semantic rationale.** The I.1 dignity records have
+   `semantic_rationale: null` with `confidence.semantic: 0.1`. §3 requires a
+   rationale for every label; a null rationale should keep the record out of
+   any accepted pack.
+4. **Two integration routes.** MP5 YAML packs (`docs/_data/media-packs/`) are
+   not read by any layout or script today; decks bind through
+   `review-state.json` and `autopilot-assets.json`. `STUDENT-SLIDESHOW-FORGE.mdc`
+   still describes rank-driven assignment, which `rehydrate-student-media.mjs`
+   no longer does (PHASE-EX4). Reconcile that forge text separately.
+5. **Prompt vocabulary drift.** The session-prompt hints and the
+   `SESSION-PROMPT-FORGE.mdc` still-image labels differ from §2 and §3; the
+   alias table in §3 is the bridge until the prompts are re-forged.
+6. **Rehydrate scope.** `DECK_ROOTS` defaults to `2627-dci`, `2627-ml`,
+   `2627-nm`. CD II decks (`docs/tracks/en/uem/2627-dcii`) will not be
+   rehydrated unless `DECK_ROOTS` is set. That is harmless today, because the
+   only CD II deck is legacy and has no media, but it will matter once one is forged.
+7. **Coverage.** The repo has evidence of runs for I.1, I.3, I.4 and the
+   volume-depth master lectures only. There are no video runs, so the
+   embed-only and transcript paths (tests 1, 4) are untested.
