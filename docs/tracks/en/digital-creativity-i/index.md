@@ -24,6 +24,8 @@ Track forge status (developers only — not student-facing):
 
 **Start here for completion rules, studio evidence, calendar checks, and resubmission boundaries:** [How to Pass Creación Digital I]({{ '/tracks/dci/how-to-pass-this-track/' | relative_url }}).
 
+**End-of-course review:** [Review: the main ideas]({{ '/tracks/dci/review-main-ideas/' | relative_url }}) — one slideshow through I.1–I.9 and the master lectures.
+
 | Unit | Lesson | Master idea & rationale |
 | --- | --- | --- |
 | I.1 | [Introduction to Digital Images]({{ '/lessons/en/digital-creativity-i/i-1-digital-images/' | relative_url }}) · [slideshow]({{ '/tracks/dci/i-1-fashion-image/' | relative_url }}) | A fashion image is defined by practices, venues, and shared goals — not pixel format. Shinkle (2008) grounds the field-of-practices frame before any tool opens. |

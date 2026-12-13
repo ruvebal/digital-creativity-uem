@@ -1,0 +1,80 @@
+---
+layout: null
+---
+{
+ "title": "Review: the main ideas — Creación Digital I — UEM 2026-27",
+ "slides": [
+  {
+   "content": "<h1>Review: the main ideas</h1><h2>Creación Digital I · UEM 2026-27</h2><p><strong>Rubén Vega Balbás, PhD</strong></p><p><em>One pass through I.1–I.9 and the master lectures. Every point comes from a lesson on this site.</em></p>"
+  },
+  {
+   "content": "<div style=\"font-size:0.78em\"><h2>How to use this review</h2><ul><li>One slide per cluster of ideas. The <strong>lesson</strong> is the full text and the evidence.</li><li>Learn each idea as <strong>claim + reason + example from your own work</strong>.</li><li>Citations here are the ones the lessons already carry. Where a lesson says a source is still open, this deck makes no claim from it.</li><li>Tools change. The concepts and the questions travel.</li></ul></div>"
+  },
+  {
+   "content": "<div style=\"font-size:0.78em\"><h2>The course in one line</h2><p><strong>A digital fashion image is a decision with a field, a body, a source and a consequence, so you make it, explain it and disclose it.</strong></p><ol><li>I.1 image as system · I.2 drawing · I.3 colour and bitmaps · I.4 effects</li><li>I.5 form · I.6 volume</li><li>I.7 sources and references</li><li>I.8 animation · I.9 still life (synthesis)</li></ol><p>Threads: critical perspective, disclosure, process evidence.</p></div>"
+  },
+  {
+   "content": "<div style=\"font-size:0.78em\"><h2>I.1 · An image is a system, not a file</h2><ul><li><strong>Field of practices:</strong> editorial, advertising, beauty, portraiture, documentary, held together by a brief and a crowd of people (Shinkle 2008, 2).</li><li><strong>Not a file format:</strong> “JPEG” describes storage, not what the image does.</li><li><strong>Art and commerce:</strong> the boundary is shifting and highly permeable (Shinkle 2008, 2).</li><li><strong>Circulation:</strong> pixels stay, the venue changes the reading.</li><li><strong>Audit who counts:</strong> who is present and who is missing in your set.</li></ul></div>"
+  },
+  {
+   "content": "<div style=\"font-size:0.78em\"><h2>I.2 · Drawing externalises thinking</h2><ul><li><strong>Drawing as thinking:</strong> put the contour where others can argue with it, then revise before polish.</li><li><strong>Vector is relationship:</strong> anchor points, handles and fills, not a grid.</li><li><strong>Technique inside problems,</strong> not button drills.</li><li><strong>Croquis grammar</strong> (landmarks before contour) survives hand, raster and vector.</li><li><strong>Three alternatives</strong>, scored on novelty and fit, then a defended winner.</li><li>Imagination, creativity and fantasy are related but not the same (Hüppauf and Wulf 2009, 32).</li></ul></div>"
+  },
+  {
+   "content": "<div style=\"font-size:0.78em\"><h2>I.3 · Colour is a relation; bitmaps have limits</h2><ul><li>Colour is <strong>relational and perceptual</strong>: taught through interaction, contrast and context, not as fixed swatches.</li><li>A bitmap is a fixed grid of colour values; mode, bit depth and gamut decide what the image can later become.</li><li>Platforms carry time-bound colour and tone conventions (Roivainen 2025, 575). Compare them; do not copy them as defaults.</li><li><strong>Correction vs change:</strong> a disclosure question, not a technical one.</li><li>Ask who the default viewer is when a palette is called accurate or accessible.</li></ul></div>"
+  },
+  {
+   "content": "<div style=\"font-size:0.78em\"><h2>I.4 · Effects</h2><ul><li>Name the operation <strong>families</strong> before any menu: filtering, enhancement, colour transformation, correction.</li><li>An effect always has a <strong>before</strong>. Keep it; write one line on what changed.</li><li><strong>Effect vs manipulation:</strong> disclosed stylisation vs undisclosed deception. The line can move with context (editorial vs advertising); state your group’s working line.</li><li>Generative fills are input to judgement, not a substitute for naming what changed.</li></ul></div>"
+  },
+  {
+   "content": "<div style=\"font-size:0.78em\"><h2>I.5 · Three-dimensional form</h2><ul><li><strong>Flat evidence vs volumetric claim:</strong> a 3D claim is something another view can test.</li><li><strong>Multi-view = different questions:</strong> front, side and three-quarter views must agree on axis, proportion and silhouette, or name the mismatch.</li><li><strong>Spatial visualization ≠ software fluency.</strong> Documented programmes sequence 2D before 3D (Papahristou and Zolota Tatsi 2024, 270), which does not prove learning outcomes.</li><li><strong>Light and silhouette</strong> as form evidence: block mass, one light, read the outline.</li><li>Hand-off: I.6 asks how the form behaves.</li></ul></div>"
+  },
+  {
+   "content": "<div style=\"font-size:0.78em\"><h2>I.6 · Volume is behaviour</h2><ul><li>Volume is <strong>fit, drape, material response and movement</strong>, not mesh polish. Fit correction is often under-taught (Galada 2025, 1).</li><li><strong>Whose body is the default volume?</strong> Avatars do not capture body diversity, so simulated and physical fit diverge (Coats 2026, 4).</li><li><strong>Variables:</strong> drape, tension, fold, void, scale, gravity, camera, lighting. Hold one constant.</li><li><strong>Learn through discrepancy, then revise once:</strong> silhouette can match while waistband tension does not (Coats 2026, 5).</li><li>Digital samples relocate costs; they do not erase them.</li></ul></div>"
+  },
+  {
+   "content": "<div style=\"font-size:0.78em\"><h2>I.7 · References are situated acts</h2><ul><li>Sourcing is not neutral: what a search surfaces already carries a representational politics (Campinho et al. 2025, 2).</li><li>Archives carry colonial legacies; decolonising goes beyond adding diverse items (Rodriguez Schon and Valle-Noronha 2025, 1).</li><li><strong>Moodboard as research:</strong> state the question first; every tile argues.</li><li><strong>Textualise</strong> the properties you seek before you design.</li><li>AI-generated tiles enter the ledger as generated inputs with prompt and date.</li></ul></div>"
+  },
+  {
+   "content": "<div style=\"font-size:0.78em\"><h2>I.7 · The reference ledger</h2><table><tr><th>Source</th><td>creator, title, date, URL, licence</td></tr><tr><th>Reason</th><td>why it answers the question</td></tr><tr><th>Cultural position</th><td>whose body, class, geography, archive; who is absent</td></tr><tr><th>Transformation</th><td>what changes when it enters your work</td></tr><tr><th>Refusal</th><td>what you will not copy</td></tr></table><p><strong>Four labels:</strong> inspiration · quotation · adaptation · infringement (studio labels, not legal advice).</p></div>"
+  },
+  {
+   "content": "<div style=\"font-size:0.78em\"><h2>I.7 addendum · Sources beyond stock and AI</h2><ul><li>A source is a research destination with a <strong>rights surface</strong>, not a free texture pack.</li><li>Default to digital repositories (libraries, archives, Commons, museum open access). Stock and AI are ledger-heavy exceptions.</li><li><strong>Provenance classes:</strong> 1 digital photograph · 2 physical scan · 3 computer-generated · 4 AI-generated · 5 stock · 6 digital repository.</li><li>A hybrid tile (restaged, collaged, img2img) records upstream class, process, tool, date and refusal.</li><li>A platform homepage is not a clearance.</li></ul></div>"
+  },
+  {
+   "content": "<div style=\"font-size:0.78em\"><h2>I.8 · Animation</h2><ul><li>An animated image implies motion through a chosen <strong>sequence of stills</strong>. The craft is deciding which stills to keep.</li><li>Durable temporal constructs: frame, interval, keyframe, easing, anticipation, repetition, loop.</li><li>Software hybridises older media languages; effects are not decoration.</li><li>A loop is a rhythm designed for someone: it can hide labour and exclude viewers sensitive to movement, so offer a reduced-motion alternative.</li></ul></div>"
+  },
+  {
+   "content": "<div style=\"font-size:0.78em\"><h2>I.9 · Digital still life (bodegón)</h2><ul><li>A synthesis exercise, not a new technique: it reuses I.1 (field), I.2 (arrangement), I.3 (colour), I.4 (effects discipline).</li><li>Compositional constructs: hierarchy, negative space, scale, overlap, value, material, focal path.</li><li>Judge balance: too heavy, too light, too many, too few.</li><li>Ask what the calm arrangement makes desirable, and what labour or material history disappears (Abidin 2016, on visibility labour).</li></ul></div>"
+  },
+  {
+   "content": "<div style=\"font-size:0.78em\"><h2>Master lectures · Reading and building images</h2><ul><li><strong>Image morphology:</strong> describe formal components before assigning meaning.</li><li><strong>Fashion image analysis:</strong> from dot to perspective, then origin, evidence, who it serves, how it circulates.</li><li><strong>Perception:</strong> volume on a flat picture is built by the viewer; a cue is evidence about the picture, not proof about the body.</li><li><strong>Construction:</strong> perspective is a cultural rule that assumes one still eye and cannot certify fit.</li><li><strong>Digital:</strong> volume on screen is a claim made by an engine. Name the engine, keep judgement human, test the real garment.</li></ul></div>"
+  },
+  {
+   "content": "<div style=\"font-size:0.78em\"><h2>Master lectures · Movement, brands, craft</h2><ul><li><strong>Dance, cinema, fashion:</strong> a garment is not a costume until it moves; a costume can decide the step and the camera decides how much we see; a reference can travel, its history does not travel automatically.</li><li><strong>Desigual:</strong> the most successful campaigns are organised around cultural conflicts, not the product.</li><li><strong>Prada:</strong> craft and human time become a strategic language against automated visual culture.</li></ul></div>"
+  },
+  {
+   "content": "<div style=\"font-size:0.78em\"><h2>Practise by hand, no AI</h2><p>Problem-solving prompts taken from the lessons. Answer in two or three sentences.</p><ol><li><strong>I.3</strong> When does “correcting” a colour become “changing” the garment it shows?</li><li><strong>I.5</strong> Given three 2D projections, which stated 3D volume could they not fold into, and what is inconsistent?</li><li><strong>I.6</strong> Name what a flat render cannot show about volume that a physical or rotating view can.</li><li><strong>I.7</strong> Given a board with no attribution and no reflection note, what is missing from an honest sourcing practice?</li></ol></div>"
+  },
+  {
+   "content": "<div style=\"font-size:0.78em\"><h2>Ten terms to own</h2><table><tr><td>field of practices</td><td>circulation</td></tr><tr><td>vector = relationship</td><td>correction vs change</td></tr><tr><td>effect vs manipulation</td><td>spatial visualization</td></tr><tr><td>volume as behaviour</td><td>reference ledger</td></tr><tr><td>provenance class</td><td>synthesis (bodegón)</td></tr></table></div>"
+  },
+  {
+   "content": "<div style=\"font-size:0.78em\"><h2>Threads that cross the course</h2><ul><li><strong>Disclose what changed:</strong> I.3 correction → I.4 before/after → II.1 retouching.</li><li><strong>Whose body is the default?</strong> I.1 audit → I.2 reference body → I.6 avatar → I.7 search surface.</li><li><strong>Keep the before and the trail:</strong> process evidence in every Lab trace.</li><li><strong>Tool fluency is not understanding:</strong> I.2, I.5, I.6.</li><li><strong>Name the labour and cost:</strong> I.6, I.8, I.9.</li></ul></div>"
+  },
+  {
+   "content": "<div style=\"font-size:0.78em\"><h2>Questions for your final self-review</h2><p>Use the course’s own ideas to answer, with evidence from your portfolio:</p><ol><li><strong>What did I learn?</strong> Which two ideas changed how I make or read images, and where is the trace?</li><li><strong>How did I use AI, and how well?</strong> What did I declare, keep, reject and re-author?</li><li><strong>How could this course be better?</strong> One change, with the evidence behind it.</li></ol></div>"
+  },
+  {
+   "content": "<div style=\"font-size:0.78em\"><h2>References (1 of 3)</h2><ul class=\"refs\"><li>Shinkle, Eugenie, ed. 2008. <em>Fashion as Photograph: Viewing and Reviewing Images of Fashion</em>. London: I. B. Tauris.</li><li>Hüppauf, Bernd, and Christoph Wulf, eds. 2009. <em>The Dynamics and Performativity of Imagination: The Image between the Visible and the Invisible</em>. New York: Routledge.</li><li>Roivainen, Ida. 2025. “‘How I Edit My Instagram Images’: Investigating Skilled Vision in the Work of YouTube’s Lifestyle-Content Creators.” <em>Visual Studies</em> 40 (3): 569–585.</li></ul></div>"
+  },
+  {
+   "content": "<div style=\"font-size:0.78em\"><h2>References (2 of 3)</h2><ul class=\"refs\"><li>Papahristou, E., and N. Zolota Tatsi. 2024. “A Review of 3D Design Knowledge and Its Impact on Creativity in Fashion Design Education.” <em>Communications in Development and Assembling of Textile Products</em> 5 (2): 266–277.</li><li>Galada, Aditi, and Fatma Baytar. 2025. “Developing an Instrument with Simulations to Measure 3D to 2D Fit Correction Skills in Fashion Design.” <em>Fashion and Textiles</em> 12.</li><li>Coats, M. 2026. “The Denim Project—A Hybrid Approach to Fashion Education Using CLO3D.” <em>International Journal of Fashion Design, Technology and Education</em>.</li></ul></div>"
+  },
+  {
+   "content": "<div style=\"font-size:0.78em\"><h2>References (3 of 3)</h2><ul class=\"refs\"><li>Campinho, M. I. S., C. V. Cardim da Silva, M. Dantas Soares, and L. Amparo-Santos. 2025. “Corpos gordos e corpos obesos em telas digitais: um olhar analítico para imagens propagadas pelo Google.” <em>Revista de Saúde Pública</em>.</li><li>Rodriguez Schon, Victoria, and Julia Valle-Noronha. 2025. “Experiencing Digital Fashion Archives through a Decolonial Lens.” <em>European Journal of Cultural Management and Policy</em> 15:14563.</li><li>Abidin, Crystal. 2016. “Visibility Labour: Engaging with Influencers’ Fashion Brands and #OOTD Advertorial Campaigns on Instagram.” <em>Media International Australia</em> 161 (1): 86–100.</li></ul></div>"
+  },
+  {
+   "content": "<div style=\"font-size:0.78em\"><h2>Go deeper</h2><p>The lessons hold the full text, evidence and Lab exercises.</p><ul><li><a href=\"{{ '/lessons/en/digital-creativity-i/' | relative_url }}\">Creación Digital I · all units</a></li><li><a href=\"{{ '/lessons/en/master-lectures/' | relative_url }}\">Master lectures</a></li><li><a href=\"{{ '/tracks/dci/how-to-pass-this-track/' | relative_url }}\">How to pass this track</a></li></ul></div>"
+  }
+ ]
+}
