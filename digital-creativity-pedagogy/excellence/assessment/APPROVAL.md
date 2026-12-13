@@ -7,7 +7,7 @@ status: DRAFT
 
 | Artefact | Path (private unless stated) | State |
 | --- | --- | --- |
-| Knowledge-test question bank (72 items; I1–I3, I5–I7, FIA) | `digital-creativity-pedagogy/excellence/assessment/question-bank.yml` | draft — not for any exam or graded use |
+| Knowledge-test question bank (72 items; I1–I3, I5–I7, FIA) | `private/assessment/question-bank.yml` | draft — not for any exam or graded use |
 | Transposition brief EN+ES (D2 ≡ ACT3) | `digital-creativity-pedagogy/excellence/assessment/TRANSPOSITION-BRIEF.md` | draft — lock text; professor reviews before release |
 | Divergence vs Plan de trabajo | `digital-creativity-pedagogy/excellence/assessment/DIVERGENCE-VS-PLAN-DE-TRABAJO.md` | draft — P0 for FINAL-REVIEW |
 | Consent forms, Spanish and English | `digital-creativity-pedagogy/consent/CONSENT-FORM-ES.md`, `CONSENT-FORM-EN.md` | draft — not to be handed out; **DPO approval not claimed** |

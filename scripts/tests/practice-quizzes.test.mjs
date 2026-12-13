@@ -5,10 +5,10 @@ import { fileURLToPath } from 'node:url';
 import { test } from 'node:test';
 import yaml from 'js-yaml';
 
-import { buildPages } from '../build-practice-quizzes.mjs';
+import { BANK, buildPages } from '../build-practice-quizzes.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '../..');
-const bank = yaml.load(readFileSync(join(root, 'digital-creativity-pedagogy/excellence/assessment/question-bank.yml'), 'utf8'));
+const bank = yaml.load(readFileSync(BANK, 'utf8'));
 const references = yaml.load(readFileSync(join(root, 'docs/_data/references.yml'), 'utf8'));
 const pages = buildPages(bank, references);
 

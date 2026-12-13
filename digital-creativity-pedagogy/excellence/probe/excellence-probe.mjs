@@ -231,7 +231,7 @@ function measure() {
       consent_drafts_present:
         fs.existsSync(path.join(ROOT, "digital-creativity-pedagogy/consent/CONSENT-FORM-EN.md")) &&
         fs.existsSync(path.join(ROOT, "digital-creativity-pedagogy/consent/CONSENT-FORM-ES.md")),
-      question_bank_present: fs.existsSync(path.join(CASCADE, "assessment/question-bank.yml")),
+      question_bank_present: fs.existsSync(path.join(ROOT, "private/assessment/question-bank.yml")),
     },
     contract: {
       guia_i_path: rel(guiaI),
