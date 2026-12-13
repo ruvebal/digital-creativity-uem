@@ -23,6 +23,8 @@ Track forge status (developers only — not student-facing):
 
 **Start here for completion rules, studio evidence, calendar checks, and resubmission boundaries:** [How to Pass Creación Digital II]({{ '/tracks/dcii/how-to-pass-this-track/' | relative_url }}).
 
+**End-of-course review:** [Review: the main ideas]({{ '/tracks/dcii/review-main-ideas/' | relative_url }}) — one slideshow through II.1–II.6 and the master lectures.
+
 | Unit | Lesson | Master idea & rationale |
 | --- | --- | --- |
 | II.1 | [Advanced Photo Retouching for Fashion Images]({{ '/lessons/en/digital-creativity-ii/ii-1-retoque-moda/' | relative_url }}) | Retouching is a representation-ethics skill before a tool skill — every edit changes what a viewer believes; disclosure is taught alongside craft. |
