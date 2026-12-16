@@ -45,8 +45,8 @@ Teaching hub (ES): [`/lessons/es/nuevos-medios-moda/`]({{ '/lessons/es/nuevos-me
 | 2 | [Strategies…]({{ '/lessons/en/nuevos-medios-moda/u2-estrategias-comunicacion-digital/' | relative_url }}) | [ES]({{ '/lessons/es/nuevos-medios-moda/u2-estrategias-comunicacion-digital/' | relative_url }}) | [Deck]({{ '/tracks/es/uem/2627-nm/u2-estrategias-comunicacion-digital/' | relative_url }}) | **10 pt activity** |
 | 3 | [Marketing…]({{ '/lessons/en/nuevos-medios-moda/u3-marketing-publicidad/' | relative_url }}) | [ES]({{ '/lessons/es/nuevos-medios-moda/u3-marketing-publicidad/' | relative_url }}) | [Deck]({{ '/tracks/es/uem/2627-nm/u3-marketing-publicidad/' | relative_url }}) | **10 pt activity** |
 | 4 | [Creativity…]({{ '/lessons/en/nuevos-medios-moda/u4-creatividad-contenido/' | relative_url }}) | [ES]({{ '/lessons/es/nuevos-medios-moda/u4-creatividad-contenido/' | relative_url }}) | — | **10 pt activity** |
-| 5 | [Tools / data…]({{ '/lessons/en/nuevos-medios-moda/u5-herramientas-datos/' | relative_url }}) | [ES]({{ '/lessons/es/nuevos-medios-moda/u5-herramientas-datos/' | relative_url }}) | — | Activities (no listed score) |
-| 6 | [Future…]({{ '/lessons/en/nuevos-medios-moda/u6-futuro-comunicacion-digital/' | relative_url }}) | [ES]({{ '/lessons/es/nuevos-medios-moda/u6-futuro-comunicacion-digital/' | relative_url }}) | — | **10 pt activity** |
+| 5 | [Tools / data…]({{ '/lessons/en/nuevos-medios-moda/u5-herramientas-datos/' | relative_url }}) | [ES]({{ '/lessons/es/nuevos-medios-moda/u5-herramientas-datos/' | relative_url }}) · [Deck]({{ '/tracks/es/uem/2627-nm/u5-herramientas-datos/' | relative_url }}) | — | Activities (no listed score) |
+| 6 | [Future…]({{ '/lessons/en/nuevos-medios-moda/u6-futuro-comunicacion-digital/' | relative_url }}) | [ES]({{ '/lessons/es/nuevos-medios-moda/u6-futuro-comunicacion-digital/' | relative_url }}) · [Deck]({{ '/tracks/es/uem/2627-nm/u6-futuro-comunicacion-digital/' | relative_url }}) | — | **10 pt activity** |
 | — | Knowledge test | — | — | **30 pt exam** |
 
 ## Master Lectures (transversal · English)
