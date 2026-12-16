@@ -9,7 +9,7 @@ lang: en
 permalink: /lessons/en/nuevos-medios-moda/u6-futuro-comunicacion-digital/
 description: 'English twin for the Spanish lesson: augmented reality, AI-generated models, avatars and brand worlds.'
 status: forged-twin
-campaign_ids: [dior-snapchat-b27-2020, mango-teen-ai-2024, guess-vogue-ai-2025, balenciaga-afterworld-2020]
+campaign_ids: [dior-snapchat-b27-2020, mango-teen-ai-2024, guess-vogue-ai-2025]
 tags: [nuevos-medios-moda, u6, platforms, fashion, ai, augmented-reality]
 master_idea: 'AI, augmented reality and virtual worlds change the fashion stage; authenticity, disclosure and data ownership are design problems, not small print.'
 deck_url: /tracks/es/uem/2627-nm/u6-futuro-comunicacion-digital/
@@ -36,11 +36,10 @@ The [AI declaration guide]({{ '/ai-declaration/' | relative_url }}) applies to e
 
 ## Campaign context (supplemental cases)
 
-- **Dior × Snapchat B27** (2020) — AR try-on lens; success figures come from a Snapchat case study ([FashionUnited](https://fashionunited.uk/news/retail/dior-partners-with-snapchat-for-ar-sneaker-try-on-feature/2020103051697){:target="_blank" rel="noopener noreferrer"}).
+- **Dior × Snapchat B27** (2020) — AR try-on lens; success figures come from a Snapchat case study ([Retail Dive](https://www.retaildive.com/news/dior-activates-snapchat-e-commerce-for-new-sneaker/588386){:target="_blank" rel="noopener noreferrer"}).
 - **Mango Teen "Sunset Dream"** (2024) — the brand's first fully AI-generated campaign ([Mango press release](https://mangofashiongroup.com/en/w/mango-crea-la-primera-campa%C3%B1a-generada-con-inteligencia-artificial-para-su-l%C3%ADnea-teen){:target="_blank" rel="noopener noreferrer"}).
 - **Guess × Vogue** (2025) — an AI-generated model with a small-print disclaimer ([RNZ](https://www.rnz.co.nz/news/world/568415/her-features-are-flawless-but-this-model-in-vogue-isn-t-real){:target="_blank" rel="noopener noreferrer"}).
-- **Balenciaga *Afterworld*** (2020) — a collection launched as a browser video game ([designboom](https://www.designboom.com/design/balenciaga-afterworld-the-age-of-tomorrow-video-game-12-09-2020/){:target="_blank" rel="noopener noreferrer"}).
 
 ## Editorial note. Work in progress. Teaching Innovation Practice
 
-**Declared gap.** The English page is a teaching-language twin; the Spanish page is canonical and carries the citations. All four cases are supplemental and scoped to their sources.
+**Declared gap.** The English page is a teaching-language twin; the Spanish page is canonical and carries the citations. The three remaining cases are supplemental and scoped to their sources. Balenciaga *Afterworld* was withdrawn from U6 (2026-12-16).

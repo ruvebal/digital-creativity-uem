@@ -120,7 +120,15 @@ Un carrusel permite comparar; un vídeo corto permite ritmo; una historia efíme
 
 ### 4. Participar no es solo reaccionar
 
-El caso **The Or Foundation / Kantamanto / Stop Waste Colonialism** muestra por qué una imagen de residuos no basta: el relato debe situar trabajo, mercado y voces locales. Consulta el [recurso audiovisual sobre el caso](https://youtu.be/bwhWP6gEN6w?si=FzL95n3a4dxiLaIW){:target="_blank" rel="noopener noreferrer"} y no conviertas una economía concreta en una metáfora global sin evidencia.
+El caso **The Or Foundation / Kantamanto / Stop Waste Colonialism** muestra por qué una imagen de residuos no basta: el relato debe situar trabajo, mercado y voces locales. Mira los dos vídeos oficiales del canal de The Or Foundation y no conviertas una economía concreta en una metáfora global sin evidencia.
+
+{% include youtube.html id="qPfbfnAlCLo" title="Sister Deborah · The Or Foundation — Stop Waste Colonialism (Official Video)" %}
+
+<p class="media-credit">Película oficial de campaña · canal <a href="https://www.youtube.com/@theorispresent" target="_blank" rel="noopener noreferrer">The Or Foundation</a> · <a href="https://www.youtube.com/watch?v=qPfbfnAlCLo" target="_blank" rel="noopener noreferrer">Abrir en YouTube</a>. Alternativa: lee el contexto en <a href="https://stopwastecolonialism.org/" target="_blank" rel="noopener noreferrer">stopwastecolonialism.org</a>; no se ha confirmado una transcripción accesible en la lección.</p>
+
+{% include youtube.html id="bwhWP6gEN6w" title="The Or Foundation — Community Ecological Care Network around Kantamanto" %}
+
+<p class="media-credit">Contexto de trabajo en Accra · canal <a href="https://www.youtube.com/@theorispresent" target="_blank" rel="noopener noreferrer">The Or Foundation</a> · <a href="https://www.youtube.com/watch?v=bwhWP6gEN6w" target="_blank" rel="noopener noreferrer">Abrir en YouTube</a>. Apoya la lectura del caso; no demuestra el impacto de una marca concreta.</p>
 
 ### 5. La creatividad también responde de sus pruebas
 
@@ -142,7 +150,7 @@ En dos frases, explica qué se pierde cuando una marca usa una imagen de residuo
 
 ## Referencias
 
-- **The Or Foundation / Kantamanto / Stop Waste Colonialism** · [recurso audiovisual sobre el caso](https://youtu.be/bwhWP6gEN6w?si=FzL95n3a4dxiLaIW){:target="_blank" rel="noopener noreferrer"}. Relevancia: apoya la lectura de la ropa de segunda mano como economía, trabajo y circulación; no autoriza a generalizar una cifra local al sistema global.
+- **The Or Foundation / Kantamanto / Stop Waste Colonialism** · [vídeo oficial de campaña](https://www.youtube.com/watch?v=qPfbfnAlCLo){:target="_blank" rel="noopener noreferrer"} · [Community Ecological Care Network](https://www.youtube.com/watch?v=bwhWP6gEN6w){:target="_blank" rel="noopener noreferrer"}. Relevancia: apoya la lectura de la ropa de segunda mano como economía, trabajo y circulación; no autoriza a generalizar una cifra local al sistema global.
 - The Or Foundation. [Work and research](https://www.theor.org/work){:target="_blank" rel="noopener noreferrer"}. Relevancia: amplía el contexto de trabajo y residuos para contrastar un relato de marca.
 - Yu, Joanne, Astrid Dickinger, Kevin Kam Fung So, and Roman Egger. 2024. “Artificial Intelligence-Generated Virtual Influencer…” *Journal of Retailing and Consumer Services*. <a href="https://doi.org/10.1016/j.jretconser.2023.103560" target="_blank" rel="noopener noreferrer">https://doi.org/10.1016/j.jretconser.2023.103560</a>. Relevancia: puente para discutir engagement y creatividad sintética; no sustituye el juicio editorial del ejercicio.
 - <span id="ref-shinkle-2008">Shinkle, Eugénie, ed. 2008. <a href="https://www.bloomsbury.com/uk/fashion-as-photograph-9781845115173/" target="_blank" rel="noopener noreferrer"><em>Fashion as Photograph: Viewing and Reviewing Images of Fashion</em></a>. London: I.B. Tauris.</span> Relevancia: la imagen de moda como campo de prácticas y decisiones de mirada.

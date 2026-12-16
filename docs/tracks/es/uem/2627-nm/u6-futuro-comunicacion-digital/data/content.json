@@ -278,8 +278,8 @@ layout: null
         ]
       },
       "external_link": {
-        "href": "https://fashionunited.uk/news/retail/dior-partners-with-snapchat-for-ar-sneaker-try-on-feature/2020103051697",
-        "label": "Caso: Dior × Snapchat B27 · FashionUnited, 2020 ↗"
+        "href": "https://www.retaildive.com/news/dior-activates-snapchat-e-commerce-for-new-sneaker/588386",
+        "label": "Caso: Dior × Snapchat B27 · Retail Dive, 2020 ↗"
       },
       "prompt": "Las cifras de éxito de esta campaña proceden de un caso de estudio del propio ==Snapchat==: ¿quién lo verifica?",
       "image_brief": "Estereoscopio tipo Holmes: ver en relieve sin tocar, antecedente de la RA.",
@@ -393,7 +393,7 @@ layout: null
       "background_kind": "curated",
       "asset_id": "wikimedia:File:Panorama Mesdag, Den Haag 01.jpg",
       "heading": "Mundos de marca, **jardines cerrados**",
-      "sentence": "En diciembre de 2020 **Balenciaga** presentó su colección otoño-invierno 2021 como un videojuego, Afterworld. Lamerichs advierte del riesgo de mundos **privatizados** y movidos por anuncios.",
+      "sentence": "Cuando la tienda se vuelve territorio inmersivo, quien entra visita un mundo cuyas reglas no escribe. Lamerichs advierte del riesgo de mundos **privatizados** y movidos por anuncios.",
       "quote": "A worst-case scenario is that the Metaverse becomes a highly privatized place (a gated community, as it were) and entirely driven by ads.",
       "quote_origin": "page_verified",
       "citation": {
@@ -414,10 +414,6 @@ layout: null
         "dcterms": [
           "dcterms:type=Text"
         ]
-      },
-      "external_link": {
-        "href": "https://www.designboom.com/design/balenciaga-afterworld-the-age-of-tomorrow-video-game-12-09-2020/",
-        "label": "Caso: Balenciaga Afterworld · designboom, 2020 ↗"
       },
       "prompt": "En un mundo de marca, ¿quién decide ==quién entra y qué se posee==?",
       "image_brief": "Panorama Mesdag (1881): mundos inmersivos antes del metaverso.",
