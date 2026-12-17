@@ -1,0 +1,57 @@
+{
+  "seed": 6180382,
+  "tool": "visual-forger 1.3.0 imagine/diagram",
+  "source_sha256": "195005ae6c2081d71b4b5475f8beae30401d53fd688562e1a8747964d581cdb3",
+  "figures": [
+    {
+      "slug": "split",
+      "fractal_hash256": "55d90ca395dfcc50feeabfec4ee1c824d5f4c9dbb71d94044f9b256d4b431fff",
+      "uuid": "55d90ca3-95df-4c50-aeea-bfec4ee1c824"
+    },
+    {
+      "slug": "sequence",
+      "fractal_hash256": "69a89f017a0af48e4b2c15c09f3f6e5b4463a1431e08cb89c6877b7e639f3b0f",
+      "uuid": "69a89f01-7a0a-448e-ab2c-15c09f3f6e5b"
+    },
+    {
+      "slug": "spiral",
+      "fractal_hash256": "76c9419ccddfd1ba3f05d349e63cf85ca75ce07a066fedb92f624e85b67dd5ad",
+      "uuid": "76c9419c-cddf-41ba-af05-d349e63cf85c"
+    },
+    {
+      "slug": "history",
+      "fractal_hash256": "f6f51609a1401453f943fc245687f58564383c893f746de16638c03d365438a8",
+      "uuid": "f6f51609-a140-4453-a943-fc245687f585"
+    },
+    {
+      "slug": "plant",
+      "fractal_hash256": "398adf458e5352b110e3630b284acc37652871900090c89714bd3aec77b77a54",
+      "uuid": "398adf45-8e53-42b1-a0e3-630b284acc37"
+    },
+    {
+      "slug": "crop",
+      "fractal_hash256": "83b49402618cb6d20154553f10d10002c3728850c9ff88bee35bb471d0c253fa",
+      "uuid": "83b49402-618c-46d2-a154-553f10d10002"
+    },
+    {
+      "slug": "compare",
+      "fractal_hash256": "b03ed570245d67edade5aa6f9ca90d58ef8361b70ea632da583fdf12c96d5fe1",
+      "uuid": "b03ed570-245d-47ed-ade5-aa6f9ca90d58"
+    },
+    {
+      "slug": "page",
+      "fractal_hash256": "9fde15861cee3fb99a80fece988845f7a5d846a99dfb2fbadb06e01f4998b1f9",
+      "uuid": "9fde1586-1cee-4fb9-aa80-fece988845f7"
+    },
+    {
+      "slug": "lab-crops",
+      "fractal_hash256": "22c1aeadac3a3dbc5507c24819ec5f10d1436d21a71c3bcd88a4526ac392aa12",
+      "uuid": "22c1aead-ac3a-4dbc-a507-c24819ec5f10"
+    },
+    {
+      "slug": "lab-page",
+      "fractal_hash256": "d14ad459db312a47910358efa3de2d126009e79ec2f63cde6bbdd9fd515d1e96",
+      "uuid": "d14ad459-db31-4a47-a103-58efa3de2d12"
+    }
+  ]
+}

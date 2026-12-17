@@ -29,6 +29,7 @@ Track twin: [New Media (EN)]({{ '/tracks/en/nuevos-medios-moda/' | relative_url 
 
 | Master Lecture | Lesson | Slideshow |
 | --- | --- | --- |
+| **The golden ratio: from idea to image** | [Lesson]({{ '/lessons/en/master-lectures/golden-ratio/' | relative_url }}) | [Deck]({{ '/master-lectures/golden-ratio/' | relative_url }}) |
 | **Fashion image analysis** | [Lesson]({{ '/lessons/en/master-lectures/fashion-image-analysis/' | relative_url }}) | [Deck]({{ '/master-lectures/fashion-image-analysis/' | relative_url }}) |
 | **Image morphology** | [Lesson]({{ '/lessons/en/master-lectures/image-morphology/' | relative_url }}) | [Deck]({{ '/master-lectures/image-morphology/' | relative_url }}) |
 

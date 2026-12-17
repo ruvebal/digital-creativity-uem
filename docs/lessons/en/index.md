@@ -47,6 +47,12 @@ description: 'English lesson hub for Digital Creativity I–II, New Media, and m
       </a>
     </li>
     <li>
+      <a href="{{ '/lessons/en/master-lectures/golden-ratio/' | relative_url }}">
+        <strong>The golden ratio</strong>
+        <span>Place images and pages with a ratio, then judge the result · <em>slideshow ready</em></span>
+      </a>
+    </li>
+    <li>
       <a href="{{ '/lessons/en/master-lectures/fashion-image-analysis/' | relative_url }}">
         <strong>Fashion image analysis</strong>
         <span>Eight-step critical guide · <em>slideshow ready</em></span>

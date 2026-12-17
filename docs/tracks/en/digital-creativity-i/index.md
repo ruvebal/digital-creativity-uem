@@ -46,6 +46,7 @@ Shared analysis methods — **not** CONTENIDOS unit IDs. Use from any unit that 
 
 | Master Lecture | Lesson | Slideshow |
 | --- | --- | --- |
+| **The golden ratio: from idea to image** | [Lesson]({{ '/lessons/en/master-lectures/golden-ratio/' | relative_url }}) | [Deck]({{ '/master-lectures/golden-ratio/' | relative_url }}) |
 | **Fashion image analysis** | [Lesson]({{ '/lessons/en/master-lectures/fashion-image-analysis/' | relative_url }}) | [Deck]({{ '/master-lectures/fashion-image-analysis/' | relative_url }}) |
 
 {% if site.publication.publish_internal_metadata %}

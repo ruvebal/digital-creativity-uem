@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "current_release": "2026-12-16-golden-ratio-v2",
+  "figures": [
+    {
+      "uuid": "55d90ca3-95df-4c50-aeea-bfec4ee1c824",
+      "fractal_hash256": "55d90ca395dfcc50feeabfec4ee1c824d5f4c9dbb71d94044f9b256d4b431fff",
+      "slug": "split",
+      "title": "One whole; two parts",
+      "description": "A 1000-unit line divided near 618 and 382.",
+      "alt": "Golden split: 618 units and 382 units make a whole of 1000.",
+      "authorship": "Rubén Vega Balbás · visual-forger 1.3.0 studio route",
+      "date": "2026-12-16",
+      "license": "CC BY-NC-SA 4.0",
+      "delivery_svg": "/assets/images/master-lectures/golden-ratio/gr-split-55d90ca395df.svg",
+      "delivery_png": "/assets/images/master-lectures/golden-ratio/gr-split-55d90ca395df.png",
+      "formulas": [
+        {
+          "display": "(a+b)/a = a/b = φ",
+          "latex": "\\frac{a+b}{a}=\\frac{a}{b}=\\varphi",
+          "explanation": "The whole relates to the longer part as the longer relates to the shorter.",
+          "citation": "(Lidwell 2015, 121)"
+        }
+      ]
+    },
+    {
+      "uuid": "69a89f01-7a0a-448e-ab2c-15c09f3f6e5b",
+      "fractal_hash256": "69a89f017a0af48e4b2c15c09f3f6e5b4463a1431e08cb89c6877b7e639f3b0f",
+      "slug": "sequence",
+      "title": "Fibonacci sequence",
+      "description": "Neighbouring Fibonacci numbers approach the golden ratio.",
+      "alt": "The sequence 1, 1, 2, 3, 5, 8, 13, 21 runs across the page.",
+      "authorship": "Rubén Vega Balbás · visual-forger 1.3.0 studio route",
+      "date": "2026-12-16",
+      "license": "CC BY-NC-SA 4.0",
+      "delivery_svg": "/assets/images/master-lectures/golden-ratio/gr-sequence-69a89f017a0a.svg",
+      "delivery_png": "/assets/images/master-lectures/golden-ratio/gr-sequence-69a89f017a0a.png",
+      "formulas": [
+        {
+          "display": "F(n+1)=F(n)+F(n−1)",
+          "latex": "F_{n+1}=F_n+F_{n-1}",
+          "explanation": "Each Fibonacci term adds the previous two.",
+          "citation": "(Lidwell 2015, 96)"
+        }
+      ]
+    },
+    {
+      "uuid": "76c9419c-cddf-41ba-af05-d349e63cf85c",
+      "fractal_hash256": "76c9419ccddfd1ba3f05d349e63cf85ca75ce07a066fedb92f624e85b67dd5ad",
+      "slug": "spiral",
+      "title": "Fibonacci squares",
+      "description": "A tiled 13:8 rectangle with approximate quarter-circle arcs.",
+      "alt": "Fibonacci squares 8, 5, 3, 2, 1 and 1 form a near-golden rectangle with a curved arc.",
+      "authorship": "Rubén Vega Balbás · visual-forger 1.3.0 studio route",
+      "date": "2026-12-16",
+      "license": "CC BY-NC-SA 4.0",
+      "delivery_svg": "/assets/images/master-lectures/golden-ratio/gr-spiral-76c9419ccddf.svg",
+      "delivery_png": "/assets/images/master-lectures/golden-ratio/gr-spiral-76c9419ccddf.png",
+      "formulas": [
+        {
+          "display": "13/8=1.625≈φ",
+          "latex": "13/8=1.625\\approx\\varphi",
+          "explanation": "The ratio of adjacent Fibonacci numbers approaches φ.",
+          "citation": "(Lidwell 2015, 96)"
+        }
+      ]
+    },
+    {
+      "uuid": "f6f51609-a140-4453-a943-fc245687f585",
+      "fractal_hash256": "f6f51609a1401453f943fc245687f58564383c893f746de16638c03d365438a8",
+      "slug": "history",
+      "title": "History of the ratio",
+      "description": "Greek geometry, Pacioli and present-day design as separate steps.",
+      "alt": "A three-point timeline: Greek geometry, Pacioli, design today.",
+      "authorship": "Rubén Vega Balbás · visual-forger 1.3.0 studio route",
+      "date": "2026-12-16",
+      "license": "CC BY-NC-SA 4.0",
+      "delivery_svg": "/assets/images/master-lectures/golden-ratio/gr-history-f6f51609a140.svg",
+      "delivery_png": "/assets/images/master-lectures/golden-ratio/gr-history-f6f51609a140.png",
+      "formulas": []
+    },
+    {
+      "uuid": "398adf45-8e53-42b1-a0e3-630b284acc37",
+      "fractal_hash256": "398adf458e5352b110e3630b284acc37652871900090c89714bd3aec77b77a54",
+      "slug": "plant",
+      "title": "Phyllotaxis model",
+      "description": "A seeded 137.5-degree turning model for a flower head.",
+      "alt": "A mathematical model of 340 florets, each turned about 137.5 degrees.",
+      "authorship": "Rubén Vega Balbás · visual-forger 1.3.0 studio route",
+      "date": "2026-12-16",
+      "license": "CC BY-NC-SA 4.0",
+      "delivery_svg": "/assets/images/master-lectures/golden-ratio/gr-plant-398adf458e53.svg",
+      "delivery_png": "/assets/images/master-lectures/golden-ratio/gr-plant-398adf458e53.png",
+      "formulas": [
+        {
+          "display": "θₙ=n×137.5°; rₙ=22√n",
+          "latex": "\\theta_n=n(137.5^\\circ),\\ r_n=22\\sqrt{n}",
+          "explanation": "A simple planar phyllotaxis model places each floret at a golden-angle step.",
+          "citation": "(Prusinkiewicz and Lindenmayer 2004, 102)"
+        }
+      ]
+    },
+    {
+      "uuid": "83b49402-618c-46d2-a154-553f10d10002",
+      "fractal_hash256": "83b49402618cb6d20154553f10d10002c3728850c9ff88bee35bb471d0c253fa",
+      "slug": "crop",
+      "title": "Image crop grid",
+      "description": "A face and garment placed near a guide without cutting the garment.",
+      "alt": "A fashion silhouette in a frame with guides at 38.2 and 61.8 percent.",
+      "authorship": "Rubén Vega Balbás · visual-forger 1.3.0 studio route",
+      "date": "2026-12-16",
+      "license": "CC BY-NC-SA 4.0",
+      "delivery_svg": "/assets/images/master-lectures/golden-ratio/gr-crop-83b49402618c.svg",
+      "delivery_png": "/assets/images/master-lectures/golden-ratio/gr-crop-83b49402618c.png",
+      "formulas": []
+    },
+    {
+      "uuid": "b03ed570-245d-47ed-ade5-aa6f9ca90d58",
+      "fractal_hash256": "b03ed570245d67edade5aa6f9ca90d58ef8361b70ea632da583fdf12c96d5fe1",
+      "slug": "compare",
+      "title": "Three crop choices",
+      "description": "Three ways to crop one subject and compare the result.",
+      "alt": "Three panels show a golden guide, thirds and an unguided crop.",
+      "authorship": "Rubén Vega Balbás · visual-forger 1.3.0 studio route",
+      "date": "2026-12-16",
+      "license": "CC BY-NC-SA 4.0",
+      "delivery_svg": "/assets/images/master-lectures/golden-ratio/gr-compare-b03ed570245d.svg",
+      "delivery_png": "/assets/images/master-lectures/golden-ratio/gr-compare-b03ed570245d.png",
+      "formulas": []
+    },
+    {
+      "uuid": "9fde1586-1cee-4fb9-aa80-fece988845f7",
+      "fractal_hash256": "9fde15861cee3fb99a80fece988845f7a5d846a99dfb2fbadb06e01f4998b1f9",
+      "slug": "page",
+      "title": "Assignment layout",
+      "description": "A readable image-and-text page divided after margins and a gutter.",
+      "alt": "Assignment page with a large image area and a narrower text and source area.",
+      "authorship": "Rubén Vega Balbás · visual-forger 1.3.0 studio route",
+      "date": "2026-12-16",
+      "license": "CC BY-NC-SA 4.0",
+      "delivery_svg": "/assets/images/master-lectures/golden-ratio/gr-page-9fde15861cee.svg",
+      "delivery_png": "/assets/images/master-lectures/golden-ratio/gr-page-9fde15861cee.png",
+      "formulas": []
+    },
+    {
+      "uuid": "22c1aead-ac3a-4dbc-a507-c24819ec5f10",
+      "fractal_hash256": "22c1aeadac3a3dbc5507c24819ec5f10d1436d21a71c3bcd88a4526ac392aa12",
+      "slug": "lab-crops",
+      "title": "Crop comparison lab",
+      "description": "Three empty crop frames for the student comparison exercise.",
+      "alt": "Three blank crop studies with one guide and space to annotate a chosen version.",
+      "authorship": "Rubén Vega Balbás · visual-forger 1.3.0 studio route",
+      "date": "2026-12-16",
+      "license": "CC BY-NC-SA 4.0",
+      "delivery_svg": "/assets/images/master-lectures/golden-ratio/gr-lab-crops-22c1aeadac3a.svg",
+      "delivery_png": "/assets/images/master-lectures/golden-ratio/gr-lab-crops-22c1aeadac3a.png",
+      "formulas": []
+    },
+    {
+      "uuid": "d14ad459-db31-4a47-a103-58efa3de2d12",
+      "fractal_hash256": "d14ad459db312a47910358efa3de2d126009e79ec2f63cde6bbdd9fd515d1e96",
+      "slug": "lab-page",
+      "title": "Page revision lab",
+      "description": "A first grid and a clearer revision shown side by side.",
+      "alt": "A draft page and a revised page with improved reading order.",
+      "authorship": "Rubén Vega Balbás · visual-forger 1.3.0 studio route",
+      "date": "2026-12-16",
+      "license": "CC BY-NC-SA 4.0",
+      "delivery_svg": "/assets/images/master-lectures/golden-ratio/gr-lab-page-d14ad459db31.svg",
+      "delivery_png": "/assets/images/master-lectures/golden-ratio/gr-lab-page-d14ad459db31.png",
+      "formulas": []
+    }
+  ]
+}

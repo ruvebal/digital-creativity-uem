@@ -916,3 +916,17 @@ h1 .slide-key { font-weight: inherit; }
 @media (prefers-reduced-motion: reduce) {
 	.rive-background { display: none !important; }
 }
+
+/* Golden-ratio master lecture: projection-size short copy and full-figure labs. */
+.student-media-deck--golden-ratio .student-media-slide p.student-media-slide__sentence {
+  font-size: 1em;
+}
+.student-media-deck--golden-ratio .student-media-slide__quote p {
+  font-size: inherit;
+}
+.student-media-deck--golden-ratio .reveal .slides section[data-figure="full"] > .slide-timer {
+  top: 0.75rem;
+  right: 1.5rem;
+  bottom: auto;
+  left: auto;
+}

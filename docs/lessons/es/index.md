@@ -45,6 +45,12 @@ description: 'Índice de lecciones en español para Creación Digital I–II, Nu
       </a>
     </li>
     <li>
+      <a href="{{ '/lessons/en/master-lectures/golden-ratio/' | relative_url }}">
+        <strong>La proporción áurea</strong>
+        <span>Componer imágenes y páginas con criterio · <em>presentación en inglés</em></span>
+      </a>
+    </li>
+    <li>
       <a href="{{ '/lessons/en/master-lectures/fashion-image-analysis/' | relative_url }}">
         <strong>Análisis de la imagen de moda</strong>
         <span>Guía crítica en ocho pasos · <em>slideshow ready</em> (EN)</span>

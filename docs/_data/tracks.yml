@@ -277,6 +277,14 @@
       slug: 'u6-futuro-comunicacion-digital'
       unit_id: U6
   master_lectures:
+    - title: 'Master Lecture · The golden ratio: from idea to image'
+      slug: 'golden-ratio'
+      unit_id: ML-GR
+      special: true
+      lang: en
+      deck_path: 'tracks/en/uem/2627-ml/golden-ratio/'
+      deck_permalink: '/master-lectures/golden-ratio/'
+      lesson_path: 'lessons/en/master-lectures/golden-ratio/'
     - title: 'Master Lecture · Fashion image analysis'
       slug: 'fashion-image-analysis'
       unit_id: ML-FIA
