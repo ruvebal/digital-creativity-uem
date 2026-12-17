@@ -35,6 +35,10 @@ TTOD: four studio proposals staged through ttod-bridge; none accepted into canon
 
 **In-class deck:** [open the slides]({{ '/master-lectures/golden-ratio/' | relative_url }})
 
+**Explore:** <a href="https://en.wikipedia.org/wiki/Golden_ratio" target="_blank" rel="noopener noreferrer">Golden ratio on Wikipedia</a>.
+
+The deck cover uses <a href="https://commons.wikimedia.org/wiki/File:GoldenSquare_6.png" target="_blank" rel="noopener noreferrer"><em>GoldenSquare 6</em> by Zilverspreeuw</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>. The original diagram is intact; the course title and arrangement were added.
+
 This lesson connects to [I.7 Fashion references]({{ '/lessons/en/digital-creativity-i/i-7-fashion-references/' | relative_url }}).
 
 </div>

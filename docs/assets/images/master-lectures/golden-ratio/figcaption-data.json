@@ -1,7 +1,25 @@
 {
   "schema_version": 1,
-  "current_release": "2026-12-17-golden-ratio-v3",
+  "current_release": "2026-12-17-golden-ratio-v4",
   "figures": [
+    {
+      "uuid": "fafd9c8d-3c1e-40a1-a872-d2e1d40f8f86",
+      "fractal_hash256": "fafd9c8d3c1e90a12872d2e1d40f8f86a48501945a979f21fe800c3024890089",
+      "slug": "cover",
+      "title": "Golden ratio cover",
+      "description": "Zilverspreeuw’s golden-ratio square beside the master-lecture title.",
+      "alt": "The original six-colour golden-ratio tiling is shown intact beside the title Can a number make an image harmonious?",
+      "authorship": "Zilverspreeuw · cover arrangement by Rubén Vega Balbás",
+      "date": "2026-12-16",
+      "license": "CC BY-SA 4.0",
+      "delivery_svg": "/assets/images/master-lectures/golden-ratio/gr-cover-fafd9c8d3c1e.svg",
+      "delivery_png": "/assets/images/master-lectures/golden-ratio/gr-cover-fafd9c8d3c1e.png",
+      "formulas": [],
+      "source_image": "GoldenSquare 6.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:GoldenSquare_6.png",
+      "source_license": "CC BY-SA 4.0",
+      "modifications": "Original diagram shown intact; title and course arrangement added."
+    },
     {
       "uuid": "bd80565e-06dd-4206-aa6a-f9dc02fbe9c4",
       "fractal_hash256": "bd80565e06dd9206ba6af9dc02fbe9c4fce1a2405c0c8f8a76ecbb2efacead74",

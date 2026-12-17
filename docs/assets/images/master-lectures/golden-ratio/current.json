@@ -1,4 +1,9 @@
 {
+  "cover": {
+    "svg": "/assets/images/master-lectures/golden-ratio/gr-cover-fafd9c8d3c1e.svg",
+    "png": "/assets/images/master-lectures/golden-ratio/gr-cover-fafd9c8d3c1e.png",
+    "uuid": "fafd9c8d-3c1e-40a1-a872-d2e1d40f8f86"
+  },
   "split": {
     "svg": "/assets/images/master-lectures/golden-ratio/gr-split-bd80565e06dd.svg",
     "png": "/assets/images/master-lectures/golden-ratio/gr-split-bd80565e06dd.png",

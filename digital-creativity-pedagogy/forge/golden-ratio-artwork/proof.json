@@ -1,8 +1,13 @@
 {
   "seed": 6180382,
   "tool": "visual-forger 1.3.0 imagine/diagram",
-  "source_sha256": "924b65223d031ac5088d19f8977e93162f94d688d1e4a71fdc6e786c8d110ad1",
+  "source_sha256": "f1f56090a461e038a4736abd68735f67f2b7252e38bfd9a8093d74a9d7198b43",
   "figures": [
+    {
+      "slug": "cover",
+      "fractal_hash256": "fafd9c8d3c1e90a12872d2e1d40f8f86a48501945a979f21fe800c3024890089",
+      "uuid": "fafd9c8d-3c1e-40a1-a872-d2e1d40f8f86"
+    },
     {
       "slug": "split",
       "fractal_hash256": "bd80565e06dd9206ba6af9dc02fbe9c4fce1a2405c0c8f8a76ecbb2efacead74",

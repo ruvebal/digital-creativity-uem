@@ -17,8 +17,13 @@ const wrap = (label,inside) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox=
 const head = title => t(96,118,title,58,ink,500);
 const plateFile = 'docs/assets/images/master-lectures/golden-ratio/lacma-ball-934d73f9693f.webp';
 const plateData = `data:image/jpeg;base64,${(await sharp(plateFile).resize({width:760}).jpeg({quality:74}).toBuffer()).toString('base64')}`;
+const coverSourceFile = 'docs/assets/images/master-lectures/golden-ratio/golden-square-source-4cd466012f33.png';
+const coverData = `data:image/png;base64,${(await fs.readFile(coverSourceFile)).toString('base64')}`;
 const results=[];
 function add(slug,title,description,alt,body,formulas=[]){results.push({slug,title,description,alt,svg:wrap(alt,body),formulas});}
+
+add('cover','Golden ratio cover','Zilverspreeuw’s golden-ratio square beside the master-lecture title.','The original six-colour golden-ratio tiling is shown intact beside the title Can a number make an image harmonious?',
+ t(96,150,'MASTER LECTURE · THE GOLDEN RATIO',31,accent,500)+t(96,290,'Can a number',72,ink,500)+t(96,395,'make an image',72,ink,500)+t(96,500,'harmonious?',72,ink,500)+line(96,555,740,555,accent,5)+t(96,645,'Images · pages · judgement',36,muted,400)+line(820,120,820,780,pale,3)+`<image href="${coverData}" x="870" y="105" width="610" height="610"/>`+t(870,805,'Zilverspreeuw · CC BY-SA 4.0',28,muted,400),[]);
 
 add('split','One whole; two parts','A 1000-unit line divided near 618 and 382.','Golden split: 618 units and 382 units make a whole of 1000.',
  head('One whole. Two parts.')+rect(180,310,766.36,190,ink)+rect(946.36,310,473.64,190,accent)+t(563.18,435,'618',80,paper,500,'middle')+t(1183.18,435,'382',80,paper,500,'middle')+line(180,570,1420,570,ink,3)+t(180,680,'whole ÷ long ≈ long ÷ short',46,ink,400)+t(180,755,'≈ 1.618',65,accent,500),
@@ -81,11 +86,12 @@ for(const r of results){
  const svgPath=path.join(out,svgName),pngPath=path.join(out,pngName);
  try{const b=await fs.readFile(svgPath,'utf8');if(b!==r.svg)throw Error(`immutable collision ${svgPath}`);}catch(e){if(e.code==='ENOENT')await fs.writeFile(svgPath,r.svg);else throw e;}
  try{await fs.access(pngPath);}catch{await sharp(Buffer.from(r.svg)).png().toFile(pngPath);}
- const record={uuid:`${hash.slice(0,8)}-${hash.slice(8,12)}-4${hash.slice(13,16)}-a${hash.slice(17,20)}-${hash.slice(20,32)}`,fractal_hash256:hash,slug:r.slug,title:r.title,description:r.description,alt:r.alt,authorship:'Rubén Vega Balbás · visual-forger 1.3.0 studio route',date:'2026-12-16',license:'CC BY-NC-SA 4.0',delivery_svg:`/assets/images/master-lectures/golden-ratio/${svgName}`,delivery_png:`/assets/images/master-lectures/golden-ratio/${pngName}`,formulas:r.formulas};
+ const record={uuid:`${hash.slice(0,8)}-${hash.slice(8,12)}-4${hash.slice(13,16)}-a${hash.slice(17,20)}-${hash.slice(20,32)}`,fractal_hash256:hash,slug:r.slug,title:r.title,description:r.description,alt:r.alt,authorship:'Rubén Vega Balbás · visual-forger 1.3.0 studio route',date:'2026-12-16',license:r.slug==='cover'?'CC BY-SA 4.0':'CC BY-NC-SA 4.0',delivery_svg:`/assets/images/master-lectures/golden-ratio/${svgName}`,delivery_png:`/assets/images/master-lectures/golden-ratio/${pngName}`,formulas:r.formulas};
+ if(r.slug==='cover'){record.authorship='Zilverspreeuw · cover arrangement by Rubén Vega Balbás';record.source_image='GoldenSquare 6.png';record.source_url='https://commons.wikimedia.org/wiki/File:GoldenSquare_6.png';record.source_license='CC BY-SA 4.0';record.modifications='Original diagram shown intact; title and course arrangement added.';}
  if(['crop','compare','lab-crops'].includes(r.slug)){record.source_image='Fashion Plate (Paris Ball Dress), 1833 · LACMA';record.source_url='https://commons.wikimedia.org/wiki/File:Fashion_Plate_(Paris_Ball_Dress)_LACMA_M.86.266.497.jpg';record.source_license='Public domain';}
  current.push(record);
 }
-await fs.writeFile(oldIndexPath,JSON.stringify({schema_version:1,current_release:'2026-12-17-golden-ratio-v3',figures:current},null,2)+'\n');
+await fs.writeFile(oldIndexPath,JSON.stringify({schema_version:1,current_release:'2026-12-17-golden-ratio-v4',figures:current},null,2)+'\n');
 await fs.writeFile(path.join(out,'current.json'),JSON.stringify(Object.fromEntries(current.map(r=>[r.slug,{svg:r.delivery_svg,png:r.delivery_png,uuid:r.uuid}])),null,2)+'\n');
 await fs.writeFile(path.resolve('digital-creativity-pedagogy/forge/golden-ratio-artwork/proof.json'),JSON.stringify({seed:SEED,tool:'visual-forger 1.3.0 imagine/diagram',source_sha256:crypto.createHash('sha256').update(await fs.readFile(new URL(import.meta.url))).digest('hex'),figures:current.map(({slug,fractal_hash256,uuid})=>({slug,fractal_hash256,uuid}))},null,2)+'\n');
 console.log(current.map(r=>`${r.slug} ${r.delivery_svg}`).join('\n'));

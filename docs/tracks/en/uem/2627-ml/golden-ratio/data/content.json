@@ -12,17 +12,17 @@ layout: null
     "project_id": "ml",
     "collection": "unit-accepted",
     "strategy": "course-diagrams-and-reviewed-fashion-portrait",
-    "description": "Ten content-addressed course diagrams, one reused public-domain portrait, one public-domain LACMA fashion plate and one CC0 sunflower photograph."
+    "description": "Eleven indexed course visuals including a CC BY-SA cover arrangement; one reused public-domain portrait, one public-domain LACMA fashion plate and one CC0 sunflower photograph."
   },
   "assets": [],
   "slides": [
     {
       "slide_id": "cover",
       "slide_role": "unit_cover",
-      "background_kind": "geometrical",
+      "background_kind": "none",
       "heading": "Can a **number** make an image harmonious?",
       "sentence": "Learn the golden ratio, then test it against a fashion crop and an assignment page.",
-      "notes": "Open with an ordinary crop and ask students where they look first.",
+      "notes": "Ask what students notice in the coloured tiling. The source and CC BY-SA licence are linked in the lesson.",
       "semantic_tags": {
         "themes": [
           "composition",
@@ -37,7 +37,14 @@ layout: null
         "dcterms": [
           "dcterms:type=Text"
         ]
-      }
+      },
+      "figure": {
+        "src": "/assets/images/master-lectures/golden-ratio/gr-cover-fafd9c8d3c1e.svg",
+        "alt": "Zilverspreeuw’s square is tiled with six brightly coloured golden-ratio rectangles; the lecture title appears beside it.",
+        "placement": "full",
+        "caption": "GoldenSquare 6 by Zilverspreeuw · CC BY-SA 4.0 · course title arrangement added"
+      },
+      "image_brief": "The original GoldenSquare 6 tiling remains intact beside the course title."
     },
     {
       "slide_id": "ratio",

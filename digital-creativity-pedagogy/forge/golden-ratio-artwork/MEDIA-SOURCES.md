@@ -14,3 +14,8 @@
 ## Existing portrait
 
 - Benet Mercadé, *Portrait of Senyora Anita with Red Dress*: reused from the I.7 reviewed media pack (`I.7.masterclass-2`, rights status `ok`), with public-domain source and attribution in the lesson. It is a visual analysis exercise, not evidence that Mercadé used a golden grid.
+
+## Golden-ratio deck cover
+
+- Requested source: <https://commons.wikimedia.org/wiki/File:GoldenSquare_6.png> (linked from <https://en.wikipedia.org/wiki/Golden_ratio>), by Zilverspreeuw, 24 December 2023. The Commons file page grants CC BY-SA 4.0. Checked 2026-12-17.
+- Original local source: `docs/assets/images/master-lectures/golden-ratio/golden-square-source-4cd466012f33.png`, 610×610. The content-hashed `gr-cover` SVG/PNG places the image intact beside a new title and course text. The cover derivative is indexed as CC BY-SA 4.0; the lesson links both the creator and licence.

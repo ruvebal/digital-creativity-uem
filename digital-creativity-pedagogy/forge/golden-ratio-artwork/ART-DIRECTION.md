@@ -7,3 +7,5 @@
 **Source/export:** `build.mjs` regenerates every SVG and PNG, checks immutable path collisions, and writes the public `figcaption-data.json` and `current.json` index. `proof.json` records source and asset hashes privately. Earlier draft SVGs were superseded and are no longer published or referenced.
 
 **Recovered images:** see `MEDIA-SOURCES.md` for Profield discovery, LACMA rights evidence, the CC0 flower and the existing Mercadé portrait. The new guide diagrams are present-day overlays; they do not attribute golden-ratio intent to the historical artists.
+
+**Cover adaptation:** the user-selected `GoldenSquare 6` tiling stays intact on the right of a paper-and-ink title panel. This one graphic is CC BY-SA 4.0; the other original diagrams keep their separate CC BY-NC-SA 4.0 licence. See `MEDIA-SOURCES.md`.
