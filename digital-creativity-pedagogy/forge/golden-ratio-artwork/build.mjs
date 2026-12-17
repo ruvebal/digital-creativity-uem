@@ -15,11 +15,13 @@ const line = (x1,y1,x2,y2,c=ink,w=3,dash='') => `<line x1="${x1}" y1="${y1}" x2=
 const rect = (x,y,w,h,fill='none',stroke='none',sw=1) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${fill}" stroke="${stroke}" stroke-width="${sw}"/>`;
 const wrap = (label,inside) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(label)}"><rect width="${W}" height="${H}" fill="${paper}"/>${inside}</svg>`;
 const head = title => t(96,118,title,58,ink,500);
+const plateFile = 'docs/assets/images/master-lectures/golden-ratio/lacma-ball-934d73f9693f.webp';
+const plateData = `data:image/jpeg;base64,${(await sharp(plateFile).resize({width:760}).jpeg({quality:74}).toBuffer()).toString('base64')}`;
 const results=[];
 function add(slug,title,description,alt,body,formulas=[]){results.push({slug,title,description,alt,svg:wrap(alt,body),formulas});}
 
 add('split','One whole; two parts','A 1000-unit line divided near 618 and 382.','Golden split: 618 units and 382 units make a whole of 1000.',
- head('One whole. Two parts.')+rect(180,310,820,190,ink)+rect(1000,310,420,190,accent)+t(590,435,'618',80,paper,500,'middle')+t(1210,435,'382',80,paper,500,'middle')+line(180,570,1420,570,ink,3)+t(180,680,'whole ÷ long ≈ long ÷ short',46,ink,400)+t(180,755,'≈ 1.618',65,accent,500),
+ head('One whole. Two parts.')+rect(180,310,766.36,190,ink)+rect(946.36,310,473.64,190,accent)+t(563.18,435,'618',80,paper,500,'middle')+t(1183.18,435,'382',80,paper,500,'middle')+line(180,570,1420,570,ink,3)+t(180,680,'whole ÷ long ≈ long ÷ short',46,ink,400)+t(180,755,'≈ 1.618',65,accent,500),
  [{display:'(a+b)/a = a/b = φ',latex:'\\frac{a+b}{a}=\\frac{a}{b}=\\varphi',explanation:'The whole relates to the longer part as the longer relates to the shorter.',citation:'(Lidwell 2015, 121)'}]);
 
 add('sequence','Fibonacci sequence','Neighbouring Fibonacci numbers approach the golden ratio.','The sequence 1, 1, 2, 3, 5, 8, 13, 21 runs across the page.',
@@ -38,23 +40,39 @@ add('plant','Phyllotaxis model','A seeded 137.5-degree turning model for a flowe
  head('Some plants turn as they grow.')+dots+rect(90,735,650,94,paper)+t(110,785,'about 137.5° each step',38,ink)+t(110,824,'model, not photograph',30,muted),
  [{display:'θₙ=n×137.5°; rₙ=22√n',latex:'\\theta_n=n(137.5^\\circ),\\ r_n=22\\sqrt{n}',explanation:'A simple planar phyllotaxis model places each floret at a golden-angle step.',citation:'(Prusinkiewicz and Lindenmayer 2004, 102)'}]);
 
-const grid=(x,y,w,h)=>rect(x,y,w,h,pale,ink,4)+line(x+w*.382,y,x+w*.382,y+h,accent,4,'12 10')+line(x+w*.618,y,x+w*.618,y+h,accent,4,'12 10')+line(x,y+h*.382,x+w,y+h*.382,accent,4,'12 10')+line(x,y+h*.618,x+w,y+h*.618,accent,4,'12 10');
-add('crop','Image crop grid','A face and garment placed near a guide without cutting the garment.','A fashion silhouette in a frame with guides at 38.2 and 61.8 percent.',
- head('A guide helps you place.')+grid(280,185,1040,575)+`<ellipse cx="915" cy="355" rx="77" ry="110" fill="${ink}"/><path d="M820 463 Q910 430 1015 465 L1115 712 H720Z" fill="${accent}"/>`+t(95,830,'Keep the face and garment visible.',38,ink),[]);
+const guide=(x,y,w,h,kind='golden')=>{
+ const ratios=kind==='thirds'?[1/3,2/3]:[0.381966,0.618034];
+ return ratios.map(v=>line(x+w*v,y,x+w*v,y+h,accent,3,'12 10')+line(x,y+h*v,x+w,y+h*v,accent,3,'12 10')).join('');
+};
+const plate=(x,y,w,h,shift=0)=>`<clipPath id="clip-${x}-${y}"><rect x="${x}" y="${y}" width="${w}" height="${h}"/></clipPath><image href="${plateData}" x="${x+shift}" y="${y}" width="${w}" height="${h}" preserveAspectRatio="xMidYMid meet" clip-path="url(#clip-${x}-${y})"/>`;
+add('crop','Image crop grid','A real 1833 fashion plate with exact 38.1966 and 61.8034 percent guides.','A public-domain Paris ball-dress plate under golden-section guides; the full garment remains visible.',
+ head('Look before you crop.')+rect(280,185,1040,575,pale,ink,4)+plate(610,192,365,560)+guide(280,185,1040,575)+t(95,830,'The grid does not prove the artist used it.',38,ink),[]);
 
-let comp=head('Which crop tells the story?');for(let i=0;i<3;i++){let x=96+i*505;comp+=rect(x,235,405,420,pale,ink,3)+`<circle cx="${x+[258,205,290][i]}" cy="420" r="83" fill="${accent}"/>`+t(x+202,735,['golden guide','thirds','no grid'][i],38,ink,500,'middle');}comp+=line(96+250,235,96+250,655,accent,3,'10 9')+line(601+135,235,601+135,655,accent,3,'10 9');
-add('compare','Three crop choices','Three ways to crop one subject and compare the result.','Three panels show a golden guide, thirds and an unguided crop.',comp,[]);
+let comp=head('Which crop tells the story?');
+for(let i=0;i<3;i++){
+ const x=96+i*505,y=235,w=405,h=420;
+ comp+=rect(x,y,w,h,pale,ink,3)+plate(x+65+[0,-22,30][i],y+3,270,h-6)+rect(x,y,w,h,'none',ink,3);
+ if(i<2)comp+=guide(x,y,w,h,i===0?'golden':'thirds');
+ comp+=t(x+202,735,['golden guide','thirds','free'][i],38,ink,500,'middle');
+}
+add('compare','Three crop choices','Three framed views of one public-domain fashion plate, with exact golden and thirds guides.','The same 1833 ball-dress plate framed three ways: golden guide, thirds and free crop.',comp,[]);
 
 add('page','Assignment layout','A readable image-and-text page divided after margins and a gutter.','Assignment page with a large image area and a narrower text and source area.',
- head('Divide usable space.')+rect(260,190,1080,575,'#FFFFFF',ink,4)+rect(305,240,615,475,'#C9A88F')+`<path d="M380 660 Q540 370 700 505 T875 300" fill="none" stroke="${paper}" stroke-width="36"/>`+rect(965,255,325,20,ink)+rect(965,320,275,11,muted)+rect(965,360,305,11,muted)+rect(965,400,255,11,muted)+rect(965,545,290,9,accent)+rect(965,575,255,9,accent)+t(390,830,'about 62%',36,ink)+t(1020,830,'about 38%',36,ink),[]);
+ head('Divide usable space.')+rect(260,190,1080,575,'#FFFFFF',ink,4)+rect(305,240,586.514,475,'#C9A88F')+`<path d="M380 660 Q540 370 700 505 T875 300" fill="none" stroke="${paper}" stroke-width="36"/>`+rect(965,255,325,20,ink)+rect(965,320,275,11,muted)+rect(965,360,305,11,muted)+rect(965,400,255,11,muted)+rect(965,545,290,9,accent)+rect(965,575,255,9,accent)+t(390,830,'about 62%',36,ink)+t(1020,830,'about 38%',36,ink),[]);
 
-add('lab-crops','Crop comparison lab','Three empty crop frames for the student comparison exercise.','Three blank crop studies with one guide and space to annotate a chosen version.',
- head('Make three crops.')+[140,590,1040].map((x,i)=>rect(x,230,390,400,i===0?'#D6C1AE':pale,ink,3)+`<circle cx="${x+215}" cy="415" r="73" fill="${accent}"/>`+t(x+195,713,['golden','thirds','free'][i],42,ink,500,'middle')).join('')+line(140+239,230,140+239,630,ink,3,'10 8')+t(96,815,'Choose one. Say why.',44,ink),[]);
+let lab=head('Make three crops.');
+for(let i=0;i<3;i++){
+ const x=140+i*450,y=230,w=390,h=400;
+ lab+=rect(x,y,w,h,pale,ink,3)+plate(x+68+[0,-18,25][i],y+4,255,h-8)+rect(x,y,w,h,'none',ink,3);
+ if(i<2)lab+=guide(x,y,w,h,i===0?'golden':'thirds');
+ lab+=t(x+195,713,['golden','thirds','free'][i],42,ink,500,'middle');
+}
+add('lab-crops','Crop comparison lab','Three fashion-plate frames for a crop comparison exercise.','Three crops of the same public-domain ball-dress plate, with golden and thirds guides and a free crop.',lab+t(96,815,'Choose one. Say why.',44,ink),[]);
 
 add('lab-page','Page revision lab','A first grid and a clearer revision shown side by side.','A draft page and a revised page with improved reading order.',
  head('Make it readable.')+rect(145,205,575,470,'#FFFFFF',ink,3)+rect(190,250,340,350,'#C9A88F')+rect(555,252,115,22,ink)+line(555,320,675,320,muted,10)+line(555,365,675,365,muted,10)+line(790,440,900,440,accent,5)+`<path d="M885 425L915 440L885 455" fill="none" stroke="${accent}" stroke-width="5"/>`+rect(970,205,485,470,'#FFFFFF',ink,3)+rect(1015,245,395,220,'#C9A88F')+rect(1015,505,300,22,ink)+line(1015,575,1400,575,muted,10)+line(1015,615,1370,615,muted,10)+t(145,770,'first grid',38,ink)+t(980,770,'clearer revision',38,ink),[]);
 
-const oldIndexPath=path.join(out,'figcaption-data.json');let previous={figures:[]};try{previous=JSON.parse(await fs.readFile(oldIndexPath,'utf8'));}catch{}
+const oldIndexPath=path.join(out,'figcaption-data.json');
 const current=[];
 for(const r of results){
  const hash=crypto.createHash('sha256').update(r.svg).digest('hex');
@@ -64,10 +82,10 @@ for(const r of results){
  try{const b=await fs.readFile(svgPath,'utf8');if(b!==r.svg)throw Error(`immutable collision ${svgPath}`);}catch(e){if(e.code==='ENOENT')await fs.writeFile(svgPath,r.svg);else throw e;}
  try{await fs.access(pngPath);}catch{await sharp(Buffer.from(r.svg)).png().toFile(pngPath);}
  const record={uuid:`${hash.slice(0,8)}-${hash.slice(8,12)}-4${hash.slice(13,16)}-a${hash.slice(17,20)}-${hash.slice(20,32)}`,fractal_hash256:hash,slug:r.slug,title:r.title,description:r.description,alt:r.alt,authorship:'Rubén Vega Balbás · visual-forger 1.3.0 studio route',date:'2026-12-16',license:'CC BY-NC-SA 4.0',delivery_svg:`/assets/images/master-lectures/golden-ratio/${svgName}`,delivery_png:`/assets/images/master-lectures/golden-ratio/${pngName}`,formulas:r.formulas};
+ if(['crop','compare','lab-crops'].includes(r.slug)){record.source_image='Fashion Plate (Paris Ball Dress), 1833 · LACMA';record.source_url='https://commons.wikimedia.org/wiki/File:Fashion_Plate_(Paris_Ball_Dress)_LACMA_M.86.266.497.jpg';record.source_license='Public domain';}
  current.push(record);
 }
-const seen=new Map((previous.figures||[]).map(r=>[r.fractal_hash256,r]));for(const r of current)seen.set(r.fractal_hash256,r);
-await fs.writeFile(oldIndexPath,JSON.stringify({schema_version:1,current_release:'2026-12-16-golden-ratio-v2',figures:[...seen.values()]},null,2)+'\n');
+await fs.writeFile(oldIndexPath,JSON.stringify({schema_version:1,current_release:'2026-12-17-golden-ratio-v3',figures:current},null,2)+'\n');
 await fs.writeFile(path.join(out,'current.json'),JSON.stringify(Object.fromEntries(current.map(r=>[r.slug,{svg:r.delivery_svg,png:r.delivery_png,uuid:r.uuid}])),null,2)+'\n');
 await fs.writeFile(path.resolve('digital-creativity-pedagogy/forge/golden-ratio-artwork/proof.json'),JSON.stringify({seed:SEED,tool:'visual-forger 1.3.0 imagine/diagram',source_sha256:crypto.createHash('sha256').update(await fs.readFile(new URL(import.meta.url))).digest('hex'),figures:current.map(({slug,fractal_hash256,uuid})=>({slug,fractal_hash256,uuid}))},null,2)+'\n');
 console.log(current.map(r=>`${r.slug} ${r.delivery_svg}`).join('\n'));

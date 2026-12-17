@@ -1,8 +1,8 @@
 {
   "split": {
-    "svg": "/assets/images/master-lectures/golden-ratio/gr-split-55d90ca395df.svg",
-    "png": "/assets/images/master-lectures/golden-ratio/gr-split-55d90ca395df.png",
-    "uuid": "55d90ca3-95df-4c50-aeea-bfec4ee1c824"
+    "svg": "/assets/images/master-lectures/golden-ratio/gr-split-bd80565e06dd.svg",
+    "png": "/assets/images/master-lectures/golden-ratio/gr-split-bd80565e06dd.png",
+    "uuid": "bd80565e-06dd-4206-aa6a-f9dc02fbe9c4"
   },
   "sequence": {
     "svg": "/assets/images/master-lectures/golden-ratio/gr-sequence-69a89f017a0a.svg",
@@ -25,24 +25,24 @@
     "uuid": "398adf45-8e53-42b1-a0e3-630b284acc37"
   },
   "crop": {
-    "svg": "/assets/images/master-lectures/golden-ratio/gr-crop-83b49402618c.svg",
-    "png": "/assets/images/master-lectures/golden-ratio/gr-crop-83b49402618c.png",
-    "uuid": "83b49402-618c-46d2-a154-553f10d10002"
+    "svg": "/assets/images/master-lectures/golden-ratio/gr-crop-d8448a4395f0.svg",
+    "png": "/assets/images/master-lectures/golden-ratio/gr-crop-d8448a4395f0.png",
+    "uuid": "d8448a43-95f0-4ee2-a415-f390410ef972"
   },
   "compare": {
-    "svg": "/assets/images/master-lectures/golden-ratio/gr-compare-b03ed570245d.svg",
-    "png": "/assets/images/master-lectures/golden-ratio/gr-compare-b03ed570245d.png",
-    "uuid": "b03ed570-245d-47ed-ade5-aa6f9ca90d58"
+    "svg": "/assets/images/master-lectures/golden-ratio/gr-compare-536b8a7a5844.svg",
+    "png": "/assets/images/master-lectures/golden-ratio/gr-compare-536b8a7a5844.png",
+    "uuid": "536b8a7a-5844-40be-af59-f9c0672c515c"
   },
   "page": {
-    "svg": "/assets/images/master-lectures/golden-ratio/gr-page-9fde15861cee.svg",
-    "png": "/assets/images/master-lectures/golden-ratio/gr-page-9fde15861cee.png",
-    "uuid": "9fde1586-1cee-4fb9-aa80-fece988845f7"
+    "svg": "/assets/images/master-lectures/golden-ratio/gr-page-211f1bf27c52.svg",
+    "png": "/assets/images/master-lectures/golden-ratio/gr-page-211f1bf27c52.png",
+    "uuid": "211f1bf2-7c52-4e07-a39a-31a46e03e838"
   },
   "lab-crops": {
-    "svg": "/assets/images/master-lectures/golden-ratio/gr-lab-crops-22c1aeadac3a.svg",
-    "png": "/assets/images/master-lectures/golden-ratio/gr-lab-crops-22c1aeadac3a.png",
-    "uuid": "22c1aead-ac3a-4dbc-a507-c24819ec5f10"
+    "svg": "/assets/images/master-lectures/golden-ratio/gr-lab-crops-befb6fc23859.svg",
+    "png": "/assets/images/master-lectures/golden-ratio/gr-lab-crops-befb6fc23859.png",
+    "uuid": "befb6fc2-3859-4d79-a64a-0aa7740a25a7"
   },
   "lab-page": {
     "svg": "/assets/images/master-lectures/golden-ratio/gr-lab-page-d14ad459db31.svg",
