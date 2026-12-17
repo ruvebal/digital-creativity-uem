@@ -1,0 +1,11 @@
+{
+  "title": "The Algorithmic Beauty of Plants",
+  "authors": [
+    {"family": "Prusinkiewicz", "given": "Przemyslaw", "role": "author"},
+    {"family": "Lindenmayer", "given": "Aristid", "role": "author"}
+  ],
+  "year": 2004,
+  "publisher": "Springer-Verlag",
+  "evidence": "Vault PDF title page names the two authors; PDF page 2 states this is the 2004 electronic version of the book published by Springer-Verlag New York in 1990 and reprinted 1996. Springer book page https://link.springer.com/book/10.1007/978-1-4613-8476-2 cross-checks authors and title.",
+  "curator": "Codex, source-checked for golden-ratio masterclass 2026-12-16"
+}

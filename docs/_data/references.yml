@@ -412,12 +412,28 @@ bertol-2016:
 pacioli-1889:
   sort: "Pacioli Luca Winterberg 1889"
   year: 1889
-  edition_note: "Winterberg critical edition of Divina proportione; coat ready — spot-check pages before lesson body quotes."
+  edition_note: "Winterberg critical edition of Divina proportione."
   edition_used: "Carl Graeser (Vienna) Quellenschriften PDF, 1889."
   chicago: >-
     Pacioli, Luca. 1889. *Divina proportione: Die Lehre vom Goldenen Schnitt*. Edited and
     translated by Constantin Winterberg. Quellenschriften für Kunstgeschichte und Kunsttechnik.
     Vienna: Carl Graeser.
+
+lidwell-2015:
+  sort: "Lidwell William 2015"
+  year: 2015
+  chicago: >-
+    Lidwell, William, Kritina Holden, and Jill Butler. 2015. *The Pocket Universal Principles of Design*.
+    Rockport Publishers. <a href="https://www.quarto.com/books/9781631590405/the-pocket-universal-principles-of-design" target="_blank" rel="noopener noreferrer">Publisher record</a>.
+
+prusinkiewicz-lindenmayer-2004:
+  sort: "Prusinkiewicz Przemyslaw Lindenmayer Aristid 2004"
+  year: 2004
+  edition_used: "2004 electronic version of the 1990 Springer-Verlag book."
+  chicago: >-
+    Prusinkiewicz, Przemyslaw, and Aristid Lindenmayer. 2004. *The Algorithmic Beauty of Plants*.
+    Electronic edition of the 1990 book. Springer-Verlag.
+    <a href="https://algorithmicbotany.org/papers/" target="_blank" rel="noopener noreferrer">Author's publication page</a>.
 
 panofsky-1993:
   sort: "Panofsky Erwin 1993"

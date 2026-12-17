@@ -1,0 +1,348 @@
+---
+layout: null
+---
+{
+  "schema_version": 2,
+  "locale": "en",
+  "course_id": "dci",
+  "unit_id": "ML-GR",
+  "unit_label": "Master Lecture · The golden ratio",
+  "media_selection": {
+    "unit_id": "ML-GR",
+    "project_id": "ml",
+    "collection": "unit-accepted",
+    "strategy": "course-diagrams-and-reviewed-fashion-portrait",
+    "description": "Ten content-addressed visual-forger course diagrams; one previously accepted I.7 fashion portrait."
+  },
+  "assets": [],
+  "slides": [
+    {
+      "slide_id": "cover",
+      "slide_role": "unit_cover",
+      "background_kind": "geometrical",
+      "heading": "Can a **number** make an image harmonious?",
+      "sentence": "Learn the golden ratio, then test it against a fashion crop and an assignment page.",
+      "notes": "Open with an ordinary crop and ask students where they look first.",
+      "semantic_tags": {
+        "themes": [
+          "composition",
+          "fashion-image"
+        ],
+        "cidoc": [
+          "crm:E33_Linguistic_Object"
+        ],
+        "getty_aat": [
+          "design"
+        ],
+        "dcterms": [
+          "dcterms:type=Text"
+        ]
+      }
+    },
+    {
+      "slide_id": "ratio",
+      "slide_role": "masterclass",
+      "background_kind": "none",
+      "heading": "A ratio **compares** lengths",
+      "sentence": "The golden split makes the **whole to long** relationship match the **long to short** relationship.",
+      "figure": {
+        "src": "/assets/images/master-lectures/golden-ratio/gr-split-55d90ca395df.svg",
+        "alt": "A 1000 unit bar split into 618 and 382 units.",
+        "placement": "full",
+        "caption": "Course diagram · Rubén Vega Balbás · CC BY-NC-SA 4.0"
+      },
+      "image_brief": "A 1000 unit bar split into 618 and 382 units.",
+      "notes": "Say 1000 ÷ 618 and 618 ÷ 382 aloud; round to 1.618."
+    },
+    {
+      "slide_id": "interidea-tao-ratio",
+      "slide_role": "masterclass",
+      "background_kind": "diagram",
+      "heading": "The Tao of the Golden Ratio",
+      "sentence": "",
+      "quote": "A ratio is a ruler, not a judge.",
+      "quote_origin": "tao_invented",
+      "citation": {
+        "label": "(studio proposal; not a canonical Tao entry)",
+        "href": "/lessons/en/master-lectures/golden-ratio/#tao-ratio"
+      },
+      "image_brief": "Quiet geometric course background supports a short studio thought.",
+      "notes": "Ask a student what this sentence means for their own image or page.",
+      "semantic_tags": {
+        "themes": [
+          "proportion",
+          "judgement"
+        ],
+        "cidoc": [
+          "crm:E33_Linguistic_Object"
+        ],
+        "getty_aat": [
+          "aphorisms"
+        ],
+        "dcterms": [
+          "dcterms:type=Text"
+        ]
+      }
+    },
+    {
+      "slide_id": "fibonacci",
+      "slide_role": "masterclass",
+      "background_kind": "none",
+      "heading": "Fibonacci is a **sequence**",
+      "sentence": "Each number adds the previous two; neighbouring ratios **approach** 1.618.",
+      "figure": {
+        "src": "/assets/images/master-lectures/golden-ratio/gr-sequence-69a89f017a0a.svg",
+        "alt": "Fibonacci numbers 1 1 2 3 5 8 13 21 and neighbouring ratios.",
+        "placement": "full",
+        "caption": "Course diagram · Rubén Vega Balbás · CC BY-NC-SA 4.0"
+      },
+      "image_brief": "Fibonacci numbers 1 1 2 3 5 8 13 21 and neighbouring ratios.",
+      "notes": "Ask students to produce the next term, 34."
+    },
+    {
+      "slide_id": "spiral",
+      "slide_role": "masterclass",
+      "background_kind": "none",
+      "heading": "A spiral is an approximation",
+      "sentence": "Quarter-circle arcs in Fibonacci squares make a visual spiral; they do not prove a plant or artwork follows it.",
+      "figure": {
+        "src": "/assets/images/master-lectures/golden-ratio/gr-spiral-76c9419ccddf.svg",
+        "alt": "Fibonacci squares 8, 5, 3, 2, 1 and 1 tiled with quarter-circle arcs as an approximate spiral.",
+        "placement": "full",
+        "caption": "Course diagram · Rubén Vega Balbás · CC BY-NC-SA 4.0"
+      },
+      "image_brief": "Fibonacci square tiling and approximate spiral; mathematical relation without universal claim.",
+      "notes": "Ask: is this exactly a golden rectangle? 13/8 is 1.625, only an approximation."
+    },
+    {
+      "slide_id": "history",
+      "slide_role": "masterclass",
+      "background_kind": "none",
+      "heading": "The idea has a **history**",
+      "sentence": "Greek geometry described the division; Pacioli gave it a Renaissance treatment in *Divina proportione*.",
+      "notes": "Pacioli 1889, 1 is the verified historical source. Do not claim every painting used the ratio.",
+      "figure": {
+        "src": "/assets/images/master-lectures/golden-ratio/gr-history-f6f51609a140.svg",
+        "alt": "Timeline from Greek geometry through Pacioli to present use; attribution requires evidence.",
+        "placement": "full",
+        "caption": "Course diagram · Rubén Vega Balbás · CC BY-NC-SA 4.0"
+      },
+      "image_brief": "Historical timeline distinguishing documented mathematics from claims about artist intention."
+    },
+    {
+      "slide_id": "nature",
+      "slide_role": "masterclass",
+      "background_kind": "none",
+      "heading": "Some plants show a **golden angle**",
+      "sentence": "In some flower heads, new florets turn about **137.5°**; the visible spiral counts depend on where you look.",
+      "figure": {
+        "src": "/assets/images/master-lectures/golden-ratio/gr-plant-398adf458e53.svg",
+        "alt": "Computer model of florets placed at 137.5 degree intervals.",
+        "placement": "full",
+        "caption": "Course diagram · Rubén Vega Balbás · CC BY-NC-SA 4.0"
+      },
+      "image_brief": "Computer model of florets placed at 137.5 degree intervals.",
+      "notes": "Identify the image as a model; do not generalize to every shell, leaf or face."
+    },
+    {
+      "slide_id": "interidea-tao-plant",
+      "slide_role": "masterclass",
+      "background_kind": "diagram",
+      "heading": "The Tao of the Golden Ratio",
+      "sentence": "",
+      "quote": "The seed turns. The pattern grows. The plant never reads the formula.",
+      "quote_origin": "tao_invented",
+      "citation": {
+        "label": "(studio proposal; not a canonical Tao entry)",
+        "href": "/lessons/en/master-lectures/golden-ratio/#tao-plant"
+      },
+      "image_brief": "Quiet geometric course background supports a short studio thought.",
+      "notes": "Ask a student what this sentence means for their own image or page.",
+      "semantic_tags": {
+        "themes": [
+          "proportion",
+          "judgement"
+        ],
+        "cidoc": [
+          "crm:E33_Linguistic_Object"
+        ],
+        "getty_aat": [
+          "aphorisms"
+        ],
+        "dcterms": [
+          "dcterms:type=Text"
+        ]
+      }
+    },
+    {
+      "slide_id": "fashion",
+      "slide_role": "masterclass",
+      "background_kind": "none",
+      "heading": "Look at the **portrait** before the grid",
+      "sentence": "Describe the dress, face, empty space and reading path before asking whether a golden guide helps.",
+      "figure": {
+        "src": "/assets/images/deck-media/0ea58e6808552cec.webp",
+        "alt": "Benet Mercadé portrait of a seated woman in a red dress.",
+        "placement": "full",
+        "caption": "Benet Mercadé · Museu Nacional d’Art de Catalunya / Wikimedia Commons · public domain in the EU"
+      },
+      "image_brief": "Benet Mercadé portrait of a seated woman in a red dress.",
+      "notes": "Describe the composition before the grid. Do not claim that Mercadé used phi."
+    },
+    {
+      "slide_id": "crop",
+      "slide_role": "masterclass",
+      "background_kind": "none",
+      "heading": "A guide can place a **focal point**",
+      "sentence": "Set guides at **38.2% and 61.8%**, then protect the face, garment and text safe area.",
+      "figure": {
+        "src": "/assets/images/master-lectures/golden-ratio/gr-crop-83b49402618c.svg",
+        "alt": "Illustrated fashion portrait frame with guides at 38.2 and 61.8 percent.",
+        "placement": "full",
+        "caption": "Course diagram · Rubén Vega Balbás · CC BY-NC-SA 4.0"
+      },
+      "image_brief": "Illustrated fashion portrait frame with guides at 38.2 and 61.8 percent.",
+      "notes": "For 1200 px width, guides fall near 458 and 742 px."
+    },
+    {
+      "slide_id": "interidea-tao-crop",
+      "slide_role": "masterclass",
+      "background_kind": "diagram",
+      "heading": "The Tao of the Golden Ratio",
+      "sentence": "",
+      "quote": "Place the image. Then let the eye argue back.",
+      "quote_origin": "tao_invented",
+      "citation": {
+        "label": "(studio proposal; not a canonical Tao entry)",
+        "href": "/lessons/en/master-lectures/golden-ratio/#tao-crop"
+      },
+      "image_brief": "Quiet geometric course background supports a short studio thought.",
+      "notes": "Ask a student what this sentence means for their own image or page.",
+      "semantic_tags": {
+        "themes": [
+          "proportion",
+          "judgement"
+        ],
+        "cidoc": [
+          "crm:E33_Linguistic_Object"
+        ],
+        "getty_aat": [
+          "aphorisms"
+        ],
+        "dcterms": [
+          "dcterms:type=Text"
+        ]
+      }
+    },
+    {
+      "slide_id": "compare",
+      "slide_role": "masterclass",
+      "background_kind": "none",
+      "heading": "Compare three **honest** crops",
+      "sentence": "A golden guide, thirds and no grid can all work; choose the crop that best communicates your purpose.",
+      "figure": {
+        "src": "/assets/images/master-lectures/golden-ratio/gr-compare-b03ed570245d.svg",
+        "alt": "Golden guide, thirds and unguided examples side by side.",
+        "placement": "full",
+        "caption": "Course diagram · Rubén Vega Balbás · CC BY-NC-SA 4.0"
+      },
+      "image_brief": "Golden guide, thirds and unguided examples side by side.",
+      "notes": "Judge hierarchy, garment visibility and whitespace."
+    },
+    {
+      "slide_id": "layout",
+      "slide_role": "masterclass",
+      "background_kind": "none",
+      "heading": "Use the ratio for a **readable page**",
+      "sentence": "After margins and gutter, try **62%** for the main image or argument and **38%** for process and credit.",
+      "figure": {
+        "src": "/assets/images/master-lectures/golden-ratio/gr-page-9fde15861cee.svg",
+        "alt": "Assignment spread with a larger image column and smaller process and credit column.",
+        "placement": "full",
+        "caption": "Course diagram · Rubén Vega Balbás · CC BY-NC-SA 4.0"
+      },
+      "image_brief": "Assignment spread with a larger image column and smaller process and credit column.",
+      "notes": "For 1200 px usable width and 24 px gutter: 727 and 449 px; stack on mobile."
+    },
+    {
+      "slide_id": "interidea-tao-page",
+      "slide_role": "masterclass",
+      "background_kind": "diagram",
+      "heading": "The Tao of the Golden Ratio",
+      "sentence": "",
+      "quote": "If the page cannot be read, the ratio has failed.",
+      "quote_origin": "tao_invented",
+      "citation": {
+        "label": "(studio proposal; not a canonical Tao entry)",
+        "href": "/lessons/en/master-lectures/golden-ratio/#tao-page"
+      },
+      "image_brief": "Quiet geometric course background supports a short studio thought.",
+      "notes": "Ask a student what this sentence means for their own image or page.",
+      "semantic_tags": {
+        "themes": [
+          "proportion",
+          "judgement"
+        ],
+        "cidoc": [
+          "crm:E33_Linguistic_Object"
+        ],
+        "getty_aat": [
+          "aphorisms"
+        ],
+        "dcterms": [
+          "dcterms:type=Text"
+        ]
+      }
+    },
+    {
+      "slide_id": "lab-opener",
+      "slide_role": "lab_opener",
+      "background_kind": "geometrical",
+      "heading": "Lab · two portfolio studies",
+      "sentence": "Measure, make, compare and explain. Both studies enter your portfolio index.",
+      "notes": ""
+    },
+    {
+      "slide_id": "lab-1",
+      "slide_role": "lab_exercise",
+      "background_kind": "none",
+      "heading": "1 · One image, **three crops**",
+      "sentence": "Make three crops of one fashion image. Pick the best one and explain why.",
+      "figure": {
+        "src": "/assets/images/master-lectures/golden-ratio/gr-lab-crops-22c1aeadac3a.svg",
+        "alt": "Three crop cards to export and compare during the lab.",
+        "placement": "full",
+        "caption": "Course diagram · Rubén Vega Balbás · CC BY-NC-SA 4.0"
+      },
+      "image_brief": "Comparison of three possible crop systems.",
+      "notes": "Image and credit stay with the portfolio entry. Explain one deliberate departure from a grid.",
+      "portfolio_bound": true,
+      "portfolio_trace": "Save the comparison and your three-sentence reason in your portfolio."
+    },
+    {
+      "slide_id": "lab-2",
+      "slide_role": "lab_exercise",
+      "background_kind": "none",
+      "heading": "2 · One page, **two states**",
+      "sentence": "Make a page with an image, a short explanation and a credit. Revise it for reading.",
+      "figure": {
+        "src": "/assets/images/master-lectures/golden-ratio/gr-lab-page-d14ad459db31.svg",
+        "alt": "Assignment page before and after a readability revision.",
+        "placement": "full",
+        "caption": "Course diagram · Rubén Vega Balbás · CC BY-NC-SA 4.0"
+      },
+      "image_brief": "Assignment page with a large visual area and smaller source and process column.",
+      "notes": "Require image credit and AI declaration; No AI tools used is valid.",
+      "portfolio_bound": true,
+      "portfolio_trace": "Save both pages and your three-sentence reason in your portfolio."
+    },
+    {
+      "slide_id": "outro",
+      "slide_role": "outro",
+      "background_kind": "geometrical",
+      "heading": "Harmony is a **judgement**",
+      "sentence": "Keep the ratio when it helps the image and the reader; change it when clarity asks you to.",
+      "notes": "Share one choice the grid helped and one you changed."
+    }
+  ]
+}

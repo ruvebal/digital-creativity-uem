@@ -1,0 +1,42 @@
+---
+description: Transversal golden-ratio master class for CD I fashion composition; beginner mathematics, history, nature, image framing and assignment layout
+globs: 'docs/lessons/en/master-lectures/golden-ratio/**,docs/tracks/en/uem/2627-ml/golden-ratio/**'
+alwaysApply: false
+---
+
+# GOLDEN RATIO MASTER CLASS FORGE
+
+## Contract and place
+
+This is a transversal master lecture attached to CD I I.7, **“Fuentes y referencias compositivas en el diseño de moda”** (2026–27 official PDF, p. 3; cloned guide `cv/guides/1-creacion-digital-i.json`). It adds no institutional hours or assessment weight. Use the existing I.7 session allocation if taught there. The intended novice arc is **see → construct → distinguish → compose → compare → justify**.
+
+## Teaching thesis
+
+The golden ratio is a *relationship between lengths*: if a line has long part `a` and short part `b`, `(a+b)/a = a/b = φ ≈ 1.618`. The smaller share of the whole is `1/φ² ≈ .382`; the larger is `1/φ ≈ .618`. Fibonacci numbers are a separate recurrence, `1, 1, 2, 3, 5, 8…`; ratios of neighbours approach φ. A quarter-circle chain drawn through Fibonacci squares is an approximation to a logarithmic spiral, not an archaeological proof that an artwork was built with one.
+
+## Sequence for the professor and the deck
+
+1. **Look:** place a 61.8% line on an ordinary rectangle; ask students what changed.
+2. **Construct:** split 1000 px into 618 + 382; compute an 800 px height as `800 / φ ≈ 494 px` for a golden crop. Explain rounding.
+3. **History:** Euclid's extreme and mean ratio precedes the modern name; Pacioli's *Divina proportione* provides a documented Renaissance treatment. Distinguish documentation from retrospective overlays. The 1889 Winterberg edition is a verified Ahmes citation, not evidence that every Renaissance painting used φ.
+4. **Nature:** the ~137.5° divergence and Fibonacci parastichy counts occur in some flower heads. Show a generated phyllotaxis model as a **model**, not a photograph and not a universal biological law.
+5. **Art and fashion:** analyse a credited fashion portrait for hierarchy, negative space and garment silhouette. Draw a transparent 0.382/0.618 grid over it; record what it reveals and what it hides. Never claim artist intent from visual coincidence.
+6. **Digital image workflow:** choose a subject and delivery aspect ratio; enable guides at 38.2% and 61.8% in both axes; place one focal feature near an intersection; protect face/garment and text safe areas; export a clean and an annotated version. Compare to thirds and an unguided crop.
+7. **Assignment layout workflow:** divide a content area into roughly 62/38 columns *after* margins and gutter; put primary image or argument in the larger area, source/process/metadata in the smaller; test reading order, legibility, mobile stack and accessibility. A ratio never overrides readable type.
+8. **Critique:** ask whether a composition communicates its purpose better. Record one deliberate departure from the grid.
+
+## Deck image law
+
+Use full-slide visual-forger course diagrams for the split, Fibonacci relation, phyllotaxis model, crop grid and assignment layout. Source and outputs are indexed in `golden-ratio-artwork/` and `docs/assets/images/master-lectures/golden-ratio/`. Include one previously accepted, credited fashion portrait from I.7. The photograph remains unaltered in its lesson figure; overlays are separate course diagrams. Each image gets alt text and a source/credit. No decorative “golden spiral” pasted over unrelated artworks. `lab_opener` and `outro` are geometrical. Two portfolio-bound Lab tasks only: **crop comparison** and **assignment page**. Four brief Tao studio proposals act as inter-ideas; they are not canonical TTOD entries until human acceptance.
+
+## Grounding receipt · 2026-12-16
+
+- Official PDF checked live: `https://universidadeuropea.es/myfiles/pr/9729001103.pdf`, pp. 3–4; 150 h course total, 10 h classes magistrales.
+- Profield: `runs/dc-fashion-composition-references-pedagogy/20260822/digest.md` establishes critical visual reference selection; `runs/dc-2d-image-craft-pedagogy/20260816/pass1.edited.md` supports software work embedded in visual problems. These are research routing, never public citations.
+- Athanor discovery and Ahmes citation receipt: [`../grounding/golden-ratio/ATHANOR-AHMES-RECEIPT.md`](../grounding/golden-ratio/ATHANOR-AHMES-RECEIPT.md). Scoped Athanor searches now return Lidwell, Pacioli, and Prusinkiewicz/Lindenmayer pointers after two vault injections.
+- Ahmes safe: Pacioli/Winterberg coat `52954462`, nodes `78265f6f-d695-5d53-b8f1-240130a2859b` and `921f38a8-7db5-586d-af06-0c5367c5ca9a`; Lidwell et al. coat `2d1a2580`, nodes `93323346-201c-5ca3-a567-b4bef3df60a2` and `827ae329-1cb8-5773-b9d7-af026e0b12ac`; Prusinkiewicz/Lindenmayer coat `18843e8f`, node `7a71c3e0-9742-5edf-91d1-beeeb5c06946`. All resolve evaluator-safe after source-backed curated metadata repairs. Plant public citation uses printed p. 102 rather than PDF p. 109.
+- External checking (research lead only): 2015 *Scientific Reports* model of golden-angle phyllotaxis, DOI 10.1038/srep15358; 2024 *Symmetry* preference study, DOI 10.3390/sym16030333. The deck makes no stronger universal claim.
+
+## Acceptance
+
+Learner can explain φ without prior knowledge; distinguish Fibonacci sequence, golden rectangle, approximate spiral and golden angle; make a measured crop and a readable assignment layout; explain when the grid helped and when it did not. Run `npm run validate:decks`, `npm run build`, publication/citation gates and inspect the deck at projection size.

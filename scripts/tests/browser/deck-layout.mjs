@@ -48,7 +48,7 @@ const CLAMPS = JSON.stringify({
   h1: { min: Number(h1Clamp[1]), vw: Number(h1Clamp[2]), max: Number(h1Clamp[3]), unit: 'rem' },
 });
 // Wave-1 only (TECHNICAL-DIRECTOR A1 / FINDINGS B4): CD I I.1–I.5 + FIA master lecture.
-const decks = [
+const defaultDecks = [
   '/tracks/dci/i-1-fashion-image/',
   '/tracks/dci/i-2-2d-drawing/',
   '/tracks/dci/i-3-color-bitmaps/',
@@ -56,6 +56,7 @@ const decks = [
   '/tracks/dci/i-5-three-dimensional-form/',
   '/master-lectures/fashion-image-analysis/',
 ];
+const decks = process.env.DECK_LAYOUT_ONLY ? process.env.DECK_LAYOUT_ONLY.split(',') : defaultDecks;
 
 function findChrome() {
   const candidates = [process.env.CHROME, '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
@@ -145,7 +146,7 @@ const PROBE = `(async () => {
     const timer = box(s.querySelector('.slide-timer'));
     const fail = [];
     if (!toggle) fail.push('card toggle missing');
-    if (!capEl && s.dataset.backgroundKind !== 'none') fail.push('caption missing');
+    if (!capEl && !s.querySelector('.student-media-figure-full figcaption') && s.dataset.backgroundKind !== 'none') fail.push('caption missing');
     if (card && !inside(card, sec)) fail.push('card outside section ' + JSON.stringify({ card, sec }));
     if (card && !inside(card, vp)) fail.push('card outside viewport');
     if (cap && !inside(cap, vp)) fail.push('caption outside viewport');
