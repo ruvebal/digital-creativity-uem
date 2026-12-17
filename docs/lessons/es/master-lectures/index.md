@@ -14,6 +14,7 @@ description: 'Master lectures transversales de análisis para Creación Digital 
 | Master Lecture | Lección | Presentación |
 | --- | --- | --- |
 | **Morfología de la imagen** | [Lesson (EN)]({{ '/lessons/en/master-lectures/image-morphology/' | relative_url }}) | [Deck]({{ '/master-lectures/image-morphology/' | relative_url }}) |
+| **La proporción áurea: de la idea a la imagen** | [Lesson (EN)]({{ '/lessons/en/master-lectures/golden-ratio/' | relative_url }}) | [Deck (EN)]({{ '/master-lectures/golden-ratio/' | relative_url }}) |
 | **Análisis de imagen de moda** | [Lección]({{ '/lessons/es/nuevos-medios-moda/special-analisis-imagen-moda/' | relative_url }}) | [Deck]({{ '/master-lectures/fashion-image-analysis/' | relative_url }}) |
 | **Drawing Prada: Animated by Hand** | [Lección (ES)]({{ '/lessons/es/master-lectures/drawing-prada-animated-by-hand/' | relative_url }}) · [EN]({{ '/lessons/en/master-lectures/drawing-prada-animated-by-hand/' | relative_url }}) | [Deck (ES)]({{ '/master-lectures/drawing-prada/' | relative_url }}) · [EN]({{ '/master-lectures/drawing-prada/en/' | relative_url }}) |
 | **Desigual · Cohorte 2026** | [Lección (ES)]({{ '/lessons/es/master-lectures/desigual-cohort-campaigns/' | relative_url }}) · [EN]({{ '/lessons/en/master-lectures/desigual-cohort-campaigns/' | relative_url }}) | [Deck (ES)]({{ '/master-lectures/desigual-cohort/' | relative_url }}) · [EN]({{ '/master-lectures/desigual-cohort/en/' | relative_url }}) |

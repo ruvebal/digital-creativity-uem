@@ -35,8 +35,9 @@ slug: nm-lessons-hub
     <p class="nm-hub__status-note">U1–U6 incluyen lección y diapositivas. Las entregas, rúbricas y fechas están en Canvas.</p>
   </section>
   <section class="nm-hub__section nm-hub__lectures" aria-labelledby="lectures">
-    <div class="nm-hub__section-heading"><div><p class="nm-hub__eyebrow">Para ir más allá · En inglés</p><h2 id="lectures">Master Lectures</h2></div><p>Dos métodos de análisis transversales para observar la imagen con más atención.</p></div>
+    <div class="nm-hub__section-heading"><div><p class="nm-hub__eyebrow">Para ir más allá · En inglés</p><h2 id="lectures">Master Lectures</h2></div><p>Tres métodos transversales para observar y componer imágenes con más atención.</p></div>
     <div class="nm-hub__lecture-grid">
+      <article><h3>La proporción áurea</h3><p>Composición de imágenes y páginas; prueba el resultado con tus ojos.</p><div class="nm-unit__actions"><a href="{{ '/lessons/en/master-lectures/golden-ratio/' | relative_url }}">Lesson (EN) →</a><a href="{{ '/master-lectures/golden-ratio/' | relative_url }}">Diapositivas ↗</a></div></article>
       <article><h3>Fashion image analysis</h3><p>Una guía para analizar imágenes de moda.</p><div class="nm-unit__actions"><a href="{{ '/lessons/en/master-lectures/fashion-image-analysis/' | relative_url }}">Lesson (EN) →</a><a href="{{ '/master-lectures/fashion-image-analysis/' | relative_url }}">Diapositivas ↗</a></div></article>
       <article><h3>Image morphology</h3><p>Una aproximación a la forma de la imagen.</p><div class="nm-unit__actions"><a href="{{ '/lessons/en/master-lectures/image-morphology/' | relative_url }}">Lesson (EN) →</a><a href="{{ '/master-lectures/image-morphology/' | relative_url }}">Diapositivas ↗</a></div></article>
     </div>

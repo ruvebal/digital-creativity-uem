@@ -332,6 +332,20 @@
   track: nuevos-medios-moda
   unit_id: U6
 
+- slug: golden-ratio
+  title:
+    en: 'Master Lecture · The golden ratio: from idea to image'
+    es: 'Master Lecture · La proporción áurea: de la idea a la imagen'
+  path:
+    en: /lessons/en/master-lectures/golden-ratio/
+  file:
+    en: lessons/en/master-lectures/golden-ratio/index.md
+  status:
+    en: pilot
+  type: master-lecture
+  track: master-lectures
+  unit_id: ML-GR
+
 - slug: fashion-image-analysis
   title:
     en: 'Master Lecture · Fashion image analysis'

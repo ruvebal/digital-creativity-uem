@@ -96,6 +96,7 @@ Método de análisis compartido — **no** es una fila CONTENIDOS / Canvas. La v
 
 | Master Lecture | Lesson | Slideshow |
 | --- | --- | --- |
+| **La proporción áurea: de la idea a la imagen** | [Lesson (EN)]({{ '/lessons/en/master-lectures/golden-ratio/' | relative_url }}) | [Deck (EN)]({{ '/master-lectures/golden-ratio/' | relative_url }}) |
 | **Fashion image analysis** | [Lesson (EN)]({{ '/lessons/en/master-lectures/fashion-image-analysis/' | relative_url }}) | [Deck (EN)]({{ '/master-lectures/fashion-image-analysis/' | relative_url }}) |
 
 **Estado U1–U4:** forjadas (Masterclass + deck Reveal · campañas del ledger). U5–U6 aún andamiaje. Master Lecture de imagen de moda: pilot EN.

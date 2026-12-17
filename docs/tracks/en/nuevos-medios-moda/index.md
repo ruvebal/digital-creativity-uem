@@ -55,6 +55,7 @@ Shared analysis method — **not** a Canvas unit ID. Prefer the English master l
 
 | Master Lecture | Lesson | Slideshow |
 | --- | --- | --- |
+| **The golden ratio: from idea to image** | [Lesson]({{ '/lessons/en/master-lectures/golden-ratio/' | relative_url }}) | [Deck]({{ '/master-lectures/golden-ratio/' | relative_url }}) |
 | **Fashion image analysis** | [Lesson]({{ '/lessons/en/master-lectures/fashion-image-analysis/' | relative_url }}) | [Deck]({{ '/master-lectures/fashion-image-analysis/' | relative_url }}) |
 
 **U1–U3 forged** (Masterclass + Reveal decks on the ES track). U4–U6 still scaffold. Teaching language for units remains Spanish — prefer the [ES track]({{ '/tracks/es/nuevos-medios-moda/' | relative_url }}). The fashion-image **Master Lecture** is English.
