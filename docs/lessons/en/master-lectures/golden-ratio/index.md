@@ -35,6 +35,10 @@ TTOD: four studio proposals staged through ttod-bridge; none accepted into canon
 
 **In-class deck:** [open the slides]({{ '/master-lectures/golden-ratio/' | relative_url }})
 
+**Explore:** <a href="https://en.wikipedia.org/wiki/Golden_ratio" target="_blank" rel="noopener noreferrer">Golden ratio on Wikipedia</a>.
+
+The deck cover uses <a href="https://commons.wikimedia.org/wiki/File:GoldenSquare_6.png" target="_blank" rel="noopener noreferrer"><em>GoldenSquare 6</em> by Zilverspreeuw</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>. The original diagram is intact; the course title and arrangement were added.
+
 This lesson connects to [I.7 Fashion references]({{ '/lessons/en/digital-creativity-i/i-7-fashion-references/' | relative_url }}).
 
 </div>
@@ -46,7 +50,7 @@ A **ratio** compares lengths. If one side is twice another, the ratio is `2:1`.
 The **golden ratio** is about `1.618:1`. Cut a line of 1000 parts into about **618** and **382**. The whole compared with 618 is about the same as 618 compared with 382.
 
 <figure class="lesson-figure" markdown="0">
-<img src="{{ '/assets/images/master-lectures/golden-ratio/gr-split-55d90ca395df.svg' | relative_url }}" width="1600" height="900" alt="A line of 1000 parts is split into 618 dark parts and 382 red parts." loading="lazy" decoding="async">
+<img src="{{ '/assets/images/master-lectures/golden-ratio/gr-split-bd80565e06dd.svg' | relative_url }}" width="1600" height="900" alt="A proportionally drawn line of 1000 parts is split into 618 dark parts and 382 red parts." loading="lazy" decoding="async">
 <figcaption>The golden split. Course diagram · Rubén Vega Balbás · CC BY-NC-SA 4.0.</figcaption>
 </figure>
 
@@ -81,11 +85,16 @@ Greek mathematicians described this way of cutting a line. Centuries later, Luca
 
 **Sometimes.** In some flower heads, a new floret grows about **137.5°** around from the last one. You can trace spirals in both directions. Their counts often match Fibonacci numbers ([Prusinkiewicz and Lindenmayer 2004, 102](#ref-prusinkiewicz-lindenmayer-2004)).
 
-This picture is a **model** made with a rule. It is not a photograph. Not every shell, leaf or face follows the golden ratio.
+This diagram is a **model** made with a rule. Compare it with the real flower below. Not every shell, leaf or face follows the golden ratio.
 
 <figure class="lesson-figure" markdown="0">
 <img src="{{ '/assets/images/master-lectures/golden-ratio/gr-plant-398adf458e53.svg' | relative_url }}" width="1600" height="900" alt="A mathematical flower-head model places each new floret about 137.5 degrees after the previous one." loading="lazy" decoding="async">
 <figcaption>A model can help us see a pattern without claiming it is everywhere. Course diagram · Rubén Vega Balbás · CC BY-NC-SA 4.0.</figcaption>
+</figure>
+
+<figure class="lesson-figure" markdown="0">
+<img src="{{ '/assets/images/master-lectures/golden-ratio/sunflower-7bb19307990d.webp' | relative_url }}" width="1280" height="854" alt="A sunflower head with a dense field of seeds at its centre and yellow petals around it." loading="lazy" decoding="async">
+<figcaption>A real sunflower. Look for curves in both directions; do not assume a count from this photograph. Morgan Sessions, <em>Seeding sunflower</em>, <a href="https://commons.wikimedia.org/wiki/File:Seeding_sunflower_(Unsplash).jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · CC0 1.0.</figcaption>
 </figure>
 
 > The seed turns. The pattern grows. The plant never reads the formula.
@@ -101,16 +110,23 @@ First, look at the dress, face and empty space in this portrait. Where does your
 <figcaption>Benet Mercadé, <em>Portrait of Senyora Anita with Red Dress</em>. Museu Nacional d’Art de Catalunya / <a href="https://commons.wikimedia.org/wiki/File:Benet_Mercad%C3%A9_-_Portrait_of_Senyora_Anita_with_Red_Dress_-_Google_Art_Project.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · public domain in the EU.</figcaption>
 </figure>
 
+Here is another fashion source: an 1833 ball-dress plate from LACMA. Its public-domain status is recorded by LACMA. The following teaching diagrams draw grids on this image; the grids are **our** overlay, not evidence of the original artist’s plan.
+
+<figure class="lesson-figure" markdown="0">
+<img src="{{ '/assets/images/master-lectures/golden-ratio/lacma-ball-934d73f9693f.webp' | relative_url }}" width="1312" height="2100" alt="An 1833 hand-coloured fashion plate of a woman wearing a broad floral ball dress." loading="lazy" decoding="async">
+<figcaption><em>Fashion Plate (Paris Ball Dress)</em>, London, 1833. Los Angeles County Museum of Art, M.86.266.497, via <a href="https://commons.wikimedia.org/wiki/File:Fashion_Plate_(Paris_Ball_Dress)_LACMA_M.86.266.497.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · public domain.</figcaption>
+</figure>
+
 In your image editor, put guides at **38.2%** and **61.8%** across and down the frame. On a 1200 px-wide image, that is about **458 px** and **742 px** from the left. Put one important feature near a crossing. Keep the face and garment visible.
 
 <figure class="lesson-figure" markdown="0">
-<img src="{{ '/assets/images/master-lectures/golden-ratio/gr-crop-83b49402618c.svg' | relative_url }}" width="1600" height="900" alt="An illustrated fashion figure is placed near 38.2 and 61.8 percent guides without cutting the garment." loading="lazy" decoding="async">
-<figcaption>A guide is a starting place, not a command. Course diagram · Rubén Vega Balbás · CC BY-NC-SA 4.0.</figcaption>
+<img src="{{ '/assets/images/master-lectures/golden-ratio/gr-crop-d8448a4395f0.svg' | relative_url }}" width="1600" height="900" alt="The 1833 ball-dress plate sits inside a frame with guides exactly at 38.1966 and 61.8034 percent; the garment remains visible." loading="lazy" decoding="async">
+<figcaption>Guides drawn over the LACMA public-domain plate. The guides are a present-day teaching tool, not a historical claim. Diagram · Rubén Vega Balbás · CC BY-NC-SA 4.0.</figcaption>
 </figure>
 
 <figure class="lesson-figure" markdown="0">
-<img src="{{ '/assets/images/master-lectures/golden-ratio/gr-compare-b03ed570245d.svg' | relative_url }}" width="1600" height="900" alt="Three panels compare golden-guide, thirds and free crops of a simple subject." loading="lazy" decoding="async">
-<figcaption>Try a golden grid, a thirds grid and no grid. Compare what each crop shows. Course diagram · Rubén Vega Balbás · CC BY-NC-SA 4.0.</figcaption>
+<img src="{{ '/assets/images/master-lectures/golden-ratio/gr-compare-536b8a7a5844.svg' | relative_url }}" width="1600" height="900" alt="The same 1833 ball-dress plate appears in three frames with a golden grid, a thirds grid, and no grid." loading="lazy" decoding="async">
+<figcaption>Compare three framings of the LACMA public-domain plate. Guide overlays · Rubén Vega Balbás · CC BY-NC-SA 4.0.</figcaption>
 </figure>
 
 > Place the image. Then let the eye argue back.
@@ -122,7 +138,7 @@ In your image editor, put guides at **38.2%** and **61.8%** across and down the 
 After margins, try **62%** of the space for the main image or idea and **38%** for your explanation and credit. Keep a gap between them. On a phone, stack them in the order you want people to read.
 
 <figure class="lesson-figure" markdown="0">
-<img src="{{ '/assets/images/master-lectures/golden-ratio/gr-page-9fde15861cee.svg' | relative_url }}" width="1600" height="900" alt="An assignment page has a large image area and a smaller reading and source area." loading="lazy" decoding="async">
+<img src="{{ '/assets/images/master-lectures/golden-ratio/gr-page-211f1bf27c52.svg' | relative_url }}" width="1600" height="900" alt="An assignment page has a large image area and a smaller reading and source area." loading="lazy" decoding="async">
 <figcaption>The big area gets attention. The small area still has to be readable. Course diagram · Rubén Vega Balbás · CC BY-NC-SA 4.0.</figcaption>
 </figure>
 
@@ -146,7 +162,7 @@ If AI helped make an image, text or layout, say how in your [AI declaration]({{ 
 
 ## Editorial note. Work in progress. Teaching Innovation Practice
 
-The four Tao lines are studio proposals, not accepted entries in the Tao collection. The flower image is a mathematical model. The portrait is a crop exercise, not evidence of its painter's method.
+The four Tao lines are studio proposals, not accepted entries in the Tao collection. The dotted flower image is a mathematical model; the sunflower beside it is a photograph. The fashion grids are new teaching overlays, not evidence of the original artists’ methods.
 
 ## AI-assisted authorship
 

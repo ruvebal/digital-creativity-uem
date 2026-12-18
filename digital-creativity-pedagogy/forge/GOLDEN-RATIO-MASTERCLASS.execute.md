@@ -8,9 +8,9 @@
 ## Outputs
 
 - EN lesson: `docs/lessons/en/master-lectures/golden-ratio/index.md` — short paragraphs and image-led explanations for a 15-year-old beginner.
-- Student deck: `docs/tracks/en/uem/2627-ml/golden-ratio/` — 18 slides, including four Tao inter-idea slides and exactly two portfolio-bound Lab tasks.
-- Reproducible source: `forge/golden-ratio-artwork/build.mjs`; 10 content-addressed SVG+PNG pairs, public `figcaption-data.json` and `current.json`, private `proof.json`.
-- Existing I.7 Mercadé portrait reused with source, rights, alt text and dimensions; the media-embed-forger image convention was applied. A new Profield media search was not run.
+- Student deck: `docs/tracks/en/uem/2627-ml/golden-ratio/` — 20 slides, including four Tao inter-idea slides and exactly two portfolio-bound Lab tasks.
+- Reproducible source: `forge/golden-ratio-artwork/build.mjs`; 11 content-addressed SVG+PNG pairs, public `figcaption-data.json` and `current.json`, private `proof.json`.
+- Existing I.7 Mercadé portrait reused; a public-domain LACMA fashion plate was recovered through the Profield media index and a CC0 sunflower was added from Commons. `golden-ratio-artwork/MEDIA-SOURCES.md` records provenance and rights. The media-embed-forger figure convention was applied.
 - Four *Tao of the Golden Ratio* quotes staged through the TTOD bridge under `~/src/.cursor/skills/ttod-bridge/pending/`; **not** merged into `~/src/ttod/ttod.yml`. They are labelled studio proposals in the lesson/deck.
 
 ## Research route
@@ -26,5 +26,15 @@
 
 - Asset source can regenerate ten identical hashed SVGs and PNGs; public index maps every teaching concept to its current delivery path.
 - `npm run build`: 30 decks validated with 0 errors; Jekyll, publication safety, citation conformance and NM allocation gates passed. The validator retains 191 pre-existing rights/cache warnings across the repository.
-- `DECK_LAYOUT_ONLY=/master-lectures/golden-ratio/ npm run test:browser -- --sizes=1280x720,1920x1080,1024x768`: 68 slide and print views, 0 failures. Full-slide figure captions count as captions; the two Lab timers remain in the viewport.
-- Ten public figure records resolve to the generated SVG and PNG assets; all deck image paths exist in `_site`.
+- `DECK_LAYOUT_ONLY=/master-lectures/golden-ratio/ npm run test:browser -- --sizes=1280x720,1920x1080,1024x768`: 74 slide and print views, 0 failures. Full-slide figure captions count as captions; the two Lab timers remain in the viewport.
+- Eleven public figure records resolve to the generated SVG and PNG assets; the two recovered images have a separate rights receipt. All deck image paths exist in `_site`.
+
+## Visual correction · 2026-12-17
+
+- Added the missing pre-rendered deck include and `data-base-url`; this removes literal `**` emphasis markers from the live deck.
+- Corrected the split bar to exact proportional lengths and traced golden/thirds guides numerically on a real LACMA fashion plate. Replaced the circle crop placeholders; corrected the 62/38 page diagram after margins and gutter.
+- Added source photographs with public source and licence attribution; see `golden-ratio-artwork/MEDIA-SOURCES.md`.
+
+## Cover and reading link · 2026-12-17
+
+- Added the requested Wikipedia reading link to the lesson. Used the specified `GoldenSquare 6` Commons file intact in a title-and-image cover; attributed Zilverspreeuw and marked the cover adaptation CC BY-SA 4.0. Source and licence receipt: `golden-ratio-artwork/MEDIA-SOURCES.md`.

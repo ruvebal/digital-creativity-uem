@@ -12,17 +12,17 @@ layout: null
     "project_id": "ml",
     "collection": "unit-accepted",
     "strategy": "course-diagrams-and-reviewed-fashion-portrait",
-    "description": "Ten content-addressed visual-forger course diagrams; one previously accepted I.7 fashion portrait."
+    "description": "Eleven indexed course visuals including a CC BY-SA cover arrangement; one reused public-domain portrait, one public-domain LACMA fashion plate and one CC0 sunflower photograph."
   },
   "assets": [],
   "slides": [
     {
       "slide_id": "cover",
       "slide_role": "unit_cover",
-      "background_kind": "geometrical",
+      "background_kind": "none",
       "heading": "Can a **number** make an image harmonious?",
       "sentence": "Learn the golden ratio, then test it against a fashion crop and an assignment page.",
-      "notes": "Open with an ordinary crop and ask students where they look first.",
+      "notes": "Ask what students notice in the coloured tiling. The source and CC BY-SA licence are linked in the lesson.",
       "semantic_tags": {
         "themes": [
           "composition",
@@ -37,7 +37,14 @@ layout: null
         "dcterms": [
           "dcterms:type=Text"
         ]
-      }
+      },
+      "figure": {
+        "src": "/assets/images/master-lectures/golden-ratio/gr-cover-fafd9c8d3c1e.svg",
+        "alt": "Zilverspreeuw’s square is tiled with six brightly coloured golden-ratio rectangles; the lecture title appears beside it.",
+        "placement": "full",
+        "caption": "GoldenSquare 6 by Zilverspreeuw · CC BY-SA 4.0 · course title arrangement added"
+      },
+      "image_brief": "The original GoldenSquare 6 tiling remains intact beside the course title."
     },
     {
       "slide_id": "ratio",
@@ -46,7 +53,7 @@ layout: null
       "heading": "A ratio **compares** lengths",
       "sentence": "The golden split makes the **whole to long** relationship match the **long to short** relationship.",
       "figure": {
-        "src": "/assets/images/master-lectures/golden-ratio/gr-split-55d90ca395df.svg",
+        "src": "/assets/images/master-lectures/golden-ratio/gr-split-bd80565e06dd.svg",
         "alt": "A 1000 unit bar split into 618 and 382 units.",
         "placement": "full",
         "caption": "Course diagram · Rubén Vega Balbás · CC BY-NC-SA 4.0"
@@ -145,6 +152,21 @@ layout: null
       "notes": "Identify the image as a model; do not generalize to every shell, leaf or face."
     },
     {
+      "slide_id": "sunflower-photo",
+      "slide_role": "masterclass",
+      "background_kind": "none",
+      "heading": "Look at a **real flower**",
+      "sentence": "A photograph can show a pattern. We still have to count carefully.",
+      "figure": {
+        "src": "/assets/images/master-lectures/golden-ratio/sunflower-7bb19307990d.webp",
+        "alt": "A sunflower with yellow petals and a dense seed head.",
+        "placement": "full",
+        "caption": "Morgan Sessions · Wikimedia Commons · CC0 1.0"
+      },
+      "image_brief": "Photograph of a sunflower seed head; compare with the preceding mathematical model.",
+      "notes": "Ask what is observable and what requires measurement. This is a photograph, not proof of an exact golden ratio."
+    },
+    {
       "slide_id": "interidea-tao-plant",
       "slide_role": "masterclass",
       "background_kind": "diagram",
@@ -190,16 +212,31 @@ layout: null
       "notes": "Describe the composition before the grid. Do not claim that Mercadé used phi."
     },
     {
+      "slide_id": "fashion-plate",
+      "slide_role": "masterclass",
+      "background_kind": "none",
+      "heading": "A **source image**, before our grid",
+      "sentence": "This 1833 fashion plate is public domain. The grids on later slides are our teaching overlays.",
+      "figure": {
+        "src": "/assets/images/master-lectures/golden-ratio/lacma-ball-934d73f9693f.webp",
+        "alt": "An 1833 hand-coloured plate of a woman wearing a broad floral ball dress.",
+        "placement": "full",
+        "caption": "Fashion Plate (Paris Ball Dress), 1833 · LACMA · public domain"
+      },
+      "image_brief": "Real fashion source before any present-day geometry is added.",
+      "notes": "Say where this source came from; never claim the 1833 artist used a golden grid."
+    },
+    {
       "slide_id": "crop",
       "slide_role": "masterclass",
       "background_kind": "none",
       "heading": "A guide can place a **focal point**",
       "sentence": "Set guides at **38.2% and 61.8%**, then protect the face, garment and text safe area.",
       "figure": {
-        "src": "/assets/images/master-lectures/golden-ratio/gr-crop-83b49402618c.svg",
-        "alt": "Illustrated fashion portrait frame with guides at 38.2 and 61.8 percent.",
+        "src": "/assets/images/master-lectures/golden-ratio/gr-crop-d8448a4395f0.svg",
+        "alt": "An 1833 fashion plate with guides exactly at 38.1966 and 61.8034 percent.",
         "placement": "full",
-        "caption": "Course diagram · Rubén Vega Balbás · CC BY-NC-SA 4.0"
+        "caption": "LACMA public-domain fashion plate · present-day guides by Rubén Vega Balbás · CC BY-NC-SA 4.0"
       },
       "image_brief": "Illustrated fashion portrait frame with guides at 38.2 and 61.8 percent.",
       "notes": "For 1200 px width, guides fall near 458 and 742 px."
@@ -241,10 +278,10 @@ layout: null
       "heading": "Compare three **honest** crops",
       "sentence": "A golden guide, thirds and no grid can all work; choose the crop that best communicates your purpose.",
       "figure": {
-        "src": "/assets/images/master-lectures/golden-ratio/gr-compare-b03ed570245d.svg",
-        "alt": "Golden guide, thirds and unguided examples side by side.",
+        "src": "/assets/images/master-lectures/golden-ratio/gr-compare-536b8a7a5844.svg",
+        "alt": "Three differently framed views of one 1833 public-domain fashion plate, with golden, thirds and free guides.",
         "placement": "full",
-        "caption": "Course diagram · Rubén Vega Balbás · CC BY-NC-SA 4.0"
+        "caption": "LACMA public-domain fashion plate · present-day guides by Rubén Vega Balbás · CC BY-NC-SA 4.0"
       },
       "image_brief": "Golden guide, thirds and unguided examples side by side.",
       "notes": "Judge hierarchy, garment visibility and whitespace."
@@ -256,7 +293,7 @@ layout: null
       "heading": "Use the ratio for a **readable page**",
       "sentence": "After margins and gutter, try **62%** for the main image or argument and **38%** for process and credit.",
       "figure": {
-        "src": "/assets/images/master-lectures/golden-ratio/gr-page-9fde15861cee.svg",
+        "src": "/assets/images/master-lectures/golden-ratio/gr-page-211f1bf27c52.svg",
         "alt": "Assignment spread with a larger image column and smaller process and credit column.",
         "placement": "full",
         "caption": "Course diagram · Rubén Vega Balbás · CC BY-NC-SA 4.0"
@@ -309,10 +346,10 @@ layout: null
       "heading": "1 · One image, **three crops**",
       "sentence": "Make three crops of one fashion image. Pick the best one and explain why.",
       "figure": {
-        "src": "/assets/images/master-lectures/golden-ratio/gr-lab-crops-22c1aeadac3a.svg",
-        "alt": "Three crop cards to export and compare during the lab.",
+        "src": "/assets/images/master-lectures/golden-ratio/gr-lab-crops-befb6fc23859.svg",
+        "alt": "Three framed views of the same 1833 public-domain ball-dress plate for the crop exercise.",
         "placement": "full",
-        "caption": "Course diagram · Rubén Vega Balbás · CC BY-NC-SA 4.0"
+        "caption": "LACMA public-domain fashion plate · present-day guides by Rubén Vega Balbás · CC BY-NC-SA 4.0"
       },
       "image_brief": "Comparison of three possible crop systems.",
       "notes": "Image and credit stay with the portfolio entry. Explain one deliberate departure from a grid.",
